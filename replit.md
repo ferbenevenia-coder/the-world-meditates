@@ -1,6 +1,6 @@
-# [Project name]
+# The World Meditates
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A mobile UI/UX prototype for a meditation and wellness app connecting personal calm, global breathing, and humanitarian action.
 
 ## Run & Operate
 
@@ -19,18 +19,27 @@ _Replace the heading above with the project's name, and this line with one sente
 - Validation: Zod (`zod/v4`), `drizzle-zod`
 - API codegen: Orval (from OpenAPI spec)
 - Build: esbuild (CJS bundle)
+- Mobile artifact `world-meditates`: Expo Router (React Native + Web)
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/world-meditates/` — the Expo mobile artifact (slug: `world-meditates`, previewPath: `/`)
+  - `constants/colors.ts` — cosmic dark + gold + sunrise design tokens (single premium palette, no light/dark toggle)
+  - `constants/mockData.ts` — all mock data: emotions, meditations, wellness circles, yogis, conscious matches, help categories/requests, global stats
+  - `components/` — reusable UI: `BreathingOrb`, `GlassCard`, `CinematicCard`, `EmotionChip`, `MeditationCard`, `CircleCard`, `YogiCard`, `MatchCard`, `HelpRequestCard`, `HelpCategoryChip`, `PillButton`, `SectionHeader`
+  - `app/(tabs)/` — 5 bottom tabs: Home, Meditate, World, Community, Profile
+  - `app/sos-calm.tsx` — SOS Calm modal (warm sunrise/purple gradient, distinct from the app's cosmic dark background by design)
+  - `app/angels-in-action.tsx` + `app/report-help.tsx` — humanitarian help-reporting flow
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- This app is an explicit UI/UX-only prototype: no backend, auth, database, geolocation, camera upload, or matching algorithm. All actions (publishing a help report, joining circles, etc.) are local component state only and do not persist across reloads.
+- SOS Calm intentionally breaks from the app's cosmic dark palette to a warm sunrise/gold gradient — calming, never red, per the brief's explicit instruction.
+- Angels in Action and SOS Calm are both surfaced from the World tab (and Profile quick access) as parallel "ways to reach out," per the brief.
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+Three pillars: SOS Calm (immediate emotional support with guided breathing + grounding exercise), Angels in Action (humanitarian help-reporting with mock photo/location/category), and Community (Wellness Circles, Yogis & Meditators, Conscious Match). Home surfaces all three via cinematic cards plus an emotional check-in and a global breathing counter.
 
 ## User preferences
 
@@ -38,7 +47,7 @@ _Populate as you build — explicit user instructions worth remembering across s
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- Always confirm an artifact's actual workflow name via `listWorkflows()` before calling `restart_workflow` — it is NOT the artifact slug. It follows the pattern `artifacts/<slug>: <service-name>` (e.g. `artifacts/world-meditates: expo`).
 
 ## Pointers
 

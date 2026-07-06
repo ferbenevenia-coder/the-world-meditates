@@ -1,0 +1,693 @@
+Update the app The World Meditates to make the concept clearer, more complete, and more aligned with the full vision.
+
+The current design is visually interesting, but the app needs stronger clarity around three major pillars:
+
+1. SOS Calm
+2. Angels in Action
+3. Community, Wellness, Yogis, Meditators, and Conscious Matches
+
+Do not rebuild the whole app from scratch. Improve the current prototype, navigation, naming, sections, content, and screen hierarchy so the vision becomes much clearer.
+
+⸻
+
+1. Clarify the SOS Calm section
+
+The SOS section must not feel vague or confusing.
+
+Rename or subtitle it clearly as:
+
+SOS Calm
+Immediate emotional support when you feel overwhelmed
+
+This section is for moments when someone feels:
+
+* panic
+* anxiety
+* emotional overwhelm
+* fear
+* stress
+* trauma response
+* confusion
+* loneliness
+* inability to calm down
+
+The SOS Calm screen must include:
+
+* “Breathe with me”
+* a 60-second guided breathing visual
+* a grounding exercise
+* an offline emergency meditation
+* a calming message
+* a very soft disclaimer saying this is not a replacement for emergency services, medical care, or professional mental health support
+
+The tone must be warm, calm, human, and safe.
+
+Avoid red emergency colors. Use soft gold, white light, deep blue, and warm sunrise tones.
+
+The SOS section should feel like a digital sanctuary: immediate, simple, safe, and emotionally supportive.
+
+Add clear copy such as:
+
+“When your mind feels too loud, start here.”
+
+“Take one breath. You are not alone.”
+
+“This space helps you calm your nervous system and return to the present moment.”
+
+⸻
+
+2. Add a new section called Angels in Action
+
+Add a new major feature section called:
+
+Angels in Action
+
+This is a humanitarian help layer inside the app.
+
+The idea:
+
+If a user sees someone who needs help but the user cannot personally assist them, the user can report the situation inside the app.
+
+The report should allow the user to:
+
+* take a photo of the place or situation
+* automatically capture the location
+* choose the type of help needed
+* add a short note
+* publish the request inside the app so the community can see it
+* allow nearby volunteers, NGOs, wellness leaders, or community members to respond
+
+The app should show this as a prototype only, not real functionality yet.
+
+Create a screen for Angels in Action with:
+
+* title: “Angels in Action”
+* subtitle: “When you cannot help directly, you can help someone be seen.”
+* button: “Report someone who needs help”
+* button: “View nearby help requests”
+* automatic location mockup
+* photo placeholder
+* help category selector
+
+Help categories should include:
+
+* Food
+* Water
+* Shelter
+* Medical help
+* Emotional support
+* Elderly person
+* Child or family
+* Homeless person
+* Lost person
+* Animal in need
+* Other urgent help
+
+Each help request card should include:
+
+* photo placeholder
+* location
+* distance
+* type of help needed
+* time posted
+* short description
+* “I can help”
+* “Share with community”
+* “Contact local organization”
+
+Important safety note:
+The app should not encourage users to put themselves in danger. Add soft copy saying:
+
+“Only help if it is safe. If there is immediate danger, contact local emergency services.”
+
+The design must feel compassionate, beautiful, spiritual, and humanitarian, not like a police or emergency app.
+
+This feature should feel aligned with service, compassion, seva, community, and real-world impact.
+
+⸻
+
+3. Add Community and Wellness Match
+
+Add a major community section to the app.
+
+The app is not only for meditation alone. It is also for connecting conscious people, wellness communities, yogis, meditators, healers, breathwork practitioners, spiritual seekers, and people who want to live a healthier and more connected life.
+
+Add a main navigation item or screen called:
+
+Community
+
+Inside Community, create sections for:
+
+A. Wellness Circles
+
+Groups based on interests:
+
+* Meditation
+* Yoga
+* Breathwork
+* Ayurveda
+* Spiritual growth
+* Conscious dating
+* Healthy lifestyle
+* Vegetarian / plant-based lifestyle
+* Service and volunteering
+* Global peace events
+
+Each circle should have:
+
+* name
+* short description
+* member count
+* join button
+* upcoming activity
+
+B. Yogis & Meditators
+
+A discovery section where users can find:
+
+* yogis
+* meditators
+* breathwork practitioners
+* wellness people
+* spiritual seekers
+* people nearby or globally
+
+Create beautiful profile cards with:
+
+* name
+* location
+* wellness interests
+* meditation style
+* short intention
+* “Connect” button
+* “Meditate together” button
+
+C. Conscious Match
+
+Add a soft, elegant matching feature for wellness-minded people.
+
+This should not feel like a cheap dating app.
+
+It should feel more like:
+
+* conscious connection
+* friendship
+* spiritual compatibility
+* meditation partner
+* wellness companion
+* possible conscious dating
+
+Create a section called:
+
+Conscious Match
+Meet people who are breathing in the same direction.
+
+Profiles should include:
+
+* emotional intention
+* wellness interests
+* spiritual practices
+* location
+* preferred connection type
+
+Connection types:
+
+* Meditation partner
+* Yoga friend
+* Wellness friend
+* Conscious dating
+* Volunteer partner
+* Event companion
+* Spiritual conversation
+
+Use warm, elegant, respectful design.
+
+Avoid superficial dating-app energy.
+
+The matching feature should feel premium, safe, intentional, and values-based.
+
+⸻
+
+4. Update the main app structure
+
+The bottom navigation should be updated to include the full vision.
+
+Suggested navigation:
+
+* Home
+* Meditate
+* World
+* Community
+* Help
+* Profile
+
+Or, if only five items are possible:
+
+* Home
+* Meditate
+* World
+* Community
+* Profile
+
+Inside Community include Wellness Match.
+Inside World or Help include Angels in Action and SOS Calm.
+
+The app should make it clear that there are three main experiences:
+
+1. I need to calm myself.
+2. I want to breathe with the world.
+3. I want to connect and help others.
+
+⸻
+
+5. Update the Home Screen
+
+The Home screen should present the full app vision more clearly.
+
+Add three big cinematic cards:
+
+Card 1:
+
+Meditate by Emotion
+“Choose how you feel and receive the right meditation.”
+
+Card 2:
+
+Breathe with the World
+“Join global meditations and feel millions breathing together.”
+
+Card 3:
+
+Connect & Serve
+“Meet conscious people, join wellness circles, and help others through Angels in Action.”
+
+Also keep:
+
+* emotional check-in
+* breathing planet
+* global meditation counter
+* daily meditation recommendation
+
+⸻
+
+6. Visual direction
+
+Keep the app premium, cinematic, peaceful, spiritual, and modern.
+
+Use:
+
+* cosmic dark backgrounds
+* soft gradients
+* gold light
+* breathing animations
+* glowing cards
+* glassmorphism
+* elegant typography
+* soft human illustrations
+* compassionate UI language
+* warm community visuals
+* map/location mockups
+* profile cards for yogis and meditators
+
+The new Angels in Action section should feel like compassion in motion.
+
+The Community section should feel like a global wellness family.
+
+The Conscious Match section should feel elegant, intentional, safe, and spiritually aligned.
+
+⸻
+
+7. Important prototype instruction
+
+This is still only a visual prototype.
+
+Do not build real backend, authentication, database, payments, geolocation, camera upload, emergency dispatch, real posting system, real matching algorithm, or real messaging yet.
+
+Create only the UI/UX screens, mockups, navigation, sample cards, sample data, animations, and visual flow.
+
+Make it feel investor-ready and clear enough that anyone can immediately understand the full app vision.
+
+The final app prototype should communicate:
+
+The World Meditates is not only a meditation app.
+
+It is:
+
+* a meditation sanctuary
+* a global breathing movement
+* a conscious wellness community
+* a place to meet yogis and meditators
+* a values-based conscious match platform
+* a humanitarian help network through Angels in Action
+* a digital space where people calm themselves, connect with others, and serve the world
+
+Make the entire experience feel emotionally powerful, premium, clear, warm, and globally inspiring.
+
+⸻
+
+Traducción al español:
+
+Actualizar la app The World Meditates para que el concepto sea más claro, más completo y más alineado con la visión total.
+
+El diseño actual es visualmente interesante, pero la app necesita mayor claridad en tres pilares principales:
+
+1. SOS Calm
+2. Angels in Action
+3. Comunidad, wellness, yogis, meditadores y conscious matches
+
+No reconstruir toda la app desde cero. Mejorar el prototipo actual, navegación, nombres, secciones, contenido y jerarquía de pantallas para que la visión sea mucho más clara.
+
+⸻
+
+1. Aclarar la sección SOS Calm
+
+La sección SOS no debe sentirse vaga o confusa.
+
+Renombrarla o subtitularla claramente como:
+
+SOS Calm
+Apoyo emocional inmediato cuando te sentís sobrepasado
+
+Esta sección es para momentos en que alguien siente:
+
+* pánico
+* ansiedad
+* saturación emocional
+* miedo
+* estrés
+* respuesta traumática
+* confusión
+* soledad
+* incapacidad de calmarse
+
+La pantalla SOS Calm debe incluir:
+
+* “Breathe with me”
+* una visualización guiada de respiración de 60 segundos
+* un ejercicio de grounding
+* una meditación de emergencia offline
+* un mensaje calmante
+* un aviso suave diciendo que esto no reemplaza servicios de emergencia, atención médica o apoyo profesional de salud mental
+
+El tono debe ser cálido, tranquilo, humano y seguro.
+
+Evitar colores rojos de emergencia. Usar dorado suave, luz blanca, azul profundo y tonos cálidos de amanecer.
+
+La sección SOS debe sentirse como un santuario digital: inmediata, simple, segura y emocionalmente contenedora.
+
+Agregar textos claros como:
+
+“When your mind feels too loud, start here.”
+
+“Take one breath. You are not alone.”
+
+“This space helps you calm your nervous system and return to the present moment.”
+
+⸻
+
+2. Agregar una nueva sección llamada Angels in Action
+
+Agregar una nueva función principal llamada:
+
+Angels in Action
+
+Esta es una capa humanitaria de ayuda dentro de la app.
+
+La idea:
+
+Si un usuario ve a alguien que necesita ayuda pero no puede asistirlo personalmente, puede reportar la situación dentro de la app.
+
+El reporte debe permitir al usuario:
+
+* sacar una foto del lugar o situación
+* capturar automáticamente la ubicación
+* elegir el tipo de ayuda necesaria
+* agregar una nota breve
+* publicar el pedido dentro de la app para que la comunidad lo vea
+* permitir que voluntarios cercanos, ONGs, líderes de wellness o miembros de la comunidad respondan
+
+La app debe mostrar esto solo como prototipo, no como funcionalidad real todavía.
+
+Crear una pantalla para Angels in Action con:
+
+* título: “Angels in Action”
+* subtítulo: “When you cannot help directly, you can help someone be seen.”
+* botón: “Report someone who needs help”
+* botón: “View nearby help requests”
+* mockup de ubicación automática
+* placeholder de foto
+* selector de categoría de ayuda
+
+Las categorías de ayuda deben incluir:
+
+* Comida
+* Agua
+* Refugio
+* Ayuda médica
+* Apoyo emocional
+* Persona mayor
+* Niño o familia
+* Persona sin hogar
+* Persona perdida
+* Animal que necesita ayuda
+* Otra ayuda urgente
+
+Cada card de pedido de ayuda debe incluir:
+
+* placeholder de foto
+* ubicación
+* distancia
+* tipo de ayuda necesaria
+* hora de publicación
+* descripción breve
+* “I can help”
+* “Share with community”
+* “Contact local organization”
+
+Nota importante de seguridad:
+La app no debe incentivar a los usuarios a ponerse en peligro. Agregar un texto suave diciendo:
+
+“Only help if it is safe. If there is immediate danger, contact local emergency services.”
+
+El diseño debe sentirse compasivo, bello, espiritual y humanitario, no como una app policial o de emergencias.
+
+Esta función debe sentirse alineada con servicio, compasión, seva, comunidad e impacto real en el mundo.
+
+⸻
+
+3. Agregar Comunidad y Wellness Match
+
+Agregar una sección principal de comunidad dentro de la app.
+
+La app no es solo para meditar solo. También es para conectar personas conscientes, comunidades wellness, yogis, meditadores, healers, practicantes de breathwork, buscadores espirituales y personas que quieren vivir una vida más saludable y conectada.
+
+Agregar una pantalla o navegación principal llamada:
+
+Community
+
+Dentro de Community, crear secciones para:
+
+A. Wellness Circles
+
+Grupos basados en intereses:
+
+* Meditación
+* Yoga
+* Breathwork
+* Ayurveda
+* Crecimiento espiritual
+* Conscious dating
+* Estilo de vida saludable
+* Vegetarianismo / vida plant-based
+* Servicio y voluntariado
+* Eventos globales de paz
+
+Cada círculo debe tener:
+
+* nombre
+* descripción breve
+* cantidad de miembros
+* botón para unirse
+* próxima actividad
+
+B. Yogis & Meditators
+
+Una sección de descubrimiento donde los usuarios pueden encontrar:
+
+* yogis
+* meditadores
+* practicantes de breathwork
+* personas wellness
+* buscadores espirituales
+* personas cercanas o globales
+
+Crear cards de perfil hermosas con:
+
+* nombre
+* ubicación
+* intereses wellness
+* estilo de meditación
+* intención breve
+* botón “Connect”
+* botón “Meditate together”
+
+C. Conscious Match
+
+Agregar una función de matching suave y elegante para personas con mentalidad wellness.
+
+Esto no debe sentirse como una app barata de citas.
+
+Debe sentirse más como:
+
+* conexión consciente
+* amistad
+* compatibilidad espiritual
+* compañero/a de meditación
+* compañero/a wellness
+* posible dating consciente
+
+Crear una sección llamada:
+
+Conscious Match
+Meet people who are breathing in the same direction.
+
+Los perfiles deben incluir:
+
+* intención emocional
+* intereses wellness
+* prácticas espirituales
+* ubicación
+* tipo de conexión preferida
+
+Tipos de conexión:
+
+* Compañero/a de meditación
+* Amigo/a de yoga
+* Amigo/a wellness
+* Conscious dating
+* Compañero/a de voluntariado
+* Compañero/a de eventos
+* Conversación espiritual
+
+Usar un diseño cálido, elegante y respetuoso.
+
+Evitar energía superficial de app de citas.
+
+La función de matching debe sentirse premium, segura, intencional y basada en valores.
+
+⸻
+
+4. Actualizar la estructura principal de la app
+
+La navegación inferior debe actualizarse para incluir la visión completa.
+
+Navegación sugerida:
+
+* Home
+* Meditate
+* World
+* Community
+* Help
+* Profile
+
+O, si solo son posibles cinco ítems:
+
+* Home
+* Meditate
+* World
+* Community
+* Profile
+
+Dentro de Community incluir Wellness Match.
+Dentro de World o Help incluir Angels in Action y SOS Calm.
+
+La app debe dejar claro que hay tres experiencias principales:
+
+1. Necesito calmarme.
+2. Quiero respirar con el mundo.
+3. Quiero conectar y ayudar a otros.
+
+⸻
+
+5. Actualizar la Home Screen
+
+La Home debe presentar la visión completa de la app con más claridad.
+
+Agregar tres cards grandes cinematográficas:
+
+Card 1:
+
+Meditate by Emotion
+“Choose how you feel and receive the right meditation.”
+
+Card 2:
+
+Breathe with the World
+“Join global meditations and feel millions breathing together.”
+
+Card 3:
+
+Connect & Serve
+“Meet conscious people, join wellness circles, and help others through Angels in Action.”
+
+También mantener:
+
+* check-in emocional
+* planeta respirando
+* contador global de meditación
+* recomendación diaria de meditación
+
+⸻
+
+6. Dirección visual
+
+Mantener la app premium, cinematográfica, pacífica, espiritual y moderna.
+
+Usar:
+
+* fondos cósmicos oscuros
+* gradientes suaves
+* luz dorada
+* animaciones de respiración
+* cards brillantes
+* glassmorphism
+* tipografía elegante
+* ilustraciones humanas suaves
+* lenguaje visual compasivo
+* visuales cálidos de comunidad
+* mockups de mapa/ubicación
+* cards de perfil para yogis y meditadores
+
+La nueva sección Angels in Action debe sentirse como compasión en movimiento.
+
+La sección Community debe sentirse como una familia global wellness.
+
+La sección Conscious Match debe sentirse elegante, intencional, segura y espiritualmente alineada.
+
+⸻
+
+7. Instrucción importante de prototipo
+
+Esto sigue siendo solo un prototipo visual.
+
+No construir backend real, autenticación, base de datos, pagos, geolocalización, carga real de cámara, despacho de emergencia, sistema real de publicación, algoritmo real de matching ni mensajería real todavía.
+
+Crear solamente las pantallas UI/UX, mockups, navegación, cards de ejemplo, datos de ejemplo, animaciones y flujo visual.
+
+Hacer que se sienta listo para inversores y suficientemente claro para que cualquier persona entienda inmediatamente la visión completa de la app.
+
+El prototipo final debe comunicar:
+
+The World Meditates no es solo una app de meditación.
+
+Es:
+
+* un santuario de meditación
+* un movimiento global de respiración
+* una comunidad wellness consciente
+* un lugar para conocer yogis y meditadores
+* una plataforma de conscious match basada en valores
+* una red humanitaria de ayuda a través de Angels in Action
+* un espacio digital donde las personas se calman, conectan con otros y sirven al mundo
+
+Hacer que toda la experiencia se sienta emocionalmente poderosa, premium, clara, cálida e inspiradora a nivel global.
