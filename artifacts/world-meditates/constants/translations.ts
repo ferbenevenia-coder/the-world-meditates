@@ -117,7 +117,7 @@ export const translations: Record<Lang, Translations> = {
     cover_enter_es:    "Español",
 
     // Home
-    home_headline:        "Three ways to\narrive today.",
+    home_headline:        "How are you feeling\nright now?",
     home_breathing_label: "people breathing with you right now",
     card_angels_title:    "Angels in Action",
     card_angels_sub:      "Help someone in need be seen and supported.",
@@ -269,7 +269,7 @@ export const translations: Record<Lang, Translations> = {
     cover_enter_es:    "Español",
 
     // Home
-    home_headline:        "Tres formas de\nllegar hoy.",
+    home_headline:        "¿Cómo te sentís\nen este momento?",
     home_breathing_label: "personas respirando con vos ahora",
     card_angels_title:    "Ángeles en Acción",
     card_angels_sub:      "Ayudá a que alguien que necesita apoyo pueda ser visto.",

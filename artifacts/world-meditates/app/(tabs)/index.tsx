@@ -3,14 +3,14 @@ import React, { useState } from "react";
 import { Platform, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { BreathingOrb } from "@/components/BreathingOrb";
 import { CinematicCard } from "@/components/CinematicCard";
 import { EmotionChip } from "@/components/EmotionChip";
+import { EmotionCluster } from "@/components/EmotionCluster";
 import { MeditationCard } from "@/components/MeditationCard";
 import { SectionHeader } from "@/components/SectionHeader";
 import { useColors } from "@/hooks/useColors";
 import { useLanguage } from "@/context/LanguageContext";
-import { dailyRecommendation, emotions, globalStats } from "@/constants/mockData";
+import { dailyRecommendation, emotions } from "@/constants/mockData";
 
 export default function HomeScreen() {
   const colors = useColors();
@@ -34,18 +34,8 @@ export default function HomeScreen() {
           <Text style={[styles.greeting, { color: colors.foreground }]}>{t("home_headline")}</Text>
         </View>
 
-        {/* Breathing orb + live count */}
-        <View style={styles.orbSection}>
-          <BreathingOrb size={130} />
-          <View style={styles.orbTextBlock}>
-            <Text style={[styles.orbCount, { color: colors.foreground }]}>
-              {globalStats.breathingNow.toLocaleString()}
-            </Text>
-            <Text style={[styles.orbLabel, { color: colors.mutedForeground }]}>
-              {t("home_breathing_label")}
-            </Text>
-          </View>
-        </View>
+        {/* Emotion avatar cluster — replaces the breathing orb */}
+        <EmotionCluster />
 
         {/* ── Four main cards ── */}
         <View style={styles.cardsStack}>
@@ -122,13 +112,9 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   screen: { flex: 1 },
   content: { paddingHorizontal: 20, gap: 30 },
-  header: { gap: 8 },
-  eyebrow: { fontFamily: "Inter_700Bold", fontSize: 12, letterSpacing: 2 },
-  greeting: { fontFamily: "Inter_700Bold", fontSize: 30, lineHeight: 36, letterSpacing: -0.5 },
-  orbSection: { alignItems: "center", gap: 16, paddingVertical: 4 },
-  orbTextBlock: { alignItems: "center", gap: 3 },
-  orbCount: { fontFamily: "Inter_700Bold", fontSize: 24 },
-  orbLabel: { fontFamily: "Inter_400Regular", fontSize: 13 },
+  header: { gap: 8, alignItems: "center" },
+  eyebrow: { fontFamily: "Inter_700Bold", fontSize: 12, letterSpacing: 2, textAlign: "center" },
+  greeting: { fontFamily: "Inter_700Bold", fontSize: 30, lineHeight: 36, letterSpacing: -0.5, textAlign: "center" },
   cardsStack: { gap: 14 },
   emotionGrid: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
 });

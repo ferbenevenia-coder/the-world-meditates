@@ -1,0 +1,162 @@
+Update only the top section of the Home screen.
+
+Do not change the rest of the app design, colors, navigation, cards, avatars, language system, or layout below this section.
+
+---
+
+HOME TOP SECTION CHANGES
+
+1. Center the brand label
+
+The text:
+
+“THE WORLD MEDITATES”
+
+must be centered horizontally at the top of the Home screen.
+
+Keep the same color, font style, letter spacing, and size.
+
+Only change its alignment from left-aligned to centered.
+
+---
+
+2. Replace the main headline
+
+Replace the current headline:
+
+“Tres formas de llegar hoy.”
+
+with:
+
+“¿Cómo te sentís en este momento?”
+
+In English mode, use:
+
+“How are you feeling right now?”
+
+This headline should become the main emotional entry point of the Home screen.
+
+Keep the current typography style, size, and strong visual hierarchy.
+
+The headline should feel direct, human, warm, and emotionally clear.
+
+---
+
+3. Replace the large yellow circle
+
+Remove the current large yellow breathing circle / orb from this top section.
+
+In its place, add a visual composition using all the existing emotional avatar characters.
+
+Use the same avatar characters already created in the app.
+
+Do not redesign them.
+Do not replace them with new characters.
+Do not change their style.
+
+Create a beautiful “emotional universe” cluster where all emotion avatars appear together.
+
+The composition should include the avatars for:
+
+- Anxious / Ansioso/a
+- Stressed / Estresado/a
+- Sad / Triste
+- Angry / Enojado/a
+- Fearful / Con miedo
+- Exhausted / Agotado/a
+- Lonely / Solo/a
+- Confused / Confundido/a
+- Grateful / Agradecido/a
+- Love / Amor
+- Hopeful / Con esperanza
+- Peaceful / En paz
+- Joy / Alegría
+
+The avatars should appear in a circular or organic cluster arrangement, replacing the yellow orb.
+
+They should feel like a group of living emotional characters.
+
+The cluster should be centered horizontally.
+
+Make the avatars large enough to be recognizable, but arranged neatly so they do not feel messy.
+
+Use subtle motion if already available:
+- gentle floating
+- soft breathing
+- tiny idle movement
+- slight staggered animation
+
+Do not make the animation chaotic.
+
+---
+
+4. Move the yellow circle down or remove it completely
+
+The current yellow circle should not dominate the top of the Home screen anymore.
+
+If needed, move any breathing orb / circle concept lower on the page.
+
+But preferably replace it completely with the emotional avatar cluster.
+
+The top section should now communicate:
+
+“The user enters the app by how they feel.”
+
+---
+
+5. Keep the rest of the screen
+
+Below this new top section, keep the existing Home content and cards.
+
+Do not change:
+- Angels in Action card
+- SOS Calm card
+- Breathe with the World card
+- Connect with people who vibrate like you card
+- emotional check-in grid below
+- recommendation card
+- bottom navigation
+- colors
+- current visual design
+
+Only update the top brand alignment, headline text, and replace the yellow orb with the emotional avatar cluster.
+
+---
+
+SPANISH COPY
+
+When the app is in Español, use:
+
+Brand:
+THE WORLD MEDITATES
+
+Headline:
+¿Cómo te sentís en este momento?
+
+---
+
+ENGLISH COPY
+
+When the app is in English, use:
+
+Brand:
+THE WORLD MEDITATES
+
+Headline:
+How are you feeling right now?
+
+---
+
+IMPORTANT
+
+Do not change the overall design direction.
+
+Do not redesign the avatars.
+
+Do not change the palette.
+
+Do not change the cards.
+
+Do not change the navigation.
+
+Only make this top Home section more emotionally clear and centered around the avatar characters.
