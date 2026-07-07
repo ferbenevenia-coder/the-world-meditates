@@ -2,7 +2,7 @@ import { LinearGradient } from "expo-linear-gradient";
 import React, { useRef } from "react";
 import {
   Animated,
-  ImageBackground,
+  Image,
   Platform,
   Pressable,
   StyleSheet,
@@ -31,57 +31,49 @@ export function CoverScreen() {
 
   return (
     <Animated.View style={[styles.root, { opacity: fadeAnim }]}>
-      <ImageBackground
-        source={COVER_IMAGE}
-        style={styles.image}
-        resizeMode="cover"
-      >
-        {/* Bottom gradient overlay — ensures text is readable over the image */}
+      {/* Deep space background */}
+      <View style={styles.background} />
+
+      {/* Image fills all available space above the panel, centered with contain */}
+      <View style={styles.imageContainer}>
+        <Image
+          source={COVER_IMAGE}
+          style={styles.image}
+          resizeMode="contain"
+        />
+      </View>
+
+      {/* Bottom panel: subtle gradient fade then inspiration + buttons */}
+      <View style={[styles.panel, { paddingBottom: insets.bottom + (isWeb ? 36 : 28) }]}>
         <LinearGradient
-          colors={["transparent", "rgba(2,0,12,0.55)", "rgba(2,0,12,0.88)"]}
-          locations={[0.45, 0.72, 1]}
-          style={styles.overlay}
+          colors={["transparent", "rgba(2,0,14,0.80)", "rgba(2,0,14,1)"]}
+          locations={[0, 0.3, 0.75]}
+          style={StyleSheet.absoluteFillObject}
+          pointerEvents="none"
         />
 
-        {/* Bottom content area */}
-        <View
-          style={[
-            styles.bottom,
-            { paddingBottom: insets.bottom + (isWeb ? 36 : 32) },
-          ]}
-        >
-          {/* Inspiration text */}
-          <Text style={styles.inspiration}>{t("cover_inspiration")}</Text>
+        <Text style={styles.inspiration}>{t("cover_inspiration")}</Text>
 
-          {/* Thin gold divider */}
-          <View style={styles.divider} />
+        <View style={styles.divider} />
 
-          {/* Language buttons */}
-          <View style={styles.buttonsRow}>
-            <Pressable
-              style={({ pressed }) => [
-                styles.langButton,
-                pressed && styles.langButtonPressed,
-              ]}
-              onPress={() => handleEnter("en")}
-            >
-              <Text style={styles.langButtonText}>{t("cover_enter_en")}</Text>
-            </Pressable>
+        <View style={styles.buttonsRow}>
+          <Pressable
+            style={({ pressed }) => [styles.langButton, pressed && styles.langButtonPressed]}
+            onPress={() => handleEnter("en")}
+          >
+            <Text style={styles.langButtonText}>{t("cover_enter_en")}</Text>
+          </Pressable>
 
-            <View style={styles.buttonGap} />
+          <View style={{ width: 12 }} />
 
-            <Pressable
-              style={({ pressed }) => [
-                styles.langButton,
-                pressed && styles.langButtonPressed,
-              ]}
-              onPress={() => handleEnter("es-ar")}
-            >
-              <Text style={styles.langButtonText}>{t("cover_enter_es")}</Text>
-            </Pressable>
-          </View>
+          <Pressable
+            style={({ pressed }) => [styles.langButton, pressed && styles.langButtonPressed]}
+            onPress={() => handleEnter("es-ar")}
+          >
+            <Text style={styles.langButtonText}>{t("cover_enter_es")}</Text>
+          </Pressable>
         </View>
-      </ImageBackground>
+      </View>
     </Animated.View>
   );
 }
@@ -90,53 +82,61 @@ const styles = StyleSheet.create({
   root: {
     ...StyleSheet.absoluteFillObject,
     zIndex: 9999,
+    flexDirection: "column",
+  },
+  background: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: "#02000E",
+  },
+  imageContainer: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
   },
   image: {
-    flex: 1,
-    justifyContent: "flex-end",
+    width: "100%",
+    height: "100%",
   },
-  overlay: {
-    ...StyleSheet.absoluteFillObject,
-  },
-  bottom: {
+  panel: {
+    width: "100%",
     paddingHorizontal: 26,
-    gap: 16,
+    paddingTop: 52,
+    paddingBottom: 28,
+    gap: 14,
     alignItems: "center",
+    overflow: "hidden",
   },
   inspiration: {
     fontFamily: "Inter_400Regular",
-    fontSize: 12,
-    lineHeight: 18,
+    fontSize: 11.5,
+    lineHeight: 17,
     textAlign: "center",
-    color: "rgba(247,241,227,0.55)",
+    color: "rgba(247,241,227,0.50)",
     fontStyle: "italic",
-    paddingHorizontal: 6,
+    paddingHorizontal: 4,
   },
   divider: {
-    width: 56,
+    width: 52,
     height: StyleSheet.hairlineWidth,
-    backgroundColor: "rgba(255,210,31,0.45)",
+    backgroundColor: "rgba(255,210,31,0.40)",
   },
   buttonsRow: {
     flexDirection: "row",
     width: "100%",
   },
-  buttonGap: {
-    width: 12,
-  },
   langButton: {
     flex: 1,
-    paddingVertical: 15,
+    paddingVertical: 14,
     borderRadius: 16,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "rgba(8,4,28,0.60)",
+    backgroundColor: "rgba(8,4,28,0.65)",
     borderWidth: 1,
-    borderColor: "rgba(255,210,31,0.40)",
+    borderColor: "rgba(255,210,31,0.38)",
   },
   langButtonPressed: {
-    backgroundColor: "rgba(255,210,31,0.18)",
-    borderColor: "rgba(255,210,31,0.80)",
+    backgroundColor: "rgba(255,210,31,0.16)",
+    borderColor: "rgba(255,210,31,0.78)",
   },
   langButtonText: {
     fontFamily: "Inter_600SemiBold",
