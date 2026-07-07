@@ -15,6 +15,11 @@ import { useLanguage } from "@/context/LanguageContext";
 
 const COVER_IMAGE = require("../assets/images/cover.png");
 
+// Image is 853×1844 (aspect 0.463). Screen is ~428×844 (aspect 0.507).
+// resizeMode="cover" fills edge-to-edge by scaling to fit width,
+// cropping only ~10% from top and bottom — both are pure dark space.
+// All key artwork (meditators, title, Earth, tagline) stays fully visible.
+
 export function CoverScreen() {
   const { enterApp, t } = useLanguage();
   const insets = useSafeAreaInsets();
@@ -31,27 +36,33 @@ export function CoverScreen() {
 
   return (
     <Animated.View style={[styles.root, { opacity: fadeAnim }]}>
-      {/* Deep space background */}
+      {/* Deep space background under the image */}
       <View style={styles.background} />
 
-      {/* Image fills all available space above the panel, centered with contain */}
-      <View style={styles.imageContainer}>
+      {/* Full-bleed wrapper — explicit fill so cover mode works on web */}
+      <View style={styles.imageWrapper}>
         <Image
           source={COVER_IMAGE}
           style={styles.image}
-          resizeMode="contain"
+          resizeMode="cover"
         />
       </View>
 
-      {/* Bottom panel: subtle gradient fade then inspiration + buttons */}
-      <View style={[styles.panel, { paddingBottom: insets.bottom + (isWeb ? 36 : 28) }]}>
-        <LinearGradient
-          colors={["transparent", "rgba(2,0,14,0.80)", "rgba(2,0,14,1)"]}
-          locations={[0, 0.3, 0.75]}
-          style={StyleSheet.absoluteFillObject}
-          pointerEvents="none"
-        />
+      {/* Gradient scrim over the bottom ~40% so the panel is readable */}
+      <LinearGradient
+        colors={["transparent", "rgba(2,0,14,0.55)", "rgba(2,0,14,0.95)"]}
+        locations={[0.38, 0.65, 0.86]}
+        style={styles.scrim}
+        pointerEvents="none"
+      />
 
+      {/* Bottom panel — floats over the lower image region */}
+      <View
+        style={[
+          styles.panel,
+          { paddingBottom: insets.bottom + (isWeb ? 36 : 28) },
+        ]}
+      >
         <View style={styles.inspirationCard}>
           <Text style={styles.inspiration}>{t("cover_inspiration")}</Text>
         </View>
@@ -60,7 +71,10 @@ export function CoverScreen() {
 
         <View style={styles.buttonsRow}>
           <Pressable
-            style={({ pressed }) => [styles.langButton, pressed && styles.langButtonPressed]}
+            style={({ pressed }) => [
+              styles.langButton,
+              pressed && styles.langButtonPressed,
+            ]}
             onPress={() => handleEnter("en")}
           >
             <Text style={styles.langButtonText}>{t("cover_enter_en")}</Text>
@@ -69,7 +83,10 @@ export function CoverScreen() {
           <View style={{ width: 12 }} />
 
           <Pressable
-            style={({ pressed }) => [styles.langButton, pressed && styles.langButtonPressed]}
+            style={({ pressed }) => [
+              styles.langButton,
+              pressed && styles.langButtonPressed,
+            ]}
             onPress={() => handleEnter("es-ar")}
           >
             <Text style={styles.langButtonText}>{t("cover_enter_es")}</Text>
@@ -84,29 +101,35 @@ const styles = StyleSheet.create({
   root: {
     ...StyleSheet.absoluteFillObject,
     zIndex: 9999,
-    flexDirection: "column",
   },
   background: {
     ...StyleSheet.absoluteFillObject,
     backgroundColor: "#02000E",
   },
-  imageContainer: {
-    flex: 1,
-    alignItems: "center",
-    justifyContent: "center",
+  imageWrapper: {
+    ...StyleSheet.absoluteFillObject,
+    overflow: "hidden",
   },
   image: {
     width: "100%",
     height: "100%",
   },
+  scrim: {
+    position: "absolute",
+    left: 0,
+    right: 0,
+    bottom: 0,
+    height: "48%",
+  },
   panel: {
-    width: "100%",
+    position: "absolute",
+    left: 0,
+    right: 0,
+    bottom: 0,
     paddingHorizontal: 26,
-    paddingTop: 52,
-    paddingBottom: 28,
+    paddingTop: 16,
     gap: 14,
     alignItems: "center",
-    overflow: "hidden",
   },
   inspirationCard: {
     backgroundColor: "rgba(0,0,0,0.38)",
