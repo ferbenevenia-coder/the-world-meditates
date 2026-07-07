@@ -1,13 +1,11 @@
-import { Feather } from "@expo/vector-icons";
 import { router } from "expo-router";
 import React, { useState } from "react";
-import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Platform, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { BreathingOrb } from "@/components/BreathingOrb";
 import { CinematicCard } from "@/components/CinematicCard";
 import { EmotionChip } from "@/components/EmotionChip";
-import { GlassCard } from "@/components/GlassCard";
 import { MeditationCard } from "@/components/MeditationCard";
 import { SectionHeader } from "@/components/SectionHeader";
 import { useColors } from "@/hooks/useColors";
@@ -30,11 +28,13 @@ export default function HomeScreen() {
         ]}
         showsVerticalScrollIndicator={false}
       >
+        {/* Header */}
         <View style={styles.header}>
           <Text style={[styles.eyebrow, { color: colors.orange }]}>THE WORLD MEDITATES</Text>
           <Text style={[styles.greeting, { color: colors.foreground }]}>{t("home_headline")}</Text>
         </View>
 
+        {/* Breathing orb + live count */}
         <View style={styles.orbSection}>
           <BreathingOrb size={130} />
           <View style={styles.orbTextBlock}>
@@ -47,16 +47,31 @@ export default function HomeScreen() {
           </View>
         </View>
 
+        {/* ── Four main cards ── */}
         <View style={styles.cardsStack}>
+          {/* 1. Angels in Action — hot pink */}
           <CinematicCard
-            title={t("card_meditate_title")}
-            subtitle={t("card_meditate_sub")}
-            icon="sun"
-            gradient={["#FF4E1F", "#E03510"]}
+            title={t("card_angels_title")}
+            subtitle={t("card_angels_sub")}
+            icon="heart"
+            gradient={["#FF4FA3", "#D4287E"]}
             textDark={false}
-            onPress={() => router.push("/(tabs)/meditate")}
-            testID="card-meditate-by-emotion"
+            onPress={() => router.push("/angels-in-action")}
+            testID="card-angels-in-action"
           />
+
+          {/* 2. SOS Calm — orange */}
+          <CinematicCard
+            title={t("card_sos_title")}
+            subtitle={t("card_sos_sub")}
+            icon="feather"
+            gradient={["#FF4E1F", "#C8290A"]}
+            textDark={false}
+            onPress={() => router.push("/sos-calm")}
+            testID="card-sos-calm"
+          />
+
+          {/* 3. Breathe with the World — gold */}
           <CinematicCard
             title={t("card_world_title")}
             subtitle={t("card_world_sub")}
@@ -66,17 +81,20 @@ export default function HomeScreen() {
             onPress={() => router.push("/(tabs)/world")}
             testID="card-breathe-with-world"
           />
+
+          {/* 4. Connect — aqua */}
           <CinematicCard
             title={t("card_connect_title")}
             subtitle={t("card_connect_sub")}
-            icon="heart"
+            icon="users"
             gradient={["#21D6C5", "#0DBDAE"]}
             textDark={true}
             onPress={() => router.push("/(tabs)/community")}
-            testID="card-connect-serve"
+            testID="card-connect-vibrate"
           />
         </View>
 
+        {/* Emotion check-in */}
         <View>
           <SectionHeader title={t("home_howfeeling")} subtitle={t("home_howfeeling_sub")} />
           <View style={styles.emotionGrid}>
@@ -91,23 +109,11 @@ export default function HomeScreen() {
           </View>
         </View>
 
+        {/* Daily recommendation */}
         <View>
           <SectionHeader title={t("home_today_rec")} subtitle={t("home_today_rec_sub")} />
           <MeditationCard meditation={dailyRecommendation} />
         </View>
-
-        <Pressable onPress={() => router.push("/sos-calm")}>
-          <GlassCard style={styles.sosBanner}>
-            <View style={[styles.sosIconWrap, { backgroundColor: "rgba(255,78,31,0.16)" }]}>
-              <Feather name="feather" size={18} color={colors.orange} />
-            </View>
-            <View style={styles.sosTextBlock}>
-              <Text style={[styles.sosTitle, { color: colors.foreground }]}>{t("home_sos_title")}</Text>
-              <Text style={[styles.sosSubtitle, { color: colors.mutedForeground }]}>{t("home_sos_sub")}</Text>
-            </View>
-            <Feather name="arrow-right" size={18} color={colors.orange} />
-          </GlassCard>
-        </Pressable>
       </ScrollView>
     </View>
   );
@@ -125,9 +131,4 @@ const styles = StyleSheet.create({
   orbLabel: { fontFamily: "Inter_400Regular", fontSize: 13 },
   cardsStack: { gap: 14 },
   emotionGrid: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
-  sosBanner: { flexDirection: "row", alignItems: "center", gap: 14 },
-  sosIconWrap: { width: 42, height: 42, borderRadius: 21, alignItems: "center", justifyContent: "center" },
-  sosTextBlock: { flex: 1, gap: 3 },
-  sosTitle: { fontFamily: "Inter_600SemiBold", fontSize: 14.5 },
-  sosSubtitle: { fontFamily: "Inter_400Regular", fontSize: 12, lineHeight: 16 },
 });

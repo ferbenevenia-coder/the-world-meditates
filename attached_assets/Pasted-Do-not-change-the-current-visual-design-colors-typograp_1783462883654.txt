@@ -1,0 +1,268 @@
+Do not change the current visual design, colors, typography, card style, layout style, avatar style, navigation style, or overall look and feel.
+
+Keep the current design exactly as it is.
+
+Only make the following content, order, and entry screen changes.
+
+---
+
+CREATE INITIAL COVER SCREEN
+
+Add a new initial cover / splash screen before entering the app.
+
+Use the uploaded image as the full-screen cover image for the app.
+
+The cover image is the official visual entry for The World Meditates.
+
+The cover should show the uploaded artwork with:
+- The World Meditates
+- glowing meditators
+- glowing Earth
+- “Millions breathing as 1”
+
+Do not redesign the image.
+Do not recreate it.
+Use the uploaded image as the cover background.
+
+On top of this cover screen, add two clear language buttons:
+
+English
+Español
+
+The user must press either English or Español to enter the app.
+
+If the user taps English, the app opens in English.
+
+If the user taps Español, the app opens in Español Argentino.
+
+Use “Español” on the button, but inside the app use Argentine Spanish with voseo.
+
+The buttons should be elegant, visible, and easy to tap.
+
+They should sit over the cover image without ruining the image.
+
+Use a premium style:
+- subtle dark translucent background
+- soft gold or white border
+- clean typography
+- centered near the lower part of the screen
+
+---
+
+ADD INSPIRATION TEXT ON COVER
+
+On the initial cover screen, below the Earth / world image, add this text:
+
+English version:
+“This app was built and inspired by the wisdom and teachings of Gurudev Sri Sri Ravi Shankar.”
+
+Spanish version:
+“Esta app fue construida e inspirada en la sabiduría y las enseñanzas de Gurudev Sri Sri Ravi Shankar.”
+
+Place this text below the world image, near the bottom of the cover screen, above or near the language buttons if possible.
+
+Make it subtle, elegant, respectful, and readable.
+
+Use small warm ivory or soft gold text.
+
+Important:
+Do not imply this is an official app.
+Do not imply official endorsement.
+Do not imply official partnership.
+Do not write “official”, “approved by”, or “in partnership with”.
+
+Only use the inspiration wording above.
+
+---
+
+LANGUAGE SETTINGS
+
+The app must support:
+
+English
+Español Argentino
+
+When Español is selected, use Argentine Spanish, not neutral Spanish.
+
+Use:
+- vos
+- sentís
+- elegí
+- respirá
+- conectá
+- ayudá
+- sumate
+- conocé
+
+Do not use:
+- tú
+- sientes
+- elige
+- respira
+- conecta
+- únete
+
+---
+
+HOME SCREEN CARD ORDER
+
+Do not change the current design.
+
+Only reorder and rename the main cards on the Home screen.
+
+The first main card must be:
+
+1. Ángeles en Acción / Angels in Action
+
+This card must go where “Breathe with the World / Respirá con el mundo” currently is.
+
+Angels in Action means service.
+Angels in Action is the “serve / help others” feature.
+
+---
+
+The second main card must be:
+
+2. SOS Calma / SOS Calm
+
+This card must go where “Connect & Serve / Conectá y serví” currently is.
+
+SOS Calm is for immediate emotional support when the user feels overwhelmed.
+
+---
+
+The third main card must be:
+
+3. Respirá con el mundo / Breathe with the World
+
+This card must go below Ángeles en Acción.
+
+---
+
+The fourth main card must be:
+
+4. Conectá con gente que vibre como vos / Connect with people who vibrate like you
+
+This card must go below SOS Calma and below the previous options.
+
+---
+
+FINAL HOME SCREEN ORDER
+
+In Spanish, the Home screen cards must appear in this order:
+
+1. Ángeles en Acción
+Subtitle:
+Ayudá a que alguien que necesita apoyo pueda ser visto.
+
+2. SOS Calma
+Subtitle:
+Apoyo emocional inmediato cuando te sentís sobrepasado.
+
+3. Respirá con el mundo
+Subtitle:
+Sumate a meditaciones globales y sentí millones respirando juntos.
+
+4. Conectá con gente que vibre como vos
+Subtitle:
+Conocé yoguis, meditadores y personas conscientes cerca tuyo o en cualquier parte del mundo.
+
+---
+
+In English, the Home screen cards must appear in this order:
+
+1. Angels in Action
+Subtitle:
+Help someone in need be seen and supported.
+
+2. SOS Calm
+Subtitle:
+Immediate emotional support when you feel overwhelmed.
+
+3. Breathe with the World
+Subtitle:
+Join global meditations and feel millions breathing together.
+
+4. Connect with people who vibrate like you
+Subtitle:
+Meet yogis, meditators, and conscious people near you or anywhere in the world.
+
+---
+
+CLARIFY FEATURE MEANINGS
+
+Angels in Action:
+This is the service / humanitarian help feature.
+It allows users to help someone be seen when they need support.
+This is the “serve others” path.
+
+SOS Calm:
+This is the self-support feature.
+It helps the user calm down in moments of anxiety, panic, stress, fear, sadness, or emotional overwhelm.
+
+Breathe with the World:
+This is the global meditation feature.
+It is for synchronized meditations and feeling millions breathing together.
+
+Connect with people who vibrate like you:
+This is the community / conscious match feature.
+It is for connecting with yogis, meditators, wellness people, spiritual seekers, and conscious people.
+
+---
+
+DO NOT CHANGE DESIGN
+
+Very important:
+
+Do not change:
+- colors
+- fonts
+- spacing
+- card shape
+- card style
+- current animations
+- avatars
+- bottom navigation design
+- current visual direction
+- current visual identity
+
+Only change:
+- initial cover screen
+- language entry buttons
+- inspiration text
+- card order
+- card titles
+- card subtitles
+- language copy
+
+---
+
+BOTTOM NAVIGATION TRANSLATION
+
+Keep the current bottom navigation design.
+
+English:
+Home
+Meditate
+World
+Community
+Profile
+
+Español:
+Inicio
+Meditar
+Mundo
+Comunidad
+Perfil
+
+---
+
+IMPORTANT TECHNICAL NOTE
+
+Do not build backend, authentication, database, payments, real geolocation, real camera, real matching system, or real audio.
+
+This is still a visual prototype.
+
+Use mock data only.
+
+The goal is only to add the cover entry screen, language selection, inspiration text, and correct the Home screen hierarchy without changing the existing design.

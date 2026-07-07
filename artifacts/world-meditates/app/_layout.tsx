@@ -13,21 +13,27 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { KeyboardProvider } from "react-native-keyboard-controller";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
+import { CoverScreen } from "@/components/CoverScreen";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
-import { LanguageProvider } from "@/context/LanguageContext";
+import { LanguageProvider, useLanguage } from "@/context/LanguageContext";
 
 SplashScreen.preventAutoHideAsync();
 
 const queryClient = new QueryClient();
 
 function RootLayoutNav() {
+  const { hasEntered } = useLanguage();
+
   return (
-    <Stack screenOptions={{ headerBackTitle: "Back" }}>
-      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-      <Stack.Screen name="sos-calm" options={{ headerShown: false, presentation: "modal" }} />
-      <Stack.Screen name="angels-in-action" options={{ headerShown: false }} />
-      <Stack.Screen name="report-help" options={{ headerShown: false, presentation: "modal" }} />
-    </Stack>
+    <>
+      <Stack screenOptions={{ headerBackTitle: "Back" }}>
+        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen name="sos-calm" options={{ headerShown: false, presentation: "modal" }} />
+        <Stack.Screen name="angels-in-action" options={{ headerShown: false }} />
+        <Stack.Screen name="report-help" options={{ headerShown: false, presentation: "modal" }} />
+      </Stack>
+      {!hasEntered && <CoverScreen />}
+    </>
   );
 }
 
