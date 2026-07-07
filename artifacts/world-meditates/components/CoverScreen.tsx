@@ -7,6 +7,7 @@ import {
   Pressable,
   StyleSheet,
   Text,
+  useWindowDimensions,
   View,
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -15,16 +16,25 @@ import { useLanguage } from "@/context/LanguageContext";
 
 const COVER_IMAGE = require("../assets/images/cover.png");
 
-// Image is 853×1844 (aspect 0.463). Screen is ~428×844 (aspect 0.507).
-// resizeMode="cover" fills edge-to-edge by scaling to fit width,
-// cropping only ~10% from top and bottom — both are pure dark space.
-// All key artwork (meditators, title, Earth, tagline) stays fully visible.
+// Image native size: 853 × 1844  (aspect 0.4626)
+const IMG_W = 853;
+const IMG_H = 1844;
 
 export function CoverScreen() {
   const { enterApp, t } = useLanguage();
   const insets = useSafeAreaInsets();
   const isWeb = Platform.OS === "web";
   const fadeAnim = useRef(new Animated.Value(1)).current;
+  const { width: screenW, height: screenH } = useWindowDimensions();
+
+  // Scale to fill full width, maintain aspect ratio
+  const displayW = screenW;
+  const displayH = Math.round(displayW * (IMG_H / IMG_W)); // ~925 on 428px wide screen
+
+  // Default cover centres vertically: imageTop = (screenH - displayH) / 2 (negative)
+  // Shift image UP by 60px extra so the composition feels balanced.
+  const SHIFT_UP = 60;
+  const imageTop = Math.round((screenH - displayH) / 2) - SHIFT_UP;
 
   const handleEnter = (lang: "en" | "es-ar") => {
     Animated.timing(fadeAnim, {
@@ -36,19 +46,19 @@ export function CoverScreen() {
 
   return (
     <Animated.View style={[styles.root, { opacity: fadeAnim }]}>
-      {/* Deep space background under the image */}
+      {/* Deep space background */}
       <View style={styles.background} />
 
-      {/* Full-bleed wrapper — explicit fill so cover mode works on web */}
-      <View style={styles.imageWrapper}>
+      {/* Image — explicit pixel dimensions + vertical offset for precise centering */}
+      <View style={styles.clip}>
         <Image
           source={COVER_IMAGE}
-          style={styles.image}
-          resizeMode="cover"
+          style={{ position: "absolute", top: imageTop, left: 0, width: displayW, height: displayH }}
+          resizeMode="stretch"
         />
       </View>
 
-      {/* Gradient scrim over the bottom ~40% so the panel is readable */}
+      {/* Gradient scrim over the bottom portion so the panel is readable */}
       <LinearGradient
         colors={["transparent", "rgba(2,0,14,0.55)", "rgba(2,0,14,0.95)"]}
         locations={[0.38, 0.65, 0.86]}
@@ -56,7 +66,7 @@ export function CoverScreen() {
         pointerEvents="none"
       />
 
-      {/* Bottom panel — floats over the lower image region */}
+      {/* Bottom panel */}
       <View
         style={[
           styles.panel,
@@ -106,13 +116,9 @@ const styles = StyleSheet.create({
     ...StyleSheet.absoluteFillObject,
     backgroundColor: "#02000E",
   },
-  imageWrapper: {
+  clip: {
     ...StyleSheet.absoluteFillObject,
     overflow: "hidden",
-  },
-  image: {
-    width: "100%",
-    height: "100%",
   },
   scrim: {
     position: "absolute",
