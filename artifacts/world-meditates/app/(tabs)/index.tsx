@@ -1,7 +1,7 @@
 import { Feather } from "@expo/vector-icons";
 import { router } from "expo-router";
 import React, { useState } from "react";
-import { Platform, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { BreathingOrb } from "@/components/BreathingOrb";
@@ -24,17 +24,19 @@ export default function HomeScreen() {
       <ScrollView
         contentContainerStyle={[
           styles.content,
-          { paddingTop: insets.top + (isWeb ? 67 : 20), paddingBottom: insets.bottom + (isWeb ? 118 : 110) },
+          { paddingTop: insets.top + (isWeb ? 67 : 24), paddingBottom: insets.bottom + (isWeb ? 118 : 110) },
         ]}
         showsVerticalScrollIndicator={false}
       >
+        {/* Header */}
         <View style={styles.header}>
-          <Text style={[styles.eyebrow, { color: colors.violetSoft }]}>THE WORLD MEDITATES</Text>
+          <Text style={[styles.eyebrow, { color: colors.orange }]}>THE WORLD MEDITATES</Text>
           <Text style={[styles.greeting, { color: colors.foreground }]}>
-            Three ways to arrive today.
+            Three ways to{"\n"}arrive today.
           </Text>
         </View>
 
+        {/* Breathing orb + global counter */}
         <View style={styles.orbSection}>
           <BreathingOrb size={130} />
           <View style={styles.orbTextBlock}>
@@ -47,12 +49,14 @@ export default function HomeScreen() {
           </View>
         </View>
 
+        {/* Three hero cards — bold solid colors */}
         <View style={styles.cardsStack}>
           <CinematicCard
             title="Meditate by Emotion"
             subtitle="Choose how you feel and receive the right meditation."
             icon="sun"
-            gradient={[colors.violet, colors.violetSoft]}
+            gradient={["#FF4E1F", "#E03510"]}
+            textDark={false}
             onPress={() => router.push("/(tabs)/meditate")}
             testID="card-meditate-by-emotion"
           />
@@ -60,20 +64,23 @@ export default function HomeScreen() {
             title="Breathe with the World"
             subtitle="Join global meditations and feel millions breathing together."
             icon="globe"
-            gradient={[colors.dawnBlue, colors.violetSoft]}
+            gradient={["#FFD21F", "#F0C000"]}
+            textDark={true}
             onPress={() => router.push("/(tabs)/world")}
             testID="card-breathe-with-world"
           />
           <CinematicCard
             title="Connect & Serve"
-            subtitle="Meet conscious people, join wellness circles, and help others through Angels in Action."
+            subtitle="Meet conscious people, join wellness circles, and help others."
             icon="heart"
-            gradient={[colors.gold, colors.violet]}
+            gradient={["#21D6C5", "#0DBDAE"]}
+            textDark={true}
             onPress={() => router.push("/(tabs)/community")}
             testID="card-connect-serve"
           />
         </View>
 
+        {/* Emotion check-in */}
         <View>
           <SectionHeader title="How are you feeling?" subtitle="A quick check-in helps us guide you gently." />
           <View style={styles.emotionGrid}>
@@ -88,70 +95,70 @@ export default function HomeScreen() {
           </View>
         </View>
 
+        {/* Daily recommendation */}
         <View>
           <SectionHeader title="Today's Recommendation" subtitle="Chosen for this moment." />
           <MeditationCard meditation={dailyRecommendation} />
         </View>
 
-        <GlassCard style={styles.sosBanner}>
-          <View style={[styles.sosIconWrap, { backgroundColor: "rgba(232, 168, 124, 0.14)" }]}>
-            <Feather name="feather" size={18} color={colors.sunrise} />
-          </View>
-          <View style={styles.sosTextBlock}>
-            <Text style={[styles.sosTitle, { color: colors.foreground }]}>Feeling overwhelmed right now?</Text>
-            <Text style={[styles.sosSubtitle, { color: colors.mutedForeground }]}>
-              SOS Calm is a safe space for immediate support.
-            </Text>
-          </View>
-          <Feather
-            name="arrow-right"
-            size={18}
-            color={colors.gold}
-            onPress={() => router.push("/sos-calm")}
-          />
-        </GlassCard>
+        {/* SOS banner */}
+        <Pressable onPress={() => router.push("/sos-calm")}>
+          <GlassCard style={styles.sosBanner}>
+            <View style={[styles.sosIconWrap, { backgroundColor: "rgba(255,78,31,0.16)" }]}>
+              <Feather name="feather" size={18} color={colors.orange} />
+            </View>
+            <View style={styles.sosTextBlock}>
+              <Text style={[styles.sosTitle, { color: colors.foreground }]}>
+                Feeling overwhelmed right now?
+              </Text>
+              <Text style={[styles.sosSubtitle, { color: colors.mutedForeground }]}>
+                SOS Calm is a safe space for immediate support.
+              </Text>
+            </View>
+            <Feather name="arrow-right" size={18} color={colors.orange} />
+          </GlassCard>
+        </Pressable>
       </ScrollView>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-  },
+  screen: { flex: 1 },
   content: {
     paddingHorizontal: 20,
-    gap: 28,
+    gap: 30,
   },
   header: {
-    gap: 6,
+    gap: 8,
   },
   eyebrow: {
-    fontFamily: "Inter_600SemiBold",
-    fontSize: 11.5,
-    letterSpacing: 1.4,
+    fontFamily: "Inter_700Bold",
+    fontSize: 12,
+    letterSpacing: 2,
   },
   greeting: {
     fontFamily: "Inter_700Bold",
-    fontSize: 26,
-    lineHeight: 32,
+    fontSize: 30,
+    lineHeight: 36,
+    letterSpacing: -0.5,
   },
   orbSection: {
     alignItems: "center",
-    gap: 14,
-    paddingVertical: 6,
+    gap: 16,
+    paddingVertical: 4,
   },
   orbTextBlock: {
     alignItems: "center",
-    gap: 2,
+    gap: 3,
   },
   orbCount: {
     fontFamily: "Inter_700Bold",
-    fontSize: 22,
+    fontSize: 24,
   },
   orbLabel: {
     fontFamily: "Inter_400Regular",
-    fontSize: 12.5,
+    fontSize: 13,
   },
   cardsStack: {
     gap: 14,
@@ -167,15 +174,15 @@ const styles = StyleSheet.create({
     gap: 14,
   },
   sosIconWrap: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
+    width: 42,
+    height: 42,
+    borderRadius: 21,
     alignItems: "center",
     justifyContent: "center",
   },
   sosTextBlock: {
     flex: 1,
-    gap: 2,
+    gap: 3,
   },
   sosTitle: {
     fontFamily: "Inter_600SemiBold",
@@ -184,5 +191,6 @@ const styles = StyleSheet.create({
   sosSubtitle: {
     fontFamily: "Inter_400Regular",
     fontSize: 12,
+    lineHeight: 16,
   },
 });

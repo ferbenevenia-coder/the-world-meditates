@@ -3,24 +3,33 @@ import { Feather } from "@expo/vector-icons";
 import React from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
-import { useColors } from "@/hooks/useColors";
-
 type CinematicCardProps = {
   title: string;
   subtitle: string;
   icon: keyof typeof Feather.glyphMap;
-  /** Subtle tint gradient — used as a low-opacity overlay on dark glass, NOT a solid fill. */
   gradient: [string, string];
+  /** Use dark (black) text — for light-colored cards like yellow or aqua */
+  textDark?: boolean;
   onPress?: () => void;
   testID?: string;
 };
 
 /**
- * Dark glassmorphism hero card with a subtle gradient tint accent and glowing
- * border. Used on the Home screen for the three core experiences.
+ * Bold editorial hero card — vivid solid gradient background,
+ * strong rounded corners, high-contrast typography.
  */
-export function CinematicCard({ title, subtitle, icon, gradient, onPress, testID }: CinematicCardProps) {
-  const colors = useColors();
+export function CinematicCard({
+  title,
+  subtitle,
+  icon,
+  gradient,
+  textDark = false,
+  onPress,
+  testID,
+}: CinematicCardProps) {
+  const textColor    = textDark ? "#050505" : "#FFFFFF";
+  const subtextColor = textDark ? "rgba(5,5,5,0.68)" : "rgba(255,255,255,0.78)";
+  const badgeBg      = textDark ? "rgba(0,0,0,0.13)" : "rgba(255,255,255,0.18)";
 
   return (
     <Pressable
@@ -28,50 +37,30 @@ export function CinematicCard({ title, subtitle, icon, gradient, onPress, testID
       testID={testID}
       style={({ pressed }) => [
         styles.wrapper,
-        { opacity: pressed ? 0.88 : 1, transform: [{ scale: pressed ? 0.985 : 1 }] },
+        { opacity: pressed ? 0.92 : 1, transform: [{ scale: pressed ? 0.975 : 1 }] },
       ]}
     >
-      <View
-        style={[
-          styles.card,
-          {
-            backgroundColor: colors.card,
-            borderRadius: colors.radius + 4,
-            borderColor: colors.glassBorder,
-          },
-        ]}
+      <LinearGradient
+        colors={gradient}
+        start={{ x: 0, y: 0 }}
+        end={{ x: 1, y: 1 }}
+        style={styles.card}
       >
-        {/* Subtle gradient tint overlay — brings warmth without heavy blocks */}
-        <LinearGradient
-          colors={[gradient[0] + "22", gradient[1] + "14"]}
-          start={{ x: 0, y: 0 }}
-          end={{ x: 1, y: 1 }}
-          style={[StyleSheet.absoluteFill, { borderRadius: colors.radius + 4 }]}
-        />
-
-        {/* Top accent glow line */}
-        <LinearGradient
-          colors={[gradient[0] + "55", gradient[1] + "00"]}
-          start={{ x: 0, y: 0 }}
-          end={{ x: 1, y: 0 }}
-          style={[styles.accentLine, { borderTopLeftRadius: colors.radius + 4, borderTopRightRadius: colors.radius + 4 }]}
-        />
-
         {/* Icon badge */}
-        <View style={[styles.iconBadge, { backgroundColor: "rgba(90, 79, 207, 0.22)" }]}>
-          <Feather name={icon} size={18} color={colors.gold} />
+        <View style={[styles.iconBadge, { backgroundColor: badgeBg }]}>
+          <Feather name={icon} size={26} color={textColor} />
         </View>
 
         <View style={styles.textBlock}>
-          <Text style={[styles.title, { color: colors.foreground }]}>{title}</Text>
-          <Text style={[styles.subtitle, { color: colors.mutedForeground }]}>{subtitle}</Text>
+          <Text style={[styles.title, { color: textColor }]}>{title}</Text>
+          <Text style={[styles.subtitle, { color: subtextColor }]}>{subtitle}</Text>
         </View>
 
         {/* Arrow */}
-        <View style={styles.arrow}>
-          <Feather name="arrow-up-right" size={17} color={colors.gold} />
+        <View style={[styles.arrowBadge, { backgroundColor: badgeBg }]}>
+          <Feather name="arrow-up-right" size={16} color={textColor} />
         </View>
-      </View>
+      </LinearGradient>
     </Pressable>
   );
 }
@@ -81,42 +70,43 @@ const styles = StyleSheet.create({
     width: "100%",
   },
   card: {
-    padding: 22,
-    minHeight: 130,
+    padding: 24,
+    minHeight: 162,
+    borderRadius: 28,
     justifyContent: "space-between",
-    borderWidth: 1,
     overflow: "hidden",
   },
-  accentLine: {
-    position: "absolute",
-    top: 0,
-    left: 0,
-    right: 0,
-    height: 1.5,
-  },
   iconBadge: {
-    width: 38,
-    height: 38,
-    borderRadius: 19,
+    width: 50,
+    height: 50,
+    borderRadius: 25,
     alignItems: "center",
     justifyContent: "center",
+    alignSelf: "flex-start",
   },
   textBlock: {
-    gap: 5,
-    marginTop: 14,
+    gap: 6,
+    marginTop: 16,
   },
   title: {
     fontFamily: "Inter_700Bold",
-    fontSize: 18.5,
+    fontSize: 22,
+    lineHeight: 27,
+    letterSpacing: -0.3,
   },
   subtitle: {
     fontFamily: "Inter_400Regular",
     fontSize: 13,
-    lineHeight: 18,
+    lineHeight: 18.5,
   },
-  arrow: {
+  arrowBadge: {
     position: "absolute",
-    top: 20,
-    right: 20,
+    top: 22,
+    right: 22,
+    width: 36,
+    height: 36,
+    borderRadius: 18,
+    alignItems: "center",
+    justifyContent: "center",
   },
 });

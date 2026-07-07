@@ -10,19 +10,19 @@ export type Emotion = {
 };
 
 export const emotions: Emotion[] = [
-  { id: "anxious",   label: "Anxious",   color: "#7EB8C9" },
-  { id: "stressed",  label: "Stressed",  color: "#8A9FB8" },
-  { id: "sad",       label: "Sad",       color: "#7088B8" },
-  { id: "angry",     label: "Angry",     color: "#C47850" },
-  { id: "fearful",   label: "Fearful",   color: "#7860B8" },
-  { id: "exhausted", label: "Exhausted", color: "#9880C8" },
-  { id: "lonely",    label: "Lonely",    color: "#6080A8" },
-  { id: "confused",  label: "Confused",  color: "#9078B0" },
-  { id: "grateful",  label: "Grateful",  color: "#D8B860" },
-  { id: "love",      label: "Love",      color: "#C87898" },
-  { id: "hopeful",   label: "Hopeful",   color: "#E8A878" },
-  { id: "peaceful",  label: "Peaceful",  color: "#80A898" },
-  { id: "joyful",    label: "Joyful",    color: "#D8C058" },
+  { id: "anxious",   label: "Anxious",   color: "#6EE7F9" },
+  { id: "stressed",  label: "Stressed",  color: "#FFB84D" },
+  { id: "sad",       label: "Sad",       color: "#6FA8FF" },
+  { id: "angry",     label: "Angry",     color: "#FF5C5C" },
+  { id: "fearful",   label: "Fearful",   color: "#9B7CFF" },
+  { id: "exhausted", label: "Exhausted", color: "#B8A8E0" },
+  { id: "lonely",    label: "Lonely",    color: "#5D8CFF" },
+  { id: "confused",  label: "Confused",  color: "#C084FC" },
+  { id: "grateful",  label: "Grateful",  color: "#FFD166" },
+  { id: "love",      label: "Love",      color: "#FF7AB6" },
+  { id: "hopeful",   label: "Hopeful",   color: "#FFB703" },
+  { id: "peaceful",  label: "Peaceful",  color: "#64D6A2" },
+  { id: "joyful",    label: "Joyful",    color: "#FFE45E" },
 ];
 
 export type Meditation = {
@@ -62,16 +62,16 @@ export type WellnessCircle = {
 };
 
 export const wellnessCircles: WellnessCircle[] = [
-  { id: "c1", name: "Meditation",          description: "Daily sits, silent retreats, and stillness practice.",               members: 18420, nextActivity: "Sunrise sit — tomorrow, 6:00 AM",   icon: "sun" },
-  { id: "c2", name: "Yoga",                description: "Asana, alignment, and mindful movement for every body.",             members: 12980, nextActivity: "Slow flow — Thu, 7:00 PM",          icon: "wind" },
-  { id: "c3", name: "Breathwork",          description: "Conscious breathing to release and regulate.",                       members: 7640,  nextActivity: "Group breath journey — Sat, 9:00 AM", icon: "activity" },
-  { id: "c4", name: "Ayurveda",            description: "Ancient wisdom for balanced, seasonal living.",                      members: 5210,  nextActivity: "Dosha workshop — Mon, 5:00 PM",       icon: "feather" },
-  { id: "c5", name: "Spiritual Growth",    description: "Study, reflection, and awakening together.",                         members: 9870,  nextActivity: "Full moon circle — Fri, 8:00 PM",     icon: "star" },
-  { id: "c6", name: "Conscious Dating",    description: "Values-first connection for spiritual seekers.",                     members: 4310,  nextActivity: "Virtual mixer — Wed, 7:30 PM",        icon: "heart" },
-  { id: "c7", name: "Healthy Lifestyle",   description: "Nourishment, movement, and mindful habits.",                         members: 8890,  nextActivity: "Nutrition talk — Tue, 6:00 PM",       icon: "activity" },
-  { id: "c8", name: "Plant-Based Living",  description: "Compassionate eating for people and planet.",                        members: 6150,  nextActivity: "Recipe swap — Sun, 4:00 PM",          icon: "sunrise" },
-  { id: "c9", name: "Service & Volunteering", description: "Turning compassion into real-world action.",                      members: 3980,  nextActivity: "Community clean-up — Sat, 10:00 AM",  icon: "heart" },
-  { id: "c10", name: "Global Peace Events", description: "Collective meditations for world peace.",                            members: 21030, nextActivity: "World Peace Sit — Sun, 12:00 PM UTC",  icon: "globe" },
+  { id: "c1",  name: "Meditation",             description: "Daily sits, silent retreats, and stillness practice.",               members: 18420, nextActivity: "Sunrise sit — tomorrow, 6:00 AM",    icon: "sun" },
+  { id: "c2",  name: "Yoga",                   description: "Asana, alignment, and mindful movement for every body.",             members: 12980, nextActivity: "Slow flow — Thu, 7:00 PM",           icon: "wind" },
+  { id: "c3",  name: "Breathwork",             description: "Conscious breathing to release and regulate.",                       members: 7640,  nextActivity: "Group breath journey — Sat, 9:00 AM",  icon: "activity" },
+  { id: "c4",  name: "Ayurveda",               description: "Ancient wisdom for balanced, seasonal living.",                      members: 5210,  nextActivity: "Dosha workshop — Mon, 5:00 PM",        icon: "feather" },
+  { id: "c5",  name: "Spiritual Growth",       description: "Study, reflection, and awakening together.",                         members: 9870,  nextActivity: "Full moon circle — Fri, 8:00 PM",      icon: "star" },
+  { id: "c6",  name: "Conscious Dating",       description: "Values-first connection for spiritual seekers.",                     members: 4310,  nextActivity: "Virtual mixer — Wed, 7:30 PM",         icon: "heart" },
+  { id: "c7",  name: "Healthy Lifestyle",      description: "Nourishment, movement, and mindful habits.",                         members: 8890,  nextActivity: "Nutrition talk — Tue, 6:00 PM",        icon: "activity" },
+  { id: "c8",  name: "Plant-Based Living",     description: "Compassionate eating for people and planet.",                        members: 6150,  nextActivity: "Recipe swap — Sun, 4:00 PM",           icon: "sunrise" },
+  { id: "c9",  name: "Service & Volunteering", description: "Turning compassion into real-world action.",                         members: 3980,  nextActivity: "Community clean-up — Sat, 10:00 AM",   icon: "heart" },
+  { id: "c10", name: "Global Peace Events",    description: "Collective meditations for world peace.",                            members: 21030, nextActivity: "World Peace Sit — Sun, 12:00 PM UTC",   icon: "globe" },
 ];
 
 export type Yogi = {
@@ -85,12 +85,12 @@ export type Yogi = {
 };
 
 export const yogis: Yogi[] = [
-  { id: "y1", name: "Amara N.", location: "Lisbon, Portugal",       interests: ["Yoga", "Breathwork"],          style: "Vinyasa & Pranayama",    intention: "Seeking a quiet mind and a steady practice.",       avatarColor: "#8FBFA0" },
-  { id: "y2", name: "Devan R.", location: "Rishikesh, India",       interests: ["Meditation", "Ayurveda"],       style: "Vipassana",              intention: "Sharing stillness with fellow travelers.",           avatarColor: "#E8B75D" },
-  { id: "y3", name: "Mira S.",  location: "Ubud, Bali",             interests: ["Yoga", "Sound Healing"],        style: "Yin & Restorative",      intention: "Healing gently, one breath at a time.",              avatarColor: "#FFB07A" },
-  { id: "y4", name: "Kofi A.",  location: "Cape Town, South Africa", interests: ["Breathwork", "Service"],        style: "Holotropic Breathwork",  intention: "Breathing to release and reconnect.",                avatarColor: "#3E5C8A" },
-  { id: "y5", name: "Lena W.",  location: "Berlin, Germany",        interests: ["Meditation", "Spiritual Growth"], style: "Zen Sitting",           intention: "Simplicity, silence, presence.",                     avatarColor: "#9498C4" },
-  { id: "y6", name: "Tenzin O.", location: "Kathmandu, Nepal",      interests: ["Meditation", "Ayurveda"],       style: "Tibetan Buddhist",       intention: "Walking the path with an open heart.",               avatarColor: "#7C6FA8" },
+  { id: "y1", name: "Amara N.",  location: "Lisbon, Portugal",        interests: ["Yoga", "Breathwork"],          style: "Vinyasa & Pranayama",    intention: "Seeking a quiet mind and a steady practice.",   avatarColor: "#64D6A2" },
+  { id: "y2", name: "Devan R.",  location: "Rishikesh, India",        interests: ["Meditation", "Ayurveda"],       style: "Vipassana",              intention: "Sharing stillness with fellow travelers.",       avatarColor: "#FFD166" },
+  { id: "y3", name: "Mira S.",   location: "Ubud, Bali",              interests: ["Yoga", "Sound Healing"],        style: "Yin & Restorative",      intention: "Healing gently, one breath at a time.",          avatarColor: "#FFB703" },
+  { id: "y4", name: "Kofi A.",   location: "Cape Town, South Africa", interests: ["Breathwork", "Service"],        style: "Holotropic Breathwork",  intention: "Breathing to release and reconnect.",            avatarColor: "#6FA8FF" },
+  { id: "y5", name: "Lena W.",   location: "Berlin, Germany",         interests: ["Meditation", "Spiritual Growth"], style: "Zen Sitting",          intention: "Simplicity, silence, presence.",                 avatarColor: "#9B7CFF" },
+  { id: "y6", name: "Tenzin O.", location: "Kathmandu, Nepal",        interests: ["Meditation", "Ayurveda"],       style: "Tibetan Buddhist",       intention: "Walking the path with an open heart.",           avatarColor: "#C084FC" },
 ];
 
 export type ConsciousMatch = {
@@ -105,11 +105,11 @@ export type ConsciousMatch = {
 };
 
 export const consciousMatches: ConsciousMatch[] = [
-  { id: "cm1", name: "Sofia",  location: "Barcelona, Spain", intention: "Looking to grow alongside someone grounded.",      interests: ["Yoga", "Plant-Based Living"],      practices: ["Meditation", "Journaling"],   connectionTypes: ["Meditation partner", "Conscious dating"],  avatarColor: "#FFB07A" },
-  { id: "cm2", name: "Noah",   location: "Portland, USA",    intention: "Seeking a wellness friend to grow with.",          interests: ["Breathwork", "Service"],           practices: ["Breathwork", "Volunteering"],  connectionTypes: ["Wellness friend", "Volunteer partner"],    avatarColor: "#8FBFA0" },
-  { id: "cm3", name: "Aiko",   location: "Kyoto, Japan",     intention: "Craving deep, quiet conversation.",                interests: ["Spiritual Growth", "Meditation"],  practices: ["Zen", "Tea Ceremony"],        connectionTypes: ["Spiritual conversation", "Yoga friend"],   avatarColor: "#E8B75D" },
-  { id: "cm4", name: "Liam",   location: "Dublin, Ireland",  intention: "Open to conscious dating, rooted in honesty.",     interests: ["Yoga", "Conscious Dating"],        practices: ["Yoga", "Breathwork"],         connectionTypes: ["Conscious dating", "Event companion"],     avatarColor: "#3E5C8A" },
-  { id: "cm5", name: "Priya",  location: "Mumbai, India",    intention: "Looking for a meditation partner nearby.",         interests: ["Meditation", "Ayurveda"],          practices: ["Vipassana", "Ayurveda"],      connectionTypes: ["Meditation partner", "Wellness friend"],   avatarColor: "#9498C4" },
+  { id: "cm1", name: "Sofia",  location: "Barcelona, Spain", intention: "Looking to grow alongside someone grounded.",    interests: ["Yoga", "Plant-Based Living"],      practices: ["Meditation", "Journaling"],   connectionTypes: ["Meditation partner", "Conscious dating"],  avatarColor: "#FFB703" },
+  { id: "cm2", name: "Noah",   location: "Portland, USA",    intention: "Seeking a wellness friend to grow with.",        interests: ["Breathwork", "Service"],           practices: ["Breathwork", "Volunteering"],  connectionTypes: ["Wellness friend", "Volunteer partner"],    avatarColor: "#64D6A2" },
+  { id: "cm3", name: "Aiko",   location: "Kyoto, Japan",     intention: "Craving deep, quiet conversation.",              interests: ["Spiritual Growth", "Meditation"],  practices: ["Zen", "Tea Ceremony"],        connectionTypes: ["Spiritual conversation", "Yoga friend"],   avatarColor: "#FFD166" },
+  { id: "cm4", name: "Liam",   location: "Dublin, Ireland",  intention: "Open to conscious dating, rooted in honesty.",   interests: ["Yoga", "Conscious Dating"],        practices: ["Yoga", "Breathwork"],         connectionTypes: ["Conscious dating", "Event companion"],     avatarColor: "#6FA8FF" },
+  { id: "cm5", name: "Priya",  location: "Mumbai, India",    intention: "Looking for a meditation partner nearby.",       interests: ["Meditation", "Ayurveda"],          practices: ["Vipassana", "Ayurveda"],      connectionTypes: ["Meditation partner", "Wellness friend"],   avatarColor: "#9B7CFF" },
 ];
 
 export type HelpCategory = {
@@ -119,17 +119,17 @@ export type HelpCategory = {
 };
 
 export const helpCategories: HelpCategory[] = [
-  { id: "food",      label: "Food",                icon: "coffee" },
-  { id: "water",     label: "Water",               icon: "droplet" },
-  { id: "shelter",   label: "Shelter",             icon: "home" },
-  { id: "medical",   label: "Medical Help",        icon: "heart" },
-  { id: "emotional", label: "Emotional Support",   icon: "smile" },
-  { id: "elderly",   label: "Elderly Person",      icon: "user" },
-  { id: "family",    label: "Child or Family",     icon: "users" },
-  { id: "homeless",  label: "Homeless Person",     icon: "umbrella" },
-  { id: "lost",      label: "Lost Person",         icon: "map-pin" },
-  { id: "animal",    label: "Animal in Need",      icon: "github" },
-  { id: "other",     label: "Other Urgent Help",   icon: "alert-circle" },
+  { id: "food",      label: "Food",              icon: "coffee" },
+  { id: "water",     label: "Water",             icon: "droplet" },
+  { id: "shelter",   label: "Shelter",           icon: "home" },
+  { id: "medical",   label: "Medical Help",      icon: "heart" },
+  { id: "emotional", label: "Emotional Support", icon: "smile" },
+  { id: "elderly",   label: "Elderly Person",    icon: "user" },
+  { id: "family",    label: "Child or Family",   icon: "users" },
+  { id: "homeless",  label: "Homeless Person",   icon: "umbrella" },
+  { id: "lost",      label: "Lost Person",       icon: "map-pin" },
+  { id: "animal",    label: "Animal in Need",    icon: "github" },
+  { id: "other",     label: "Other Urgent Help", icon: "alert-circle" },
 ];
 
 export type HelpRequest = {
@@ -142,12 +142,12 @@ export type HelpRequest = {
 };
 
 export const helpRequests: HelpRequest[] = [
-  { id: "h1", categoryId: "food",      location: "5th Ave & Main St",            distance: "0.4 mi away", timePosted: "12 min ago", description: "An older man sitting near the station hasn't eaten since yesterday. Gentle demeanor, just needs a meal." },
+  { id: "h1", categoryId: "food",      location: "5th Ave & Main St",             distance: "0.4 mi away", timePosted: "12 min ago", description: "An older man sitting near the station hasn't eaten since yesterday. Gentle demeanor, just needs a meal." },
   { id: "h2", categoryId: "shelter",   location: "Riverside Park, North Entrance", distance: "1.1 mi away", timePosted: "34 min ago", description: "A family with two young children is sheltering under the bridge. Weather is turning cold tonight." },
-  { id: "h3", categoryId: "medical",   location: "Oak Street Bus Stop",           distance: "0.8 mi away", timePosted: "1 hr ago",   description: "Person appears disoriented and has a visible leg injury. Conscious and calm, but needs attention." },
-  { id: "h4", categoryId: "emotional", location: "Central Library Steps",         distance: "0.2 mi away", timePosted: "2 hr ago",   description: "A young person sitting alone, visibly distressed. Just needs someone kind to check in." },
-  { id: "h5", categoryId: "animal",    location: "Elm Street Alley",              distance: "1.6 mi away", timePosted: "3 hr ago",   description: "A small dog, thin and limping, has been seen in the same alley for two days." },
-  { id: "h6", categoryId: "lost",      location: "Market Square",                 distance: "0.6 mi away", timePosted: "45 min ago", description: "An elderly woman seems unsure of her surroundings and can't recall her way home." },
+  { id: "h3", categoryId: "medical",   location: "Oak Street Bus Stop",            distance: "0.8 mi away", timePosted: "1 hr ago",   description: "Person appears disoriented and has a visible leg injury. Conscious and calm, but needs attention." },
+  { id: "h4", categoryId: "emotional", location: "Central Library Steps",          distance: "0.2 mi away", timePosted: "2 hr ago",   description: "A young person sitting alone, visibly distressed. Just needs someone kind to check in." },
+  { id: "h5", categoryId: "animal",    location: "Elm Street Alley",               distance: "1.6 mi away", timePosted: "3 hr ago",   description: "A small dog, thin and limping, has been seen in the same alley for two days." },
+  { id: "h6", categoryId: "lost",      location: "Market Square",                  distance: "0.6 mi away", timePosted: "45 min ago", description: "An elderly woman seems unsure of her surroundings and can't recall her way home." },
 ];
 
 export const globalStats = {

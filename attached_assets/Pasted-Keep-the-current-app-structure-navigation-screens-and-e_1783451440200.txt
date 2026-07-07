@@ -1,0 +1,357 @@
+Keep the current app structure, navigation, screens, and emotional avatar system, but completely redesign the visual style and color direction.
+
+Do not delete the current features. Do not remove the emotional avatars. Improve them.
+
+I want the app to move away from the current muted purple/dark wellness look and become much more modern, colorful, animated, playful, bold, premium, and alive.
+
+Use the uploaded visual references as inspiration for the new aesthetic direction:
+
+- bold black / near-black background
+- very strong colorful cards
+- bright orange
+- vivid yellow
+- turquoise / aqua
+- hot pink
+- deep black contrast
+- white typography
+- playful cartoon-style illustrations
+- thick black outlines
+- hand-drawn energy
+- fun expressive characters
+- editorial app design
+- modern podcast / media app energy
+- large rounded cards
+- bold typography
+- textured colors
+- comic-like visual rhythm
+- animated, dynamic, joyful interface
+
+Important: do not copy the exact dog character, layout, or artwork from the references. Use them only as inspiration for the energy, color palette, contrast, boldness, and playful illustrated style. Create an original visual universe for The World Meditates.
+
+The app should feel like:
+
+- a colorful emotional universe
+- a meditation app with personality
+- a wellness app that feels alive
+- a premium animated app
+- a spiritual but playful global movement
+- modern, bold, human, warm, and memorable
+
+The design should not feel childish. It can be funny, expressive, and playful, but still premium, intentional, and beautiful.
+
+---
+
+COLOR PALETTE DIRECTION
+
+Use a strong high-contrast palette inspired by the references.
+
+Main colors:
+
+Background black: #050505
+Deep black surface: #0B0B0D
+Soft black card: #141414
+Bright orange: #FF4E1F
+Vivid yellow: #FFD21F
+Warm golden yellow: #F9B934
+Aqua turquoise: #21D6C5
+Hot pink: #FF4FA3
+Electric coral: #FF6B4A
+Cream white: #FFF7E8
+Pure white: #FFFFFF
+Soft gray text: #CFCFCF
+
+Use black as the main foundation.
+
+Use orange, yellow, aqua, pink, and coral as big expressive color blocks, cards, section backgrounds, emotional states, buttons, avatar backgrounds, and highlights.
+
+Avoid the current muted purple/gray palette.
+
+Avoid muddy colors.
+
+Avoid flat boring wellness colors.
+
+The app should pop visually.
+
+---
+
+TYPOGRAPHY STYLE
+
+Use bold, modern, friendly typography.
+
+The headlines should feel big, confident, and expressive.
+
+Use large type, strong hierarchy, and short emotional copy.
+
+The typography should feel closer to a premium media / entertainment app than a generic meditation app.
+
+Use strong white headlines on black backgrounds.
+
+Use black typography on colorful cards when contrast works well.
+
+Make titles bold and memorable.
+
+---
+
+CARD STYLE
+
+Redesign the cards to look more like bold editorial blocks.
+
+Use:
+
+- large rounded rectangles
+- bright solid colors
+- textured or grainy overlays
+- thick black illustration lines
+- playful visual details
+- strong contrast
+- bold icons or characters
+- animated hover/tap movement
+- cards that feel clickable and alive
+
+The three main home cards should become much more visually powerful:
+
+1. Meditate by Emotion
+2. Breathe with the World
+3. Connect & Serve
+
+Each card should use a different strong color:
+
+Meditate by Emotion: bright orange / coral
+Breathe with the World: vivid yellow / gold
+Connect & Serve: aqua / turquoise or hot pink
+
+Each card should include a large expressive illustration or emotional character, not only a small icon.
+
+---
+
+EMOTIONAL AVATARS
+
+The emotional avatars are the most important part.
+
+Keep the idea of emotional characters, but make them much bigger, more expressive, funnier, more alive, and more visually memorable.
+
+They should not look like small emoji icons inside circles.
+
+They should look like original illustrated characters with:
+
+- bigger bodies
+- expressive faces
+- exaggerated posture
+- full body language
+- funny personality
+- thick black outline
+- hand-drawn style
+- animated loop
+- emotional energy lines
+- unique silhouette
+- colorful background
+- strong personality
+
+Each avatar should clearly represent the emotion through the body, not only the face.
+
+The avatars should be playful but still meaningful.
+
+They should feel like emotional companions, not icons.
+
+The user should immediately understand the emotion before reading the label.
+
+---
+
+AVATAR PERSONALITIES
+
+Create original characters for each emotion:
+
+Anxiety:
+A nervous, jittery character with tense shoulders, wide eyes, tiny vibrating arms, shaky legs, fast motion lines, and an anxious aura.
+
+Stress:
+A compressed, overloaded character with squeezed body shape, pressure lines around the head, tight eyes, and a feeling of too much weight.
+
+Sadness:
+A soft, droopy character with lowered head, curved back, heavy body, watery eyes, and slow movement.
+
+Anger:
+A fiery, intense character with strong posture, clenched little fists, sharp eyebrows, orange/red energy, and controlled explosive movement. Funny but powerful, not violent.
+
+Fear:
+A cautious character pulling inward, hiding slightly, with wide eyes, trembling body, protective arms, and purple shadowy aura.
+
+Exhaustion:
+A sleepy heavy character with drooping eyelids, collapsed posture, slow blinking, moon-like softness, and low-energy movement.
+
+Loneliness:
+A small quiet character sitting or standing alone, looking to the side, surrounded by soft blue space, gentle but lovable.
+
+Confusion:
+A wobbly character with twisted posture, floating question marks, spiraling eyes, and circular movement.
+
+Gratitude:
+A warm golden character with open arms, heart light, soft smile, and expanding glow from the chest.
+
+Love:
+A soft pink/gold character with open body, affectionate expression, heart-shaped energy, and gentle movement.
+
+Hope:
+A sunrise-colored character looking upward, lifting arms, glowing from below, with upward motion and light particles.
+
+Peace:
+A calm grounded character with relaxed posture, slow breathing, soft green/aqua aura, and balanced movement.
+
+Joy:
+A bright playful character jumping, smiling, sparkling, with yellow light particles and bouncy animation.
+
+---
+
+ANIMATION STYLE
+
+Add subtle but visible animation.
+
+The app should feel alive.
+
+Use:
+
+- character idle animations
+- bouncing or trembling for anxious characters
+- slow drooping motion for sad characters
+- pulsing fire energy for anger
+- soft shaking for fear
+- heavy slow breathing for exhaustion
+- little sparkles for joy and gratitude
+- animated grain textures
+- moving background particles
+- soft card bounce on tap
+- animated transitions between screens
+- breathing planet animation
+- animated audio waveform in the meditation player
+
+Animations should be fun, emotional, and expressive, but not chaotic.
+
+---
+
+HOME SCREEN
+
+Redesign the Home screen with the new bold colorful style.
+
+The top should feel like an animated welcome screen.
+
+Use a strong black background with one large colorful hero section.
+
+Add playful visual elements and emotional characters.
+
+The “How are you feeling?” section should feel like the main attraction.
+
+Make the emotional avatar cards bigger and more expressive.
+
+Use a grid of colorful cards instead of small muted circles.
+
+Each card should have:
+- big character
+- emotion name
+- short phrase
+- color background
+- animated personality
+- tap animation
+
+---
+
+MEDITATION PLAYER
+
+Update the meditation player to match the new style.
+
+It should feel like a bold modern audio experience, but still calming.
+
+Use:
+- black background
+- large colorful album-style meditation card
+- animated character related to the emotion
+- bold play button
+- animated waveform
+- warm breathing animation
+- strong readable typography
+
+The player should feel modern, premium, and emotionally connected.
+
+---
+
+WORLD SCREEN
+
+Update the World screen with the same bold style.
+
+Use black background, colorful world cards, animated breathing globe, and playful global elements.
+
+The breathing planet should be more graphic, colorful, and alive.
+
+It can use yellow, orange, aqua, and pink light pulses.
+
+Make it feel like a global animated meditation movement.
+
+---
+
+COMMUNITY SCREEN
+
+Update the Community screen with colorful cards and playful wellness character illustrations.
+
+Sections:
+- Wellness Circles
+- Yogis & Meditators
+- Conscious Match
+- Angels in Action
+
+Each section should have its own strong color card and original illustration.
+
+Make the community feel warm, modern, fun, and alive.
+
+---
+
+ANGELS IN ACTION
+
+Make Angels in Action visually compassionate but still bold and modern.
+
+Use aqua, coral, yellow, and black.
+
+Create help-request cards that feel human, clear, and warm.
+
+Do not make it look like a police or emergency app.
+
+Make it feel like compassion in motion.
+
+---
+
+SOS CALM
+
+SOS Calm should be calmer than the rest, but still fit the new style.
+
+Use:
+- black background
+- warm orange glow
+- soft cream text
+- breathing animated character
+- simple calming instructions
+
+The SOS character should feel supportive and grounding.
+
+Avoid aggressive red.
+
+---
+
+IMPORTANT
+
+Do not build backend, authentication, database, payments, real geolocation, real camera, real matching, or real audio.
+
+This is still a visual prototype.
+
+Use mock data only.
+
+The goal is to create a new bold visual design direction based on the reference images:
+
+- colorful
+- modern
+- animated
+- playful
+- premium
+- emotionally expressive
+- character-driven
+- memorable
+- investor-ready
+
+The final result should feel like The World Meditates has its own original animated universe.

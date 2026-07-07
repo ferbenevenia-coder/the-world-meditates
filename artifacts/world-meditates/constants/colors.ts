@@ -1,67 +1,65 @@
 /**
  * Design tokens for The World Meditates.
  *
- * Premium cinematic palette: deep cosmic navy, mystic violet, sacred gold,
- * warm ivory. Dark glassmorphism throughout — no heavy flat color blocks.
- * This single palette is always active; no light/dark toggle.
+ * Bold cinematic palette: jet black foundation, vivid expressive accents
+ * (orange, yellow, aqua, hot pink), warm white typography.
+ * High-contrast editorial style — alive, colorful, modern.
  */
 
 const colors = {
   light: {
-    // Legacy aliases
-    text: "#F7F1E3",
-    tint: "#D8B86A",
+    text: "#FFFFFF",
+    tint: "#FFD21F",
 
-    // Core surfaces
-    background: "#060A1F",
-    foreground: "#F7F1E3",
+    background: "#050505",
+    foreground: "#FFFFFF",
 
-    // Cards / elevated surfaces (dark glass panels)
-    card: "#151A3D",
-    cardForeground: "#F7F1E3",
+    card: "#141416",
+    cardForeground: "#FFFFFF",
 
-    // Primary action — sacred gold
-    primary: "#D8B86A",
-    primaryForeground: "#060A1F",
+    primary: "#FF4E1F",
+    primaryForeground: "#FFFFFF",
 
-    // Secondary interactive surfaces
-    secondary: "#1A1F4A",
-    secondaryForeground: "#F7F1E3",
+    secondary: "#0F0F11",
+    secondaryForeground: "#FFFFFF",
 
-    // Muted / subdued elements (dividers, timestamps, placeholders)
-    muted: "#151A3D",
-    mutedForeground: "#AFA8D8",
+    muted: "#1A1A1C",
+    mutedForeground: "#CFCFCF",
 
-    // Accent highlights — mystic violet tint
-    accent: "rgba(90, 79, 207, 0.18)",
-    accentForeground: "#F7F1E3",
+    accent: "rgba(255,78,31,0.15)",
+    accentForeground: "#FFFFFF",
 
-    // Destructive actions
-    destructive: "#C45A5A",
+    destructive: "#FF5C5C",
     destructiveForeground: "#ffffff",
 
-    // Borders and inputs — soft violet glow
-    border: "rgba(90, 79, 207, 0.25)",
-    input: "rgba(90, 79, 207, 0.25)",
+    border: "rgba(255,255,255,0.12)",
+    input: "rgba(255,255,255,0.12)",
 
-    // Extended semantic tokens
-    deepBlue: "#060A1F",
-    deepBlueAlt: "#0E1440",
-    gold: "#D8B86A",
-    goldSoft: "#EDD8A0",
-    violet: "#5A4FCF",
-    violetSoft: "#7B72D8",
-    sunrise: "#E8A87C",
-    sunriseSoft: "#F5D5B8",
-    sage: "#7FA898",
-    dawnBlue: "#2E4A7A",
+    // Core brand vivid palette
+    orange: "#FF4E1F",
+    yellow: "#FFD21F",
+    gold: "#F9B934",
+    goldSoft: "#FFE45E",
+    aqua: "#21D6C5",
+    pink: "#FF4FA3",
+    coral: "#FF6B4A",
+    cream: "#FFF7E8",
 
-    // Glassmorphism — dark violet-tinted glass panels
-    glassBorder: "rgba(90, 79, 207, 0.30)",
-    glass: "rgba(21, 26, 61, 0.70)",
+    // Backward-compat aliases (remapped to bold vivid equivalents)
+    violet: "#FF4E1F",       // was mystic violet → orange
+    violetSoft: "#FFD21F",   // was soft lavender → vivid yellow
+    sunrise: "#FF6B4A",      // coral
+    sunriseSoft: "#FFB84D",  // warm orange
+    sage: "#21D6C5",         // aqua/teal
+    dawnBlue: "#FF4FA3",     // pink
+    deepBlue: "#050505",
+    deepBlueAlt: "#0F0F11",
+
+    glassBorder: "rgba(255,255,255,0.13)",
+    glass: "rgba(18,18,20,0.88)",
   },
 
-  radius: 20,
+  radius: 22,
 };
 
 export default colors;
