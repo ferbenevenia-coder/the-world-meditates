@@ -8,33 +8,31 @@ import React from "react";
 import { Platform, StyleSheet, View, useColorScheme } from "react-native";
 
 import { useColors } from "@/hooks/useColors";
+import { useLanguage } from "@/context/LanguageContext";
 
-// IMPORTANT: iOS 26 uses NativeTabs for native tabs with liquid glass support.
-// NativeTabs intentionally does NOT use custom design tokens — liquid glass
-// is a system-level appearance provided by iOS and cannot be overridden.
-// Custom brand colors are applied only on the ClassicTabLayout path (older iOS / Android / web).
 function NativeTabLayout() {
+  const { t } = useLanguage();
   return (
     <NativeTabs>
       <NativeTabs.Trigger name="index">
         <Icon sf={{ default: "house", selected: "house.fill" }} />
-        <Label>Home</Label>
+        <Label>{t("tab_home")}</Label>
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="meditate">
         <Icon sf={{ default: "sun.max", selected: "sun.max.fill" }} />
-        <Label>Meditate</Label>
+        <Label>{t("tab_meditate")}</Label>
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="world">
         <Icon sf={{ default: "globe", selected: "globe" }} />
-        <Label>World</Label>
+        <Label>{t("tab_world")}</Label>
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="community">
         <Icon sf={{ default: "person.3", selected: "person.3.fill" }} />
-        <Label>Community</Label>
+        <Label>{t("tab_community")}</Label>
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="profile">
         <Icon sf={{ default: "person", selected: "person.fill" }} />
-        <Label>Profile</Label>
+        <Label>{t("tab_profile")}</Label>
       </NativeTabs.Trigger>
     </NativeTabs>
   );
@@ -42,8 +40,8 @@ function NativeTabLayout() {
 
 function ClassicTabLayout() {
   const colors = useColors();
+  const { t } = useLanguage();
   const colorScheme = useColorScheme();
-  const isDark = colorScheme === "dark";
   const isIOS = Platform.OS === "ios";
   const isWeb = Platform.OS === "web";
 
@@ -73,35 +71,35 @@ function ClassicTabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: "Home",
+          title: t("tab_home"),
           tabBarIcon: ({ color }) => <Feather name="home" size={21} color={color} />,
         }}
       />
       <Tabs.Screen
         name="meditate"
         options={{
-          title: "Meditate",
+          title: t("tab_meditate"),
           tabBarIcon: ({ color }) => <Feather name="sun" size={21} color={color} />,
         }}
       />
       <Tabs.Screen
         name="world"
         options={{
-          title: "World",
+          title: t("tab_world"),
           tabBarIcon: ({ color }) => <Feather name="globe" size={21} color={color} />,
         }}
       />
       <Tabs.Screen
         name="community"
         options={{
-          title: "Community",
+          title: t("tab_community"),
           tabBarIcon: ({ color }) => <Feather name="users" size={21} color={color} />,
         }}
       />
       <Tabs.Screen
         name="profile"
         options={{
-          title: "Profile",
+          title: t("tab_profile"),
           tabBarIcon: ({ color }) => <Feather name="user" size={21} color={color} />,
         }}
       />

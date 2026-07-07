@@ -8,25 +8,19 @@ import { GlassCard } from "@/components/GlassCard";
 import { HelpRequestCard } from "@/components/HelpRequestCard";
 import { PillButton } from "@/components/PillButton";
 import { useColors } from "@/hooks/useColors";
+import { useLanguage } from "@/context/LanguageContext";
 import { helpRequests } from "@/constants/mockData";
 
 export default function AngelsInActionScreen() {
   const colors = useColors();
+  const { t } = useLanguage();
   const insets = useSafeAreaInsets();
   const isWeb = Platform.OS === "web";
   const [showRequests, setShowRequests] = useState(true);
 
-  const handleShare = () => {
-    Alert.alert("Prototype", "In the full app, this shares the request with your community feed.");
-  };
-
-  const handleContactOrg = () => {
-    Alert.alert("Prototype", "In the full app, this connects you with a local NGO or organization.");
-  };
-
-  const handleICanHelp = () => {
-    Alert.alert("Thank you", "Only help if it is safe. This is a prototype — no real request was sent.");
-  };
+  const handleShare       = () => Alert.alert("Prototype", "In the full app, this shares the request with your community feed.");
+  const handleContactOrg  = () => Alert.alert("Prototype", "In the full app, this connects you with a local NGO or organization.");
+  const handleICanHelp    = () => Alert.alert("Thank you", "Only help if it is safe. This is a prototype — no real request was sent.");
 
   return (
     <View style={[styles.screen, { backgroundColor: colors.background }]}>
@@ -47,16 +41,14 @@ export default function AngelsInActionScreen() {
           <View style={[styles.badge, { backgroundColor: colors.accent }]}>
             <Feather name="heart" size={22} color={colors.gold} />
           </View>
-          <Text style={[styles.title, { color: colors.foreground }]}>Angels in Action</Text>
-          <Text style={[styles.subtitle, { color: colors.mutedForeground }]}>
-            When you cannot help directly, you can help someone be seen.
-          </Text>
+          <Text style={[styles.title, { color: colors.foreground }]}>{t("angels_title")}</Text>
+          <Text style={[styles.subtitle, { color: colors.mutedForeground }]}>{t("angels_sub")}</Text>
         </View>
 
         <View style={styles.actionRow}>
           <View style={{ flex: 1 }}>
             <PillButton
-              label="Report someone who needs help"
+              label={t("angels_report_btn")}
               icon="camera"
               onPress={() => router.push("/report-help")}
               testID="report-help-button"
@@ -66,7 +58,7 @@ export default function AngelsInActionScreen() {
         <View style={styles.actionRow}>
           <View style={{ flex: 1 }}>
             <PillButton
-              label={showRequests ? "Viewing nearby requests" : "View nearby help requests"}
+              label={showRequests ? t("angels_viewing_btn") : t("angels_view_btn")}
               icon="map-pin"
               variant={showRequests ? "outline" : "solid"}
               onPress={() => setShowRequests(true)}
@@ -76,14 +68,12 @@ export default function AngelsInActionScreen() {
 
         <GlassCard style={styles.safetyCard}>
           <Feather name="shield" size={16} color={colors.gold} />
-          <Text style={[styles.safetyText, { color: colors.mutedForeground }]}>
-            Only help if it is safe. If there is immediate danger, contact local emergency services.
-          </Text>
+          <Text style={[styles.safetyText, { color: colors.mutedForeground }]}>{t("angels_safety")}</Text>
         </GlassCard>
 
         {showRequests ? (
           <View>
-            <Text style={[styles.sectionTitle, { color: colors.foreground }]}>Nearby Help Requests</Text>
+            <Text style={[styles.sectionTitle, { color: colors.foreground }]}>{t("angels_nearby_title")}</Text>
             <View style={styles.requestList}>
               {helpRequests.map((request) => (
                 <HelpRequestCard
@@ -98,84 +88,25 @@ export default function AngelsInActionScreen() {
           </View>
         ) : null}
 
-        <Text style={[styles.prototypeNote, { color: colors.mutedForeground }]}>
-          This is a visual prototype of the Angels in Action network — a humanitarian layer built on service and compassion.
-        </Text>
+        <Text style={[styles.prototypeNote, { color: colors.mutedForeground }]}>{t("angels_proto_note")}</Text>
       </ScrollView>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-  },
-  content: {
-    paddingHorizontal: 20,
-    gap: 20,
-  },
-  topRow: {
-    flexDirection: "row",
-  },
-  backButton: {
-    width: 36,
-    height: 36,
-    borderRadius: 18,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  header: {
-    alignItems: "center",
-    gap: 8,
-    paddingVertical: 6,
-  },
-  badge: {
-    width: 56,
-    height: 56,
-    borderRadius: 28,
-    alignItems: "center",
-    justifyContent: "center",
-    marginBottom: 4,
-  },
-  title: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 24,
-  },
-  subtitle: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 13.5,
-    textAlign: "center",
-    lineHeight: 19,
-    paddingHorizontal: 20,
-  },
-  actionRow: {
-    flexDirection: "row",
-  },
-  safetyCard: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 10,
-  },
-  safetyText: {
-    flex: 1,
-    fontFamily: "Inter_400Regular",
-    fontSize: 12,
-    lineHeight: 17,
-  },
-  sectionTitle: {
-    fontFamily: "Inter_600SemiBold",
-    fontSize: 17,
-    marginBottom: 12,
-  },
-  requestList: {
-    gap: 14,
-    alignItems: "flex-start",
-  },
-  prototypeNote: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 11.5,
-    textAlign: "center",
-    lineHeight: 16,
-    paddingHorizontal: 10,
-  },
+  screen: { flex: 1 },
+  content: { paddingHorizontal: 20, gap: 20 },
+  topRow: { flexDirection: "row" },
+  backButton: { width: 36, height: 36, borderRadius: 18, alignItems: "center", justifyContent: "center" },
+  header: { alignItems: "center", gap: 8, paddingVertical: 6 },
+  badge: { width: 56, height: 56, borderRadius: 28, alignItems: "center", justifyContent: "center", marginBottom: 4 },
+  title: { fontFamily: "Inter_700Bold", fontSize: 24 },
+  subtitle: { fontFamily: "Inter_400Regular", fontSize: 13.5, textAlign: "center", lineHeight: 19, paddingHorizontal: 20 },
+  actionRow: { flexDirection: "row" },
+  safetyCard: { flexDirection: "row", alignItems: "center", gap: 10 },
+  safetyText: { flex: 1, fontFamily: "Inter_400Regular", fontSize: 12, lineHeight: 17 },
+  sectionTitle: { fontFamily: "Inter_600SemiBold", fontSize: 17, marginBottom: 12 },
+  requestList: { gap: 14, alignItems: "flex-start" },
+  prototypeNote: { fontFamily: "Inter_400Regular", fontSize: 11.5, textAlign: "center", lineHeight: 16, paddingHorizontal: 10 },
 });

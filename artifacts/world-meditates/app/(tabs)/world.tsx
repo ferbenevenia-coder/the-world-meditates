@@ -9,19 +9,21 @@ import { GlassCard } from "@/components/GlassCard";
 import { PillButton } from "@/components/PillButton";
 import { SectionHeader } from "@/components/SectionHeader";
 import { useColors } from "@/hooks/useColors";
+import { useLanguage } from "@/context/LanguageContext";
 import { globalStats } from "@/constants/mockData";
 
 const liveFeed = [
-  { country: "Brazil", count: 18240, flag: "BR" },
-  { country: "India", count: 24310, flag: "IN" },
-  { country: "Portugal", count: 6120, flag: "PT" },
-  { country: "Japan", count: 11980, flag: "JP" },
-  { country: "South Africa", count: 5240, flag: "ZA" },
-  { country: "Mexico", count: 9870, flag: "MX" },
+  { country: "Brazil",       count: 18240, flag: "BR" },
+  { country: "India",        count: 24310, flag: "IN" },
+  { country: "Portugal",     count: 6120,  flag: "PT" },
+  { country: "Japan",        count: 11980, flag: "JP" },
+  { country: "South Africa", count: 5240,  flag: "ZA" },
+  { country: "Mexico",       count: 9870,  flag: "MX" },
 ];
 
 export default function WorldScreen() {
   const colors = useColors();
+  const { t } = useLanguage();
   const insets = useSafeAreaInsets();
   const isWeb = Platform.OS === "web";
 
@@ -35,20 +37,17 @@ export default function WorldScreen() {
         showsVerticalScrollIndicator={false}
       >
         <View style={styles.header}>
-          <Text style={[styles.title, { color: colors.foreground }]}>Breathe with the World</Text>
-          <Text style={[styles.subtitle, { color: colors.mutedForeground }]}>
-            Join global meditations and feel millions breathing together.
-          </Text>
+          <Text style={[styles.title, { color: colors.foreground }]}>{t("world_title")}</Text>
+          <Text style={[styles.subtitle, { color: colors.mutedForeground }]}>{t("world_sub")}</Text>
         </View>
 
         <View style={styles.orbSection}>
-          {/* Default cosmic gradient — no override, luminous violet-gold orb */}
           <BreathingOrb size={200} />
           <Text style={[styles.orbCount, { color: colors.foreground }]}>
             {globalStats.breathingNow.toLocaleString()}
           </Text>
-          <Text style={[styles.orbLabel, { color: colors.mutedForeground }]}>breathing right now</Text>
-          <PillButton label="Join Global Meditation" icon="play" />
+          <Text style={[styles.orbLabel, { color: colors.mutedForeground }]}>{t("world_breathing_now")}</Text>
+          <PillButton label={t("world_join_btn")} icon="play" />
         </View>
 
         <View style={styles.statsRow}>
@@ -56,16 +55,16 @@ export default function WorldScreen() {
             <Text style={[styles.statValue, { color: colors.gold }]}>
               {globalStats.todayTotal.toLocaleString()}
             </Text>
-            <Text style={[styles.statLabel, { color: colors.mutedForeground }]}>breaths shared today</Text>
+            <Text style={[styles.statLabel, { color: colors.mutedForeground }]}>{t("world_breaths_today")}</Text>
           </GlassCard>
           <GlassCard style={styles.statCard}>
             <Text style={[styles.statValue, { color: colors.gold }]}>{globalStats.countriesActive}</Text>
-            <Text style={[styles.statLabel, { color: colors.mutedForeground }]}>countries active</Text>
+            <Text style={[styles.statLabel, { color: colors.mutedForeground }]}>{t("world_countries")}</Text>
           </GlassCard>
         </View>
 
         <View>
-          <SectionHeader title="Live Around the World" subtitle="A glimpse of the global breath, right now." />
+          <SectionHeader title={t("world_live_title")} subtitle={t("world_live_sub")} />
           <View style={styles.feedList}>
             {liveFeed.map((item) => (
               <View key={item.country} style={[styles.feedRow, { borderColor: colors.glassBorder }]}>
@@ -74,7 +73,7 @@ export default function WorldScreen() {
                 </View>
                 <Text style={[styles.feedCountry, { color: colors.foreground }]}>{item.country}</Text>
                 <Text style={[styles.feedCount, { color: colors.mutedForeground }]}>
-                  {item.count.toLocaleString()} breathing
+                  {item.count.toLocaleString()} {t("world_breathing")}
                 </Text>
               </View>
             ))}
@@ -82,32 +81,28 @@ export default function WorldScreen() {
         </View>
 
         <View>
-          <SectionHeader title="Two Ways to Reach Out" subtitle="Support flows in both directions." />
+          <SectionHeader title={t("world_reach_title")} subtitle={t("world_reach_sub")} />
           <View style={styles.linkStack}>
             <GlassCard style={styles.linkCard}>
-              <View style={[styles.linkIcon, { backgroundColor: "rgba(232, 168, 124, 0.14)" }]}>
-                <Feather name="feather" size={18} color={colors.sunrise} />
+              <View style={[styles.linkIcon, { backgroundColor: "rgba(255,107,74,0.16)" }]}>
+                <Feather name="feather" size={18} color={colors.coral} />
               </View>
               <View style={styles.linkText}>
-                <Text style={[styles.linkTitle, { color: colors.foreground }]}>SOS Calm</Text>
-                <Text style={[styles.linkSubtitle, { color: colors.mutedForeground }]}>
-                  Immediate emotional support when you feel overwhelmed.
-                </Text>
+                <Text style={[styles.linkTitle, { color: colors.foreground }]}>{t("world_sos_title")}</Text>
+                <Text style={[styles.linkSubtitle, { color: colors.mutedForeground }]}>{t("world_sos_sub")}</Text>
               </View>
-              <PillButton label="Open" variant="outline" onPress={() => router.push("/sos-calm")} />
+              <PillButton label={t("world_open_btn")} variant="outline" onPress={() => router.push("/sos-calm")} />
             </GlassCard>
 
             <GlassCard style={styles.linkCard}>
-              <View style={[styles.linkIcon, { backgroundColor: "rgba(90, 79, 207, 0.18)" }]}>
-                <Feather name="heart" size={18} color={colors.violet} />
+              <View style={[styles.linkIcon, { backgroundColor: "rgba(255,78,31,0.16)" }]}>
+                <Feather name="heart" size={18} color={colors.orange} />
               </View>
               <View style={styles.linkText}>
-                <Text style={[styles.linkTitle, { color: colors.foreground }]}>Angels in Action</Text>
-                <Text style={[styles.linkSubtitle, { color: colors.mutedForeground }]}>
-                  When you cannot help directly, you can help someone be seen.
-                </Text>
+                <Text style={[styles.linkTitle, { color: colors.foreground }]}>{t("world_angels_title")}</Text>
+                <Text style={[styles.linkSubtitle, { color: colors.mutedForeground }]}>{t("world_angels_sub")}</Text>
               </View>
-              <PillButton label="Open" variant="outline" onPress={() => router.push("/angels-in-action")} />
+              <PillButton label={t("world_open_btn")} variant="outline" onPress={() => router.push("/angels-in-action")} />
             </GlassCard>
           </View>
         </View>

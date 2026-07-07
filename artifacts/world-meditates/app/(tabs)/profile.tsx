@@ -5,27 +5,30 @@ import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-n
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { GlassCard } from "@/components/GlassCard";
+import { LanguageSelector } from "@/components/LanguageSelector";
 import { SectionHeader } from "@/components/SectionHeader";
 import { useColors } from "@/hooks/useColors";
-
-const stats = [
-  { label: "Day Streak", value: "24" },
-  { label: "Minutes", value: "1,840" },
-  { label: "Circles", value: "3" },
-];
-
-const menuItems: { label: string; icon: keyof typeof Feather.glyphMap; onPress?: () => void }[] = [
-  { label: "SOS Calm", icon: "feather", onPress: () => router.push("/sos-calm") },
-  { label: "Angels in Action", icon: "heart", onPress: () => router.push("/angels-in-action") },
-  { label: "Notifications", icon: "bell" },
-  { label: "Privacy & Safety", icon: "shield" },
-  { label: "Support", icon: "life-buoy" },
-];
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function ProfileScreen() {
   const colors = useColors();
+  const { t } = useLanguage();
   const insets = useSafeAreaInsets();
   const isWeb = Platform.OS === "web";
+
+  const stats = [
+    { labelKey: "prof_streak",  value: "24" },
+    { labelKey: "prof_minutes", value: "1,840" },
+    { labelKey: "prof_circles", value: "3" },
+  ] as const;
+
+  const menuItems = [
+    { labelKey: "prof_sos",           icon: "feather" as const, onPress: () => router.push("/sos-calm") },
+    { labelKey: "prof_angels",        icon: "heart"   as const, onPress: () => router.push("/angels-in-action") },
+    { labelKey: "prof_notifications", icon: "bell"    as const },
+    { labelKey: "prof_privacy",       icon: "shield"  as const },
+    { labelKey: "prof_support",       icon: "life-buoy" as const },
+  ];
 
   return (
     <View style={[styles.screen, { backgroundColor: colors.background }]}>
@@ -42,25 +45,31 @@ export default function ProfileScreen() {
           </View>
           <Text style={[styles.name, { color: colors.foreground }]}>Sam Rivera</Text>
           <Text style={[styles.intention, { color: colors.mutedForeground }]}>
-            “Breathing my way back to center, one day at a time.”
+            "Breathing my way back to center, one day at a time."
           </Text>
         </View>
 
         <View style={styles.statsRow}>
           {stats.map((stat) => (
-            <GlassCard key={stat.label} style={styles.statCard}>
+            <GlassCard key={stat.labelKey} style={styles.statCard}>
               <Text style={[styles.statValue, { color: colors.gold }]}>{stat.value}</Text>
-              <Text style={[styles.statLabel, { color: colors.mutedForeground }]}>{stat.label}</Text>
+              <Text style={[styles.statLabel, { color: colors.mutedForeground }]}>{t(stat.labelKey)}</Text>
             </GlassCard>
           ))}
         </View>
 
+        {/* Language selector */}
+        <View style={styles.languageSection}>
+          <SectionHeader title={t("prof_language_section")} />
+          <LanguageSelector />
+        </View>
+
         <View>
-          <SectionHeader title="Quick Access" />
+          <SectionHeader title={t("prof_quick_access")} />
           <View style={styles.menu}>
             {menuItems.map((item) => (
               <Pressable
-                key={item.label}
+                key={item.labelKey}
                 onPress={item.onPress}
                 style={({ pressed }) => [
                   styles.menuRow,
@@ -70,77 +79,33 @@ export default function ProfileScreen() {
                 <View style={[styles.menuIcon, { backgroundColor: colors.accent }]}>
                   <Feather name={item.icon} size={16} color={colors.gold} />
                 </View>
-                <Text style={[styles.menuLabel, { color: colors.foreground }]}>{item.label}</Text>
+                <Text style={[styles.menuLabel, { color: colors.foreground }]}>{t(item.labelKey)}</Text>
                 <Feather name="chevron-right" size={17} color={colors.mutedForeground} />
               </Pressable>
             ))}
           </View>
         </View>
 
-        <Text style={[styles.footerNote, { color: colors.mutedForeground }]}>
-          The World Meditates — a sanctuary, a movement, a community. This is a visual prototype.
-        </Text>
+        <Text style={[styles.footerNote, { color: colors.mutedForeground }]}>{t("prof_footer")}</Text>
       </ScrollView>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-  },
-  content: {
-    paddingHorizontal: 20,
-    gap: 26,
-  },
-  profileHeader: {
-    alignItems: "center",
-    gap: 8,
-  },
-  avatar: {
-    width: 76,
-    height: 76,
-    borderRadius: 38,
-    alignItems: "center",
-    justifyContent: "center",
-    marginBottom: 4,
-  },
-  avatarInitial: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 28,
-    color: "#141327",
-  },
-  name: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 20,
-  },
-  intention: {
-    fontFamily: "Inter_400Regular",
-    fontStyle: "italic",
-    fontSize: 13,
-    textAlign: "center",
-    paddingHorizontal: 30,
-  },
-  statsRow: {
-    flexDirection: "row",
-    gap: 12,
-  },
-  statCard: {
-    flex: 1,
-    alignItems: "center",
-    gap: 4,
-  },
-  statValue: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 19,
-  },
-  statLabel: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 11,
-  },
-  menu: {
-    gap: 2,
-  },
+  screen: { flex: 1 },
+  content: { paddingHorizontal: 20, gap: 26 },
+  profileHeader: { alignItems: "center", gap: 8 },
+  avatar: { width: 76, height: 76, borderRadius: 38, alignItems: "center", justifyContent: "center", marginBottom: 4 },
+  avatarInitial: { fontFamily: "Inter_700Bold", fontSize: 28, color: "#141327" },
+  name: { fontFamily: "Inter_700Bold", fontSize: 20 },
+  intention: { fontFamily: "Inter_400Regular", fontStyle: "italic", fontSize: 13, textAlign: "center", paddingHorizontal: 30 },
+  statsRow: { flexDirection: "row", gap: 12 },
+  statCard: { flex: 1, alignItems: "center", gap: 4 },
+  statValue: { fontFamily: "Inter_700Bold", fontSize: 19 },
+  statLabel: { fontFamily: "Inter_400Regular", fontSize: 11 },
+  languageSection: { gap: 0 },
+  menu: { gap: 2 },
   menuRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -148,23 +113,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
-  menuIcon: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  menuLabel: {
-    fontFamily: "Inter_500Medium",
-    fontSize: 14.5,
-    flex: 1,
-  },
-  footerNote: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 11.5,
-    textAlign: "center",
-    lineHeight: 16,
-    paddingHorizontal: 12,
-  },
+  menuIcon: { width: 34, height: 34, borderRadius: 17, alignItems: "center", justifyContent: "center" },
+  menuLabel: { fontFamily: "Inter_500Medium", fontSize: 14.5, flex: 1 },
+  footerNote: { fontFamily: "Inter_400Regular", fontSize: 11.5, textAlign: "center", lineHeight: 16, paddingHorizontal: 12 },
 });

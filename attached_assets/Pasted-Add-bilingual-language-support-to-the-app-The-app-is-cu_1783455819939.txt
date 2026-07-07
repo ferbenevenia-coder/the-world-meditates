@@ -1,0 +1,124 @@
+Add bilingual language support to the app.
+
+The app is currently only in English. Add a language selector that allows the user to switch between:
+
+1. English
+2. Español Argentino
+
+Use “Español Argentino”, not generic Spanish.
+
+The language selector should appear in:
+- the onboarding / intro screen
+- the profile screen
+- settings
+
+When the user chooses Español Argentino, all visible app text should change to natural Argentine Spanish.
+
+Use a warm, clear, modern Argentine tone.
+
+Avoid overly neutral Latin American Spanish.
+Avoid Spanish from Spain.
+Avoid formal or robotic translations.
+
+Examples:
+
+“How are you feeling?”
+ should become:
+“¿Cómo te sentís?”
+
+“Choose how you feel and receive the right meditation.”
+ should become:
+“Elegí cómo te sentís y recibí la meditación adecuada.”
+
+“Breathe with the World”
+ should become:
+“Respirá con el mundo”
+
+“Connect & Serve”
+ should become:
+“Conectá y serví”
+
+“People breathing with you right now”
+ should become:
+“personas respirando con vos ahora”
+
+“Join Global Meditation”
+ should become:
+“Unirme a la meditación global”
+
+“SOS Calm”
+ should become:
+“SOS Calma”
+
+“Immediate emotional support when you feel overwhelmed”
+ should become:
+“Apoyo emocional inmediato cuando te sentís sobrepasado”
+
+“Angels in Action”
+ should become:
+“Ángeles en Acción”
+
+“When you cannot help directly, you can help someone be seen.”
+ should become:
+“Cuando no podés ayudar directamente, podés ayudar a que alguien sea visto.”
+
+“Community”
+ should become:
+“Comunidad”
+
+“Wellness Circles”
+ should become:
+“Círculos Wellness”
+
+“Yogis & Meditators”
+ should become:
+“Yoguis y Meditadores”
+
+“Conscious Match”
+ should become:
+“Conexión Consciente”
+
+“Profile”
+ should become:
+“Perfil”
+
+“Home”
+ should become:
+“Inicio”
+
+“Meditate”
+ should become:
+“Meditar”
+
+“World”
+ should become:
+“Mundo”
+
+Use Argentine voseo:
+- vos
+- sentís
+- elegí
+- recibí
+- respirá
+- conectá
+- sumate
+- compartí
+- ayudá
+
+Do not use:
+- tú
+- sientes
+- elige
+- respira
+- conecta
+- únete
+
+Create a clean translation structure so future screens can easily support both languages.
+
+Do not translate brand names:
+- The World Meditates stays as “The World Meditates”
+- Angels in Action can appear as “Angels in Action” with the Spanish label “Ángeles en Acción” if needed
+
+Make sure all current and future mockup text supports both languages.
+
+This is still only a visual prototype. Do not build backend, authentication, database, payments, real geolocation, real camera, real matching, or real audio.
