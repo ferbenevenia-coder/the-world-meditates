@@ -1,13 +1,11 @@
-import { Feather } from "@expo/vector-icons";
 import { router } from "expo-router";
 import React, { useState } from "react";
-import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Platform, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { BreathingOrb } from "@/components/BreathingOrb";
 import { CinematicCard } from "@/components/CinematicCard";
 import { EmotionChip } from "@/components/EmotionChip";
-import { GlassCard } from "@/components/GlassCard";
 import { MeditationCard } from "@/components/MeditationCard";
 import { SectionHeader } from "@/components/SectionHeader";
 import { useColors } from "@/hooks/useColors";
@@ -30,13 +28,15 @@ export default function HomeScreen() {
         ]}
         showsVerticalScrollIndicator={false}
       >
+        {/* ── Header ── */}
         <View style={styles.header}>
           <Text style={[styles.eyebrow, { color: colors.orange }]}>THE WORLD MEDITATES</Text>
           <Text style={[styles.greeting, { color: colors.foreground }]}>{t("home_headline")}</Text>
         </View>
 
+        {/* ── Breathing orb counter ── */}
         <View style={styles.orbSection}>
-          <BreathingOrb size={130} />
+          <BreathingOrb size={110} />
           <View style={styles.orbTextBlock}>
             <Text style={[styles.orbCount, { color: colors.foreground }]}>
               {globalStats.breathingNow.toLocaleString()}
@@ -47,36 +47,54 @@ export default function HomeScreen() {
           </View>
         </View>
 
+        {/* ── Four main path cards ── */}
         <View style={styles.cardsStack}>
+          {/* 1. Angels in Action — aqua/teal: compassion, service */}
           <CinematicCard
-            title={t("card_meditate_title")}
-            subtitle={t("card_meditate_sub")}
-            icon="sun"
-            gradient={["#FF4E1F", "#E03510"]}
-            textDark={false}
-            onPress={() => router.push("/(tabs)/meditate")}
-            testID="card-meditate-by-emotion"
+            title={t("card_angels_title")}
+            subtitle={t("card_angels_sub")}
+            icon="heart"
+            gradient={["#21D6C5", "#0DBDAE"]}
+            textDark={true}
+            onPress={() => router.push("/angels-in-action")}
+            testID="card-angels-in-action"
           />
+
+          {/* 2. SOS Calm — orange/coral: grounding, immediate */}
+          <CinematicCard
+            title={t("card_sos_home_title")}
+            subtitle={t("card_sos_home_sub")}
+            icon="feather"
+            gradient={["#FF6B4A", "#FF4E1F"]}
+            textDark={false}
+            onPress={() => router.push("/sos-calm")}
+            testID="card-sos-calm"
+          />
+
+          {/* 3. Breathe with the World — deep blue/gold: cosmic, global */}
           <CinematicCard
             title={t("card_world_title")}
             subtitle={t("card_world_sub")}
             icon="globe"
-            gradient={["#FFD21F", "#F0C000"]}
-            textDark={true}
+            gradient={["#1A3FA0", "#0A2060"]}
+            textDark={false}
             onPress={() => router.push("/(tabs)/world")}
             testID="card-breathe-with-world"
           />
+
+          {/* 4. Connect — hot pink/violet: social, conscious */}
           <CinematicCard
-            title={t("card_connect_title")}
-            subtitle={t("card_connect_sub")}
-            icon="heart"
-            gradient={["#21D6C5", "#0DBDAE"]}
-            textDark={true}
+            title={t("card_connect4_title")}
+            subtitle={t("card_connect4_sub")}
+            icon="users"
+            gradient={["#FF4FA3", "#C0376A"]}
+            textDark={false}
             onPress={() => router.push("/(tabs)/community")}
-            testID="card-connect-serve"
+            testID="card-connect-people"
           />
         </View>
 
+        {/* ── Emotional check-in ── */}
         <View>
           <SectionHeader title={t("home_howfeeling")} subtitle={t("home_howfeeling_sub")} />
           <View style={styles.emotionGrid}>
@@ -91,23 +109,11 @@ export default function HomeScreen() {
           </View>
         </View>
 
+        {/* ── Today's recommendation ── */}
         <View>
           <SectionHeader title={t("home_today_rec")} subtitle={t("home_today_rec_sub")} />
           <MeditationCard meditation={dailyRecommendation} />
         </View>
-
-        <Pressable onPress={() => router.push("/sos-calm")}>
-          <GlassCard style={styles.sosBanner}>
-            <View style={[styles.sosIconWrap, { backgroundColor: "rgba(255,78,31,0.16)" }]}>
-              <Feather name="feather" size={18} color={colors.orange} />
-            </View>
-            <View style={styles.sosTextBlock}>
-              <Text style={[styles.sosTitle, { color: colors.foreground }]}>{t("home_sos_title")}</Text>
-              <Text style={[styles.sosSubtitle, { color: colors.mutedForeground }]}>{t("home_sos_sub")}</Text>
-            </View>
-            <Feather name="arrow-right" size={18} color={colors.orange} />
-          </GlassCard>
-        </Pressable>
       </ScrollView>
     </View>
   );
@@ -115,19 +121,14 @@ export default function HomeScreen() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1 },
-  content: { paddingHorizontal: 20, gap: 30 },
-  header: { gap: 8 },
-  eyebrow: { fontFamily: "Inter_700Bold", fontSize: 12, letterSpacing: 2 },
-  greeting: { fontFamily: "Inter_700Bold", fontSize: 30, lineHeight: 36, letterSpacing: -0.5 },
-  orbSection: { alignItems: "center", gap: 16, paddingVertical: 4 },
-  orbTextBlock: { alignItems: "center", gap: 3 },
-  orbCount: { fontFamily: "Inter_700Bold", fontSize: 24 },
-  orbLabel: { fontFamily: "Inter_400Regular", fontSize: 13 },
-  cardsStack: { gap: 14 },
+  content: { paddingHorizontal: 20, gap: 28 },
+  header: { gap: 6 },
+  eyebrow: { fontFamily: "Inter_700Bold", fontSize: 11, letterSpacing: 2.2 },
+  greeting: { fontFamily: "Inter_700Bold", fontSize: 28, lineHeight: 34, letterSpacing: -0.4 },
+  orbSection: { flexDirection: "row", alignItems: "center", gap: 18 },
+  orbTextBlock: { gap: 2 },
+  orbCount: { fontFamily: "Inter_700Bold", fontSize: 22 },
+  orbLabel: { fontFamily: "Inter_400Regular", fontSize: 12.5 },
+  cardsStack: { gap: 12 },
   emotionGrid: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
-  sosBanner: { flexDirection: "row", alignItems: "center", gap: 14 },
-  sosIconWrap: { width: 42, height: 42, borderRadius: 21, alignItems: "center", justifyContent: "center" },
-  sosTextBlock: { flex: 1, gap: 3 },
-  sosTitle: { fontFamily: "Inter_600SemiBold", fontSize: 14.5 },
-  sosSubtitle: { fontFamily: "Inter_400Regular", fontSize: 12, lineHeight: 16 },
 });

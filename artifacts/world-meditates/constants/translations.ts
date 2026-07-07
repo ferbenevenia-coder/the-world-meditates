@@ -9,18 +9,22 @@
 export type Lang = "en" | "es-ar";
 
 export type TranslationKey =
+  // ── Cover ─────────────────────────────────────────────────
+  | "cover_tagline"
+  | "cover_inspiration"
+
   // ── Tabs ──────────────────────────────────────────────────
   | "tab_home" | "tab_meditate" | "tab_world" | "tab_community" | "tab_profile"
 
   // ── Home ──────────────────────────────────────────────────
   | "home_headline"
   | "home_breathing_label"
-  | "card_meditate_title" | "card_meditate_sub"
+  | "card_angels_title"   | "card_angels_sub"
+  | "card_sos_home_title" | "card_sos_home_sub"
   | "card_world_title"    | "card_world_sub"
-  | "card_connect_title"  | "card_connect_sub"
+  | "card_connect4_title" | "card_connect4_sub"
   | "home_howfeeling"     | "home_howfeeling_sub"
   | "home_today_rec"      | "home_today_rec_sub"
-  | "home_sos_title"      | "home_sos_sub"
 
   // ── Meditate ──────────────────────────────────────────────
   | "med_title" | "med_sub"
@@ -97,6 +101,10 @@ type Translations = Record<TranslationKey, string>;
 
 export const translations: Record<Lang, Translations> = {
   en: {
+    // Cover
+    cover_tagline:    "Millions breathing as 1",
+    cover_inspiration:"Inspired by the wisdom and teachings of Gurudev Sri Sri Ravi Shankar.",
+
     // Tabs
     tab_home:      "Home",
     tab_meditate:  "Meditate",
@@ -104,21 +112,21 @@ export const translations: Record<Lang, Translations> = {
     tab_community: "Community",
     tab_profile:   "Profile",
 
-    // Home
-    home_headline:        "Three ways to\narrive today.",
+    // Home — cards (new order)
+    home_headline:        "Choose your path.",
     home_breathing_label: "people breathing with you right now",
-    card_meditate_title:  "Meditate by Emotion",
-    card_meditate_sub:    "Choose how you feel and receive the right meditation.",
+    card_angels_title:    "Angels in Action",
+    card_angels_sub:      "Help someone in need be seen and supported.",
+    card_sos_home_title:  "SOS Calm",
+    card_sos_home_sub:    "Immediate emotional support when you feel overwhelmed.",
     card_world_title:     "Breathe with the World",
     card_world_sub:       "Join global meditations and feel millions breathing together.",
-    card_connect_title:   "Connect & Serve",
-    card_connect_sub:     "Meet conscious people, join wellness circles, and help others.",
+    card_connect4_title:  "Connect with people who vibrate like you",
+    card_connect4_sub:    "Meet yogis, meditators, and conscious people near you or anywhere in the world.",
     home_howfeeling:      "How are you feeling?",
     home_howfeeling_sub:  "A quick check-in helps us guide you gently.",
     home_today_rec:       "Today's Recommendation",
     home_today_rec_sub:   "Chosen for this moment.",
-    home_sos_title:       "Feeling overwhelmed right now?",
-    home_sos_sub:         "SOS Calm is a safe space for immediate support.",
 
     // Meditate
     med_title:       "Meditate by Emotion",
@@ -243,6 +251,10 @@ export const translations: Record<Lang, Translations> = {
   },
 
   "es-ar": {
+    // Cover
+    cover_tagline:    "Millones respirando como 1",
+    cover_inspiration:"Inspirada en la sabiduría y las enseñanzas de Gurudev Sri Sri Ravi Shankar.",
+
     // Tabs
     tab_home:      "Inicio",
     tab_meditate:  "Meditar",
@@ -250,21 +262,21 @@ export const translations: Record<Lang, Translations> = {
     tab_community: "Comunidad",
     tab_profile:   "Perfil",
 
-    // Home
-    home_headline:        "Tres formas de\nllegar hoy.",
+    // Home — cards (new order)
+    home_headline:        "Elegí tu camino.",
     home_breathing_label: "personas respirando con vos ahora",
-    card_meditate_title:  "Meditá por emoción",
-    card_meditate_sub:    "Elegí cómo te sentís y recibí la meditación adecuada.",
+    card_angels_title:    "Ángeles en Acción",
+    card_angels_sub:      "Ayudá a que alguien que necesita apoyo pueda ser visto.",
+    card_sos_home_title:  "SOS Calma",
+    card_sos_home_sub:    "Apoyo emocional inmediato cuando te sentís sobrepasado.",
     card_world_title:     "Respirá con el mundo",
-    card_world_sub:       "Unite a las meditaciones globales y sentí millones respirando juntos.",
-    card_connect_title:   "Conectá y serví",
-    card_connect_sub:     "Conocé personas conscientes, unite a círculos wellness y ayudá a otros.",
+    card_world_sub:       "Sumate a meditaciones globales y sentí millones respirando juntos.",
+    card_connect4_title:  "Conectá con gente que vibre como vos",
+    card_connect4_sub:    "Conocé yoguis, meditadores y personas conscientes cerca tuyo o en cualquier parte del mundo.",
     home_howfeeling:      "¿Cómo te sentís?",
     home_howfeeling_sub:  "Un chequeo rápido nos ayuda a guiarte con cuidado.",
     home_today_rec:       "Recomendación de hoy",
     home_today_rec_sub:   "Elegida para este momento.",
-    home_sos_title:       "¿Te sentís sobrepasado ahora?",
-    home_sos_sub:         "SOS Calma es un espacio seguro de apoyo inmediato.",
 
     // Meditate
     med_title:       "Meditá por emoción",
