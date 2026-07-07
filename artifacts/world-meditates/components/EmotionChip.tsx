@@ -1,9 +1,9 @@
-import { Feather } from "@expo/vector-icons";
 import React from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { Pressable, StyleSheet, Text } from "react-native";
 
 import { useColors } from "@/hooks/useColors";
 import type { Emotion } from "@/constants/mockData";
+import { EmotionAvatar } from "@/components/EmotionAvatar";
 
 type EmotionChipProps = {
   emotion: Emotion;
@@ -13,31 +13,29 @@ type EmotionChipProps = {
 
 export function EmotionChip({ emotion, selected, onPress }: EmotionChipProps) {
   const colors = useColors();
+
   return (
     <Pressable
       onPress={onPress}
       style={({ pressed }) => [
-        styles.chip,
+        styles.card,
         {
-          backgroundColor: selected ? emotion.color : colors.glass,
+          backgroundColor: selected
+            ? `${emotion.color}28`
+            : colors.glass,
           borderColor: selected ? emotion.color : colors.glassBorder,
-          opacity: pressed ? 0.85 : 1,
+          opacity: pressed ? 0.8 : 1,
         },
       ]}
     >
-      <View
+      <EmotionAvatar emotionId={emotion.id} size={48} selected={selected} />
+      <Text
         style={[
-          styles.iconCircle,
-          { backgroundColor: selected ? "rgba(10,12,36,0.22)" : "rgba(232,183,93,0.14)" },
+          styles.label,
+          { color: selected ? colors.foreground : colors.mutedForeground },
         ]}
+        numberOfLines={1}
       >
-        <Feather
-          name={emotion.icon as keyof typeof Feather.glyphMap}
-          size={15}
-          color={selected ? "#141327" : colors.gold}
-        />
-      </View>
-      <Text style={[styles.label, { color: selected ? "#141327" : colors.foreground }]}>
         {emotion.label}
       </Text>
     </Pressable>
@@ -45,24 +43,19 @@ export function EmotionChip({ emotion, selected, onPress }: EmotionChipProps) {
 }
 
 const styles = StyleSheet.create({
-  chip: {
-    flexDirection: "row",
+  card: {
+    width: "30%",
+    paddingVertical: 14,
+    paddingHorizontal: 6,
+    borderRadius: 22,
+    borderWidth: 1,
     alignItems: "center",
     gap: 8,
-    paddingVertical: 9,
-    paddingHorizontal: 14,
-    borderRadius: 999,
-    borderWidth: 1,
-  },
-  iconCircle: {
-    width: 24,
-    height: 24,
-    borderRadius: 12,
-    alignItems: "center",
-    justifyContent: "center",
   },
   label: {
-    fontFamily: "Inter_500Medium",
-    fontSize: 13.5,
+    fontFamily: "Inter_600SemiBold",
+    fontSize: 11,
+    textAlign: "center",
+    letterSpacing: 0.3,
   },
 });

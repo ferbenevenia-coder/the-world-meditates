@@ -1,0 +1,56 @@
+Update the emotional avatar system.
+
+The emotion characters should not only breathe. Each character must express its emotion through its full body language, posture, facial expression, movement, energy, and animation.
+
+Each emotional avatar should feel alive, like a small original character with its own personality and emotional state.
+
+Do not use simple icons. Do not use generic emoji-style faces. Do not make them flat or static.
+
+Each character must visually communicate the emotion even before reading the label.
+
+For example:
+
+- Anxiety: the character should look physically nervous, tense, restless, slightly shaking, with quick eye movement, tight shoulders, small vibrating lines, and anxious body energy.
+
+- Sadness / Depression: the character should look heavy, low-energy, collapsed, with a curved back, lowered head, slow movement, soft watery eyes, and a feeling of emotional weight.
+
+- Anger: the character should show contained anger through strong posture, intense eyes, clenched fists or tight body tension, warm fire-like energy, sharp movements, and controlled intensity. It should feel powerful but not violent.
+
+- Fear: the character should look cautious, protective, slightly hiding or pulling inward, wide eyes, small defensive posture, shadowy aura, and trembling movement.
+
+- Stress: the character should look overloaded, compressed, tense, with tight lines around the body, pressure around the head, and a slow release animation.
+
+- Exhaustion: the character should look tired, sleepy, heavy, slow, with drooping posture, moon-like softness, and low-energy movement.
+
+- Loneliness: the character should feel small, distant, quiet, with a soft blue/purple aura, looking inward or away, but still gentle and lovable.
+
+- Confusion: the character should have swirling motion, floating question particles, shifting eyes, tilted posture, and a sense of not knowing where to go.
+
+- Gratitude: the character should feel open, warm, soft, heart-centered, with golden light expanding from the chest.
+
+- Love: the character should feel soft, glowing, affectionate, open-bodied, with gentle pink/gold energy and tender movement.
+
+- Hope: the character should look upward, opening, rising, with sunrise colors, light movement, and a sense of possibility.
+
+- Peace: the character should be grounded, still, balanced, relaxed, with slow graceful movement and a calm green/blue aura.
+
+- Joy: the character should be bright, playful, expressive, light, smiling, with bouncing movement and glowing particles.
+
+Every avatar should have:
+- unique silhouette
+- expressive face
+- clear body posture
+- emotional movement loop
+- subtle but meaningful animation
+- aura or energy field
+- color palette connected to the emotion
+- small personality details
+- premium illustrated style
+
+The avatars should feel modern, magical, emotional, cinematic, and alive.
+
+They should be original characters created for The World Meditates.
+
+They should not look childish, cheap, copied, or like generic cartoon icons.
+
+Make the emotional check-in screen feel like entering a living emotional universe, where each emotion has its own soul, body, energy, and movement.
