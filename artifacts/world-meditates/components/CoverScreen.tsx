@@ -58,10 +58,10 @@ export function CoverScreen() {
         />
       </View>
 
-      {/* Gradient scrim over the bottom portion so the panel is readable */}
+      {/* Gradient scrim — only covers the very bottom so artwork stays clean */}
       <LinearGradient
-        colors={["transparent", "rgba(2,0,14,0.55)", "rgba(2,0,14,0.95)"]}
-        locations={[0.38, 0.65, 0.86]}
+        colors={["transparent", "rgba(2,0,14,0.60)", "rgba(2,0,14,0.97)"]}
+        locations={[0.20, 0.58, 0.88]}
         style={styles.scrim}
         pointerEvents="none"
       />
@@ -125,7 +125,7 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     bottom: 0,
-    height: "48%",
+    height: "32%",
   },
   panel: {
     position: "absolute",
@@ -133,8 +133,8 @@ const styles = StyleSheet.create({
     right: 0,
     bottom: 0,
     paddingHorizontal: 26,
-    paddingTop: 16,
-    gap: 14,
+    paddingTop: 6,
+    gap: 10,
     alignItems: "center",
   },
   inspirationCard: {
