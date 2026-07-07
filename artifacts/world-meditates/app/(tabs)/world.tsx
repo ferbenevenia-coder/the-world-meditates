@@ -42,7 +42,8 @@ export default function WorldScreen() {
         </View>
 
         <View style={styles.orbSection}>
-          <BreathingOrb size={190} colorsOverride={[colors.goldSoft, colors.gold]} />
+          {/* Default cosmic gradient — no override, luminous violet-gold orb */}
+          <BreathingOrb size={200} />
           <Text style={[styles.orbCount, { color: colors.foreground }]}>
             {globalStats.breathingNow.toLocaleString()}
           </Text>
@@ -84,7 +85,7 @@ export default function WorldScreen() {
           <SectionHeader title="Two Ways to Reach Out" subtitle="Support flows in both directions." />
           <View style={styles.linkStack}>
             <GlassCard style={styles.linkCard}>
-              <View style={[styles.linkIcon, { backgroundColor: "rgba(255, 176, 122, 0.16)" }]}>
+              <View style={[styles.linkIcon, { backgroundColor: "rgba(232, 168, 124, 0.14)" }]}>
                 <Feather name="feather" size={18} color={colors.sunrise} />
               </View>
               <View style={styles.linkText}>
@@ -97,8 +98,8 @@ export default function WorldScreen() {
             </GlassCard>
 
             <GlassCard style={styles.linkCard}>
-              <View style={[styles.linkIcon, { backgroundColor: "rgba(232, 183, 93, 0.16)" }]}>
-                <Feather name="heart" size={18} color={colors.gold} />
+              <View style={[styles.linkIcon, { backgroundColor: "rgba(90, 79, 207, 0.18)" }]}>
+                <Feather name="heart" size={18} color={colors.violet} />
               </View>
               <View style={styles.linkText}>
                 <Text style={[styles.linkTitle, { color: colors.foreground }]}>Angels in Action</Text>
@@ -116,61 +117,19 @@ export default function WorldScreen() {
 }
 
 const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-  },
-  content: {
-    paddingHorizontal: 20,
-    gap: 26,
-  },
-  header: {
-    gap: 6,
-  },
-  title: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 26,
-  },
-  subtitle: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 13.5,
-    lineHeight: 19,
-  },
-  orbSection: {
-    alignItems: "center",
-    gap: 10,
-    paddingVertical: 8,
-  },
-  orbCount: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 24,
-    marginTop: 6,
-  },
-  orbLabel: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 12.5,
-    marginBottom: 8,
-  },
-  statsRow: {
-    flexDirection: "row",
-    gap: 12,
-  },
-  statCard: {
-    flex: 1,
-    alignItems: "center",
-    gap: 4,
-  },
-  statValue: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 20,
-  },
-  statLabel: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 11.5,
-    textAlign: "center",
-  },
-  feedList: {
-    gap: 2,
-  },
+  screen: { flex: 1 },
+  content: { paddingHorizontal: 20, gap: 26 },
+  header: { gap: 6 },
+  title: { fontFamily: "Inter_700Bold", fontSize: 26 },
+  subtitle: { fontFamily: "Inter_400Regular", fontSize: 13.5, lineHeight: 19 },
+  orbSection: { alignItems: "center", gap: 10, paddingVertical: 8 },
+  orbCount: { fontFamily: "Inter_700Bold", fontSize: 24, marginTop: 6 },
+  orbLabel: { fontFamily: "Inter_400Regular", fontSize: 12.5, marginBottom: 8 },
+  statsRow: { flexDirection: "row", gap: 12 },
+  statCard: { flex: 1, alignItems: "center", gap: 4 },
+  statValue: { fontFamily: "Inter_700Bold", fontSize: 20 },
+  statLabel: { fontFamily: "Inter_400Regular", fontSize: 11.5, textAlign: "center" },
+  feedList: { gap: 2 },
   feedRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -178,52 +137,14 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
-  flagBadge: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  flagText: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 11,
-  },
-  feedCountry: {
-    fontFamily: "Inter_500Medium",
-    fontSize: 14,
-    flex: 1,
-  },
-  feedCount: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 12,
-  },
-  linkStack: {
-    gap: 12,
-  },
-  linkCard: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 12,
-  },
-  linkIcon: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  linkText: {
-    flex: 1,
-    gap: 2,
-  },
-  linkTitle: {
-    fontFamily: "Inter_600SemiBold",
-    fontSize: 15,
-  },
-  linkSubtitle: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 11.5,
-    lineHeight: 15,
-  },
+  flagBadge: { width: 34, height: 34, borderRadius: 17, alignItems: "center", justifyContent: "center" },
+  flagText: { fontFamily: "Inter_700Bold", fontSize: 11 },
+  feedCountry: { fontFamily: "Inter_500Medium", fontSize: 14, flex: 1 },
+  feedCount: { fontFamily: "Inter_400Regular", fontSize: 12 },
+  linkStack: { gap: 12 },
+  linkCard: { flexDirection: "row", alignItems: "center", gap: 12 },
+  linkIcon: { width: 40, height: 40, borderRadius: 20, alignItems: "center", justifyContent: "center" },
+  linkText: { flex: 1, gap: 2 },
+  linkTitle: { fontFamily: "Inter_600SemiBold", fontSize: 15 },
+  linkSubtitle: { fontFamily: "Inter_400Regular", fontSize: 11.5, lineHeight: 15 },
 });

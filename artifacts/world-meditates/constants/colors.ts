@@ -1,64 +1,66 @@
 /**
  * Design tokens for The World Meditates.
  *
- * Visual identity: cosmic dark sanctuary — deep indigo/navy backgrounds,
- * warm gold light, soft sunrise accents for SOS Calm. The app always
- * presents this single premium palette (no light/dark toggle) since the
- * cosmic aesthetic IS the brand.
+ * Premium cinematic palette: deep cosmic navy, mystic violet, sacred gold,
+ * warm ivory. Dark glassmorphism throughout — no heavy flat color blocks.
+ * This single palette is always active; no light/dark toggle.
  */
 
 const colors = {
   light: {
-    // Legacy aliases (kept for backward compatibility)
-    text: "#F3EFE4",
-    tint: "#E8B75D",
+    // Legacy aliases
+    text: "#F7F1E3",
+    tint: "#D8B86A",
 
     // Core surfaces
-    background: "#0A0C24",
-    foreground: "#F3EFE4",
+    background: "#060A1F",
+    foreground: "#F7F1E3",
 
-    // Cards / elevated surfaces (glass panels)
-    card: "#12153B",
-    cardForeground: "#F3EFE4",
+    // Cards / elevated surfaces (dark glass panels)
+    card: "#151A3D",
+    cardForeground: "#F7F1E3",
 
-    // Primary action color — warm gold light
-    primary: "#E8B75D",
-    primaryForeground: "#141327",
+    // Primary action — sacred gold
+    primary: "#D8B86A",
+    primaryForeground: "#060A1F",
 
-    // Secondary / less-emphasis interactive surfaces
-    secondary: "#1B1E48",
-    secondaryForeground: "#F3EFE4",
+    // Secondary interactive surfaces
+    secondary: "#1A1F4A",
+    secondaryForeground: "#F7F1E3",
 
     // Muted / subdued elements (dividers, timestamps, placeholders)
-    muted: "#1B1E48",
-    mutedForeground: "#9498C4",
+    muted: "#151A3D",
+    mutedForeground: "#AFA8D8",
 
-    // Accent highlights (badges, selected items, focus rings)
-    accent: "#2A2D63",
-    accentForeground: "#F3EFE4",
+    // Accent highlights — mystic violet tint
+    accent: "rgba(90, 79, 207, 0.18)",
+    accentForeground: "#F7F1E3",
 
-    // Destructive actions (used sparingly — never for SOS)
-    destructive: "#E2685A",
+    // Destructive actions
+    destructive: "#C45A5A",
     destructiveForeground: "#ffffff",
 
-    // Borders and input outlines
-    border: "rgba(232, 183, 93, 0.18)",
-    input: "rgba(232, 183, 93, 0.18)",
+    // Borders and inputs — soft violet glow
+    border: "rgba(90, 79, 207, 0.25)",
+    input: "rgba(90, 79, 207, 0.25)",
 
-    // Extended semantic tokens for this app's identity
-    deepBlue: "#0A0C24",
-    deepBlueAlt: "#151A45",
-    gold: "#E8B75D",
-    goldSoft: "#F3D9A4",
-    sunrise: "#FFB07A",
-    sunriseSoft: "#FFD9B8",
-    dawnBlue: "#3E5C8A",
-    sage: "#8FBFA0",
-    glassBorder: "rgba(243, 239, 228, 0.12)",
-    glass: "rgba(255, 255, 255, 0.06)",
+    // Extended semantic tokens
+    deepBlue: "#060A1F",
+    deepBlueAlt: "#0E1440",
+    gold: "#D8B86A",
+    goldSoft: "#EDD8A0",
+    violet: "#5A4FCF",
+    violetSoft: "#7B72D8",
+    sunrise: "#E8A87C",
+    sunriseSoft: "#F5D5B8",
+    sage: "#7FA898",
+    dawnBlue: "#2E4A7A",
+
+    // Glassmorphism — dark violet-tinted glass panels
+    glassBorder: "rgba(90, 79, 207, 0.30)",
+    glass: "rgba(21, 26, 61, 0.70)",
   },
 
-  // Border radius (in px). Cards, buttons, inputs, and modals.
   radius: 20,
 };
 

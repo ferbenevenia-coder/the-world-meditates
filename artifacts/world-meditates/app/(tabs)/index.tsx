@@ -29,14 +29,14 @@ export default function HomeScreen() {
         showsVerticalScrollIndicator={false}
       >
         <View style={styles.header}>
-          <Text style={[styles.eyebrow, { color: colors.gold }]}>THE WORLD MEDITATES</Text>
+          <Text style={[styles.eyebrow, { color: colors.violetSoft }]}>THE WORLD MEDITATES</Text>
           <Text style={[styles.greeting, { color: colors.foreground }]}>
             Three ways to arrive today.
           </Text>
         </View>
 
         <View style={styles.orbSection}>
-          <BreathingOrb size={150} />
+          <BreathingOrb size={130} />
           <View style={styles.orbTextBlock}>
             <Text style={[styles.orbCount, { color: colors.foreground }]}>
               {globalStats.breathingNow.toLocaleString()}
@@ -52,7 +52,7 @@ export default function HomeScreen() {
             title="Meditate by Emotion"
             subtitle="Choose how you feel and receive the right meditation."
             icon="sun"
-            gradient={[colors.goldSoft, colors.gold]}
+            gradient={[colors.violet, colors.violetSoft]}
             onPress={() => router.push("/(tabs)/meditate")}
             testID="card-meditate-by-emotion"
           />
@@ -60,7 +60,7 @@ export default function HomeScreen() {
             title="Breathe with the World"
             subtitle="Join global meditations and feel millions breathing together."
             icon="globe"
-            gradient={["#9DBFE0", "#5C7FB0"]}
+            gradient={[colors.dawnBlue, colors.violetSoft]}
             onPress={() => router.push("/(tabs)/world")}
             testID="card-breathe-with-world"
           />
@@ -68,7 +68,7 @@ export default function HomeScreen() {
             title="Connect & Serve"
             subtitle="Meet conscious people, join wellness circles, and help others through Angels in Action."
             icon="heart"
-            gradient={["#FFD9B8", "#FFB07A"]}
+            gradient={[colors.gold, colors.violet]}
             onPress={() => router.push("/(tabs)/community")}
             testID="card-connect-serve"
           />
@@ -94,7 +94,7 @@ export default function HomeScreen() {
         </View>
 
         <GlassCard style={styles.sosBanner}>
-          <View style={styles.sosIconWrap}>
+          <View style={[styles.sosIconWrap, { backgroundColor: "rgba(232, 168, 124, 0.14)" }]}>
             <Feather name="feather" size={18} color={colors.sunrise} />
           </View>
           <View style={styles.sosTextBlock}>
@@ -106,7 +106,7 @@ export default function HomeScreen() {
           <Feather
             name="arrow-right"
             size={18}
-            color={colors.sunrise}
+            color={colors.gold}
             onPress={() => router.push("/sos-calm")}
           />
         </GlassCard>
@@ -170,7 +170,6 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 20,
-    backgroundColor: "rgba(255, 176, 122, 0.16)",
     alignItems: "center",
     justifyContent: "center",
   },

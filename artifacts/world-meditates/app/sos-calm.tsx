@@ -55,7 +55,7 @@ export default function SOSCalmScreen() {
 
   return (
     <LinearGradient
-      colors={["#1B1233", "#3E2A4F", "#6B4A55"]}
+      colors={["#12082A", "#2A1850", "#4A2A5E"]}
       start={{ x: 0.1, y: 0 }}
       end={{ x: 0.9, y: 1 }}
       style={styles.screen}
@@ -69,7 +69,7 @@ export default function SOSCalmScreen() {
       >
         <View style={styles.topRow}>
           <Pressable onPress={() => router.back()} style={styles.backButton} testID="sos-back">
-            <Feather name="x" size={20} color="#FBEFDD" />
+            <Feather name="x" size={20} color="#F7F1E3" />
           </Pressable>
         </View>
 
@@ -80,7 +80,8 @@ export default function SOSCalmScreen() {
         </View>
 
         <View style={styles.breatheSection}>
-          <BreathingOrb size={200} colorsOverride={["#FFD9B8", "#FFB07A"]} running={breathingActive} />
+          {/* Warm sunrise orb override for SOS Calm */}
+          <BreathingOrb size={200} colorsOverride={["#F5D5B8", "#E8A87C"]} running={breathingActive} />
           {breathingActive ? (
             <View style={styles.breathTextBlock}>
               <Text style={styles.phaseLabel}>{done ? "Well done" : phase.label}</Text>
@@ -118,7 +119,7 @@ export default function SOSCalmScreen() {
         <GlassCard style={styles.card}>
           <View style={styles.offlineRow}>
             <View style={styles.offlineIcon}>
-              <Feather name="download" size={17} color="#FBEFDD" />
+              <Feather name="download" size={17} color="#EDD8A0" />
             </View>
             <View style={styles.offlineText}>
               <Text style={styles.cardTitle}>Offline Emergency Meditation</Text>
@@ -147,18 +148,71 @@ export default function SOSCalmScreen() {
 }
 
 const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-  },
-  content: {
-    paddingHorizontal: 22,
-    gap: 26,
-  },
-  topRow: {
-    flexDirection: "row",
-    justifyContent: "flex-end",
-  },
+  screen: { flex: 1 },
+  content: { paddingHorizontal: 22, gap: 26 },
+  topRow: { flexDirection: "row", justifyContent: "flex-end" },
   backButton: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: "rgba(255,255,255,0.10)",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  header: { gap: 10 },
+  eyebrow: {
+    fontFamily: "Inter_600SemiBold",
+    fontSize: 11.5,
+    letterSpacing: 1.6,
+    color: "#EDD8A0",
+  },
+  title: {
+    fontFamily: "Inter_700Bold",
+    fontSize: 26,
+    lineHeight: 33,
+    color: "#F7F1E3",
+  },
+  lead: {
+    fontFamily: "Inter_500Medium",
+    fontSize: 15,
+    color: "rgba(247,241,227,0.82)",
+  },
+  breatheSection: { alignItems: "center", gap: 14, paddingVertical: 10 },
+  breatheHint: {
+    fontFamily: "Inter_400Regular",
+    fontSize: 13,
+    color: "rgba(247,241,227,0.70)",
+  },
+  breathTextBlock: { alignItems: "center", gap: 2 },
+  phaseLabel: { fontFamily: "Inter_700Bold", fontSize: 20, color: "#F7F1E3" },
+  phaseCountdown: { fontFamily: "Inter_700Bold", fontSize: 34, color: "#EDD8A0" },
+  phaseHint: { fontFamily: "Inter_400Regular", fontSize: 12.5, color: "rgba(247,241,227,0.70)" },
+  card: {
+    gap: 14,
+    backgroundColor: "rgba(255,255,255,0.07)",
+    borderColor: "rgba(255,255,255,0.12)",
+  },
+  cardTitle: { fontFamily: "Inter_600SemiBold", fontSize: 16, color: "#F7F1E3" },
+  cardSubtitle: {
+    fontFamily: "Inter_400Regular",
+    fontSize: 12.5,
+    lineHeight: 18,
+    color: "rgba(247,241,227,0.72)",
+  },
+  groundingList: { gap: 10 },
+  groundingRow: { flexDirection: "row", alignItems: "center", gap: 12 },
+  groundingBadge: {
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    backgroundColor: "rgba(255,255,255,0.12)",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  groundingCount: { fontFamily: "Inter_700Bold", fontSize: 13, color: "#EDD8A0" },
+  groundingText: { fontFamily: "Inter_400Regular", fontSize: 13.5, color: "#F7F1E3" },
+  offlineRow: { flexDirection: "row", gap: 12, alignItems: "center" },
+  offlineIcon: {
     width: 38,
     height: 38,
     borderRadius: 19,
@@ -166,132 +220,22 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  header: {
-    gap: 10,
-  },
-  eyebrow: {
-    fontFamily: "Inter_600SemiBold",
-    fontSize: 11.5,
-    letterSpacing: 1.6,
-    color: "#FFD9B8",
-  },
-  title: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 26,
-    lineHeight: 33,
-    color: "#FBEFDD",
-  },
-  lead: {
-    fontFamily: "Inter_500Medium",
-    fontSize: 15,
-    color: "rgba(251,239,221,0.85)",
-  },
-  breatheSection: {
-    alignItems: "center",
-    gap: 14,
-    paddingVertical: 10,
-  },
-  breatheHint: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 13,
-    color: "rgba(251,239,221,0.75)",
-  },
-  breathTextBlock: {
-    alignItems: "center",
-    gap: 2,
-  },
-  phaseLabel: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 20,
-    color: "#FBEFDD",
-  },
-  phaseCountdown: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 34,
-    color: "#FFD9B8",
-  },
-  phaseHint: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 12.5,
-    color: "rgba(251,239,221,0.75)",
-  },
-  card: {
-    gap: 14,
-    backgroundColor: "rgba(255,255,255,0.08)",
-    borderColor: "rgba(255,255,255,0.14)",
-  },
-  cardTitle: {
-    fontFamily: "Inter_600SemiBold",
-    fontSize: 16,
-    color: "#FBEFDD",
-  },
-  cardSubtitle: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 12.5,
-    lineHeight: 18,
-    color: "rgba(251,239,221,0.75)",
-  },
-  groundingList: {
-    gap: 10,
-  },
-  groundingRow: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 12,
-  },
-  groundingBadge: {
-    width: 28,
-    height: 28,
-    borderRadius: 14,
-    backgroundColor: "rgba(255,255,255,0.14)",
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  groundingCount: {
-    fontFamily: "Inter_700Bold",
-    fontSize: 13,
-    color: "#FFD9B8",
-  },
-  groundingText: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 13.5,
-    color: "#FBEFDD",
-  },
-  offlineRow: {
-    flexDirection: "row",
-    gap: 12,
-    alignItems: "center",
-  },
-  offlineIcon: {
-    width: 38,
-    height: 38,
-    borderRadius: 19,
-    backgroundColor: "rgba(255,255,255,0.14)",
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  offlineText: {
-    flex: 1,
-    gap: 3,
-  },
-  messageBlock: {
-    alignItems: "center",
-    paddingHorizontal: 10,
-  },
+  offlineText: { flex: 1, gap: 3 },
+  messageBlock: { alignItems: "center", paddingHorizontal: 10 },
   messageText: {
     fontFamily: "Inter_500Medium",
     fontStyle: "italic",
     fontSize: 14.5,
     textAlign: "center",
     lineHeight: 21,
-    color: "#FBEFDD",
+    color: "#F7F1E3",
   },
   disclaimer: {
     fontFamily: "Inter_400Regular",
     fontSize: 11,
     lineHeight: 16,
     textAlign: "center",
-    color: "rgba(251,239,221,0.55)",
+    color: "rgba(247,241,227,0.50)",
     paddingHorizontal: 6,
   },
 });
