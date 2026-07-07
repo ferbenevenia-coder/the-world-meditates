@@ -1,23 +1,21 @@
 import { router } from "expo-router";
-import React, { useState } from "react";
+import React from "react";
 import { Platform, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { CinematicCard } from "@/components/CinematicCard";
-import { EmotionChip } from "@/components/EmotionChip";
 import { EmotionCluster } from "@/components/EmotionCluster";
 import { MeditationCard } from "@/components/MeditationCard";
 import { SectionHeader } from "@/components/SectionHeader";
 import { useColors } from "@/hooks/useColors";
 import { useLanguage } from "@/context/LanguageContext";
-import { dailyRecommendation, emotions } from "@/constants/mockData";
+import { dailyRecommendation } from "@/constants/mockData";
 
 export default function HomeScreen() {
   const colors = useColors();
   const { t } = useLanguage();
   const insets = useSafeAreaInsets();
   const isWeb = Platform.OS === "web";
-  const [selectedEmotion, setSelectedEmotion] = useState<string | null>(null);
 
   return (
     <View style={[styles.screen, { backgroundColor: colors.background }]}>
@@ -84,21 +82,6 @@ export default function HomeScreen() {
           />
         </View>
 
-        {/* Emotion check-in */}
-        <View>
-          <SectionHeader title={t("home_howfeeling")} subtitle={t("home_howfeeling_sub")} />
-          <View style={styles.emotionGrid}>
-            {emotions.map((emotion) => (
-              <EmotionChip
-                key={emotion.id}
-                emotion={emotion}
-                selected={selectedEmotion === emotion.id}
-                onPress={() => setSelectedEmotion(emotion.id)}
-              />
-            ))}
-          </View>
-        </View>
-
         {/* Daily recommendation */}
         <View>
           <SectionHeader title={t("home_today_rec")} subtitle={t("home_today_rec_sub")} />
@@ -116,5 +99,4 @@ const styles = StyleSheet.create({
   eyebrow: { fontFamily: "Inter_700Bold", fontSize: 12, letterSpacing: 2, textAlign: "center" },
   greeting: { fontFamily: "Inter_700Bold", fontSize: 30, lineHeight: 36, letterSpacing: -0.5, textAlign: "center" },
   cardsStack: { gap: 14 },
-  emotionGrid: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
 });
