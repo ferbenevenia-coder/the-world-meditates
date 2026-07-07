@@ -1,0 +1,129 @@
+Keep the current structure and emotional avatar layout. Do not remove the avatars or the screens.
+
+The main issue is the color palette. The current colors feel too dark, muted, gray-purple, flat, and not premium enough. The app should feel more modern, colorful, alive, cinematic, spiritual, warm, and emotionally powerful.
+
+Create 4 new color theme options inside the app so I can compare them without deleting the current one.
+
+Add a “Color Themes” selector with these options:
+
+1. Cosmic Premium
+2. Sunrise Wellness
+3. Living Emotions
+4. Global Spiritual
+
+---
+
+THEME 1: COSMIC PREMIUM
+
+Use this palette:
+
+Background: #050816
+Deep surface: #10142E
+Elevated card: #171B3A
+Mystic violet: #7C5CFF
+Electric indigo: #4D7CFE
+Sacred gold: #F2C86B
+Warm ivory text: #FFF6E8
+Soft lavender text: #C9C4F2
+Aurora teal accent: #42E8C6
+
+This theme should feel luxurious, cinematic, cosmic, investor-ready, elegant, and spiritual.
+
+Avoid big flat yellow blocks. Use gold only as a premium accent, glow, button highlight, and small details.
+
+---
+
+THEME 2: SUNRISE WELLNESS
+
+Use this palette:
+
+Background: #07111F
+Deep plum: #241B3D
+Sunrise coral: #FF8A7A
+Soft orange: #FFB66E
+Golden light: #F6D77A
+Warm cream: #FFF2DC
+Rose mist: #D9B8C4
+Soft teal: #66D6C2
+
+This theme should feel warm, human, hopeful, emotional, and welcoming.
+
+It should feel like sunrise after meditation.
+
+Use beautiful gradients, not flat blocks.
+
+---
+
+THEME 3: LIVING EMOTIONS
+
+Use a darker neutral premium background, but make each emotional avatar colorful and alive.
+
+Background: #060719
+Card surface: #11152E
+Text primary: #FFF7EA
+Text secondary: #BDB8E8
+
+Emotion colors:
+Anxiety: #6EE7F9
+Stress: #FFB84D
+Sadness: #6FA8FF
+Anger: #FF5C5C
+Fear: #9B7CFF
+Exhaustion: #9A8FBF
+Loneliness: #5D8CFF
+Confusion: #C084FC
+Gratitude: #FFD166
+Love: #FF7AB6
+Hope: #FFB703
+Peace: #64D6A2
+Joy: #FFE45E
+
+Each avatar should have its own color aura, glow, gradient, and personality. The screen should feel like a colorful emotional universe, not like muted gray circles.
+
+---
+
+THEME 4: GLOBAL SPIRITUAL
+
+Use this palette:
+
+Background: #041B22
+Deep ocean: #062A33
+Spiritual teal: #1FD1B9
+Lotus violet: #8E6CFF
+Compassion coral: #FF8C70
+Sacred gold: #F3C969
+Cloud white: #F8F4EA
+Soft sky: #9DDCFF
+
+This theme should feel global, humanitarian, wellness-oriented, fresh, compassionate, and modern.
+
+Ideal for Angels in Action, Community, Yogis & Meditators, and Conscious Match.
+
+---
+
+IMPORTANT DESIGN RULES
+
+Do not use muddy gray-purple circles as the main emotional avatar backgrounds.
+
+Do not make the app look flat, heavy, or old.
+
+Do not use one color everywhere.
+
+Make the app feel alive through:
+- vibrant but elegant gradients
+- emotional avatar auras
+- glowing borders
+- soft light particles
+- premium dark backgrounds
+- warm readable typography
+- colorful emotional identity
+- cinematic transitions
+- animated gradients
+
+Each emotional avatar should have a distinct color identity connected to the emotion.
+
+The background should be elegant and deep, but the emotional characters should bring color, life, warmth, and personality.
+
+The result should feel like a premium emotional universe, not a dark generic dashboard.
+
+Keep everything mobile-first, polished, animated, and investor-ready.
