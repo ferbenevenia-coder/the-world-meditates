@@ -71,13 +71,13 @@ export default function HomeScreen() {
             testID="card-sos-calm"
           />
 
-          {/* 3. Breathe with the World — deep blue/gold: cosmic, global */}
+          {/* 3. Breathe with the World — vivid yellow/gold from rebrand palette */}
           <CinematicCard
             title={t("card_world_title")}
             subtitle={t("card_world_sub")}
             icon="globe"
-            gradient={["#1A3FA0", "#0A2060"]}
-            textDark={false}
+            gradient={["#FFD21F", "#F9B934"]}
+            textDark={true}
             onPress={() => router.push("/(tabs)/world")}
             testID="card-breathe-with-world"
           />
