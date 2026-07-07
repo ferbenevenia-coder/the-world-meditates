@@ -52,7 +52,9 @@ export function CoverScreen() {
           pointerEvents="none"
         />
 
-        <Text style={styles.inspiration}>{t("cover_inspiration")}</Text>
+        <View style={styles.inspirationCard}>
+          <Text style={styles.inspiration}>{t("cover_inspiration")}</Text>
+        </View>
 
         <View style={styles.divider} />
 
@@ -106,14 +108,20 @@ const styles = StyleSheet.create({
     alignItems: "center",
     overflow: "hidden",
   },
+  inspirationCard: {
+    backgroundColor: "rgba(0,0,0,0.38)",
+    borderRadius: 16,
+    paddingHorizontal: 18,
+    paddingVertical: 13,
+    width: "100%",
+  },
   inspiration: {
-    fontFamily: "Inter_400Regular",
-    fontSize: 11.5,
-    lineHeight: 17,
+    fontFamily: "Inter_500Medium",
+    fontSize: 13.5,
+    lineHeight: 21,
     textAlign: "center",
-    color: "rgba(247,241,227,0.50)",
-    fontStyle: "italic",
-    paddingHorizontal: 4,
+    color: "#E8C97A",
+    letterSpacing: 0.15,
   },
   divider: {
     width: 52,
