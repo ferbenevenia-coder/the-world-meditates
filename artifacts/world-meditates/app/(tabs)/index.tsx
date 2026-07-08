@@ -1,22 +1,69 @@
+import { Feather } from "@expo/vector-icons";
 import { router } from "expo-router";
-import React from "react";
-import { Platform, ScrollView, StyleSheet, Text, View } from "react-native";
+import React, { useState } from "react";
+import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { CinematicCard } from "@/components/CinematicCard";
 import { EmotionCluster } from "@/components/EmotionCluster";
 import { MeditationCard } from "@/components/MeditationCard";
 import { SectionHeader } from "@/components/SectionHeader";
-
 import { useColors } from "@/hooks/useColors";
 import { useLanguage } from "@/context/LanguageContext";
+import { useCardOrder, DEFAULT_ORDER } from "@/hooks/useCardOrder";
 import { dailyRecommendation } from "@/constants/mockData";
+import type { TranslationKey } from "@/constants/translations";
+
+type HomeCardDef = {
+  id: string;
+  titleKey: TranslationKey;
+  subtitleKey: TranslationKey;
+  icon: keyof typeof Feather.glyphMap;
+  gradient: [string, string];
+  textDark: boolean;
+  route: string;
+};
+
+const CARD_DEFS: HomeCardDef[] = [
+  { id: "angels",  titleKey: "card_angels_title",  subtitleKey: "card_angels_sub",  icon: "heart",      gradient: ["#FF4FA3", "#D4287E"], textDark: false, route: "/angels-in-action" },
+  { id: "sos",     titleKey: "card_sos_title",     subtitleKey: "card_sos_sub",     icon: "feather",    gradient: ["#FF4E1F", "#C8290A"], textDark: false, route: "/sos-calm" },
+  { id: "world",   titleKey: "card_world_title",   subtitleKey: "card_world_sub",   icon: "globe",      gradient: ["#FFD21F", "#F0C000"], textDark: true,  route: "/(tabs)/world" },
+  { id: "connect", titleKey: "card_connect_title", subtitleKey: "card_connect_sub", icon: "users",      gradient: ["#21D6C5", "#0DBDAE"], textDark: true,  route: "/(tabs)/community" },
+  { id: "freq",    titleKey: "card_freq_title",    subtitleKey: "card_freq_sub",    icon: "headphones", gradient: ["#7C3AED", "#1D4ED8"], textDark: false, route: "/healing-frequencies" },
+  { id: "wmatch",  titleKey: "card_wmatch_title",  subtitleKey: "card_wmatch_sub",  icon: "zap",        gradient: ["#EC4899", "#A855F7"], textDark: false, route: "/wellness-match" },
+  { id: "offline", titleKey: "card_offline_title", subtitleKey: "card_offline_sub", icon: "shield",     gradient: ["#F59E0B", "#B45309"], textDark: false, route: "/offline-calm-kit" },
+  { id: "trauma",  titleKey: "card_trauma_title",  subtitleKey: "card_trauma_sub",  icon: "sun",        gradient: ["#60A5FA", "#818CF8"], textDark: false, route: "/post-trauma-support" },
+  { id: "events",  titleKey: "card_events_title",  subtitleKey: "card_events_sub",  icon: "calendar",   gradient: ["#34D399", "#0891B2"], textDark: false, route: "/upcoming-events" },
+];
+
+const BY_ID: Record<string, HomeCardDef> = Object.fromEntries(CARD_DEFS.map((c) => [c.id, c]));
+
+function moveItem(arr: string[], from: number, to: number): string[] {
+  if (to < 0 || to >= arr.length) return arr;
+  const next = [...arr];
+  const [item] = next.splice(from, 1);
+  next.splice(to, 0, item);
+  return next;
+}
 
 export default function HomeScreen() {
   const colors = useColors();
   const { t } = useLanguage();
   const insets = useSafeAreaInsets();
   const isWeb = Platform.OS === "web";
+  const { order, saveOrder, resetOrder } = useCardOrder();
+
+  const [editMode, setEditMode] = useState(false);
+  const [draft, setDraft] = useState<string[]>([]);
+
+  const enterEdit = () => { setDraft([...order]); setEditMode(true); };
+  const cancelEdit = () => setEditMode(false);
+  const confirmEdit = () => { saveOrder(draft); setEditMode(false); };
+  const restoreDefault = () => { resetOrder(); setDraft([...DEFAULT_ORDER]); };
+  const move = (i: number, dir: -1 | 1) => setDraft((prev) => moveItem(prev, i, i + dir));
+
+  const orderedCards = order.map((id) => BY_ID[id]).filter(Boolean);
+  const draftCards   = draft.map((id) => BY_ID[id]).filter(Boolean);
 
   return (
     <View style={[styles.screen, { backgroundColor: colors.background }]}>
@@ -33,124 +80,130 @@ export default function HomeScreen() {
           <Text style={[styles.greeting, { color: colors.foreground }]}>{t("home_headline")}</Text>
         </View>
 
-        {/* Emotion avatar cluster — replaces the breathing orb */}
+        {/* Emotion avatar cluster */}
         <EmotionCluster />
 
-        {/* ── Four main cards ── */}
-        <View style={styles.cardsStack}>
-          {/* 1. Angels in Action — hot pink */}
-          <CinematicCard
-            title={t("card_angels_title")}
-            subtitle={t("card_angels_sub")}
-            icon="heart"
-            gradient={["#FF4FA3", "#D4287E"]}
-            textDark={false}
-            onPress={() => router.push("/angels-in-action")}
-            testID="card-angels-in-action"
-          />
+        {/* ── Edit mode ─────────────────────────────────── */}
+        {editMode ? (
+          <View style={styles.editSection}>
+            <View style={styles.editHeader}>
+              <Text style={[styles.editTitle, { color: colors.foreground }]}>{t("edit_home_btn")}</Text>
+              <Text style={[styles.editHint, { color: colors.mutedForeground }]}>{t("edit_home_hint")}</Text>
+            </View>
 
-          {/* 2. SOS Calm — orange */}
-          <CinematicCard
-            title={t("card_sos_title")}
-            subtitle={t("card_sos_sub")}
-            icon="feather"
-            gradient={["#FF4E1F", "#C8290A"]}
-            textDark={false}
-            onPress={() => router.push("/sos-calm")}
-            testID="card-sos-calm"
-          />
+            {/* Reorderable list */}
+            <View style={[styles.editList, { backgroundColor: colors.glass, borderColor: colors.glassBorder }]}>
+              {draftCards.map((card, i) => (
+                <View
+                  key={card.id}
+                  style={[
+                    styles.editItem,
+                    i < draftCards.length - 1 && { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.glassBorder },
+                  ]}
+                >
+                  <View style={[styles.colorStripe, { backgroundColor: card.gradient[0] }]} />
+                  <Feather name="menu" size={15} color={colors.mutedForeground} style={{ marginHorizontal: 12 }} />
+                  <Text style={[styles.editItemTitle, { color: colors.foreground }]} numberOfLines={1}>
+                    {t(card.titleKey)}
+                  </Text>
+                  <Pressable
+                    onPress={() => move(i, -1)}
+                    disabled={i === 0}
+                    style={[styles.arrowBtn, { opacity: i === 0 ? 0.2 : 1 }]}
+                    hitSlop={8}
+                  >
+                    <Feather name="chevron-up" size={20} color={colors.foreground} />
+                  </Pressable>
+                  <Pressable
+                    onPress={() => move(i, 1)}
+                    disabled={i === draftCards.length - 1}
+                    style={[styles.arrowBtn, { opacity: i === draftCards.length - 1 ? 0.2 : 1, marginRight: 6 }]}
+                    hitSlop={8}
+                  >
+                    <Feather name="chevron-down" size={20} color={colors.foreground} />
+                  </Pressable>
+                </View>
+              ))}
+            </View>
 
-          {/* 3. Breathe with the World — gold */}
-          <CinematicCard
-            title={t("card_world_title")}
-            subtitle={t("card_world_sub")}
-            icon="globe"
-            gradient={["#FFD21F", "#F0C000"]}
-            textDark={true}
-            onPress={() => router.push("/(tabs)/world")}
-            testID="card-breathe-with-world"
-          />
+            {/* Save */}
+            <Pressable onPress={confirmEdit} style={[styles.saveBtn, { backgroundColor: colors.orange }]}>
+              <Text style={styles.saveBtnText}>{t("edit_home_save")}</Text>
+            </Pressable>
 
-          {/* 4. Connect — aqua */}
-          <CinematicCard
-            title={t("card_connect_title")}
-            subtitle={t("card_connect_sub")}
-            icon="users"
-            gradient={["#21D6C5", "#0DBDAE"]}
-            textDark={true}
-            onPress={() => router.push("/(tabs)/community")}
-            testID="card-connect-vibrate"
-          />
-        </View>
+            {/* Cancel + Reset */}
+            <View style={styles.secondaryRow}>
+              <Pressable onPress={cancelEdit} style={[styles.secondaryBtn, { borderColor: colors.glassBorder }]}>
+                <Text style={[styles.secondaryBtnText, { color: colors.foreground }]}>{t("edit_home_cancel")}</Text>
+              </Pressable>
+              <Pressable onPress={restoreDefault} style={[styles.secondaryBtn, { borderColor: colors.glassBorder }]}>
+                <Text style={[styles.secondaryBtnText, { color: colors.mutedForeground }]}>{t("edit_home_reset")}</Text>
+              </Pressable>
+            </View>
+          </View>
+        ) : (
+          /* ── Normal view ─────────────────────────────── */
+          <>
+            {/* Edit Home button */}
+            <View style={styles.editRow}>
+              <Pressable
+                onPress={enterEdit}
+                style={[styles.editBtn, { backgroundColor: colors.glass, borderColor: colors.glassBorder }]}
+              >
+                <Feather name="sliders" size={12} color={colors.mutedForeground} />
+                <Text style={[styles.editBtnText, { color: colors.mutedForeground }]}>{t("edit_home_btn")}</Text>
+              </Pressable>
+            </View>
 
-        {/* ── Five new feature cards ── */}
-        <View style={styles.cardsStack}>
-          {/* 5. Healing Frequencies — violet / blue */}
-          <CinematicCard
-            title={t("card_freq_title")}
-            subtitle={t("card_freq_sub")}
-            icon="headphones"
-            gradient={["#7C3AED", "#1D4ED8"]}
-            textDark={false}
-            onPress={() => router.push("/healing-frequencies")}
-          />
+            {/* All cards in saved order */}
+            <View style={styles.cardsStack}>
+              {orderedCards.map((card) => (
+                <CinematicCard
+                  key={card.id}
+                  title={t(card.titleKey)}
+                  subtitle={t(card.subtitleKey)}
+                  icon={card.icon}
+                  gradient={card.gradient}
+                  textDark={card.textDark}
+                  onPress={() => router.push(card.route as any)}
+                />
+              ))}
+            </View>
 
-          {/* 6. Wellness Match — hot pink / violet */}
-          <CinematicCard
-            title={t("card_wmatch_title")}
-            subtitle={t("card_wmatch_sub")}
-            icon="zap"
-            gradient={["#EC4899", "#A855F7"]}
-            textDark={false}
-            onPress={() => router.push("/wellness-match")}
-          />
-
-          {/* 7. Offline Calm Kit — amber / deep navy */}
-          <CinematicCard
-            title={t("card_offline_title")}
-            subtitle={t("card_offline_sub")}
-            icon="shield"
-            gradient={["#F59E0B", "#B45309"]}
-            textDark={false}
-            onPress={() => router.push("/offline-calm-kit")}
-          />
-
-          {/* 8. Post-Trauma Support — sky blue / indigo */}
-          <CinematicCard
-            title={t("card_trauma_title")}
-            subtitle={t("card_trauma_sub")}
-            icon="sun"
-            gradient={["#60A5FA", "#818CF8"]}
-            textDark={false}
-            onPress={() => router.push("/post-trauma-support")}
-          />
-
-          {/* 9. Upcoming Events — emerald / teal */}
-          <CinematicCard
-            title={t("card_events_title")}
-            subtitle={t("card_events_sub")}
-            icon="calendar"
-            gradient={["#34D399", "#0891B2"]}
-            textDark={false}
-            onPress={() => router.push("/upcoming-events")}
-          />
-        </View>
-
-        {/* Daily recommendation */}
-        <View>
-          <SectionHeader title={t("home_today_rec")} subtitle={t("home_today_rec_sub")} />
-          <MeditationCard meditation={dailyRecommendation} />
-        </View>
+            {/* Daily recommendation */}
+            <View>
+              <SectionHeader title={t("home_today_rec")} subtitle={t("home_today_rec_sub")} />
+              <MeditationCard meditation={dailyRecommendation} />
+            </View>
+          </>
+        )}
       </ScrollView>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1 },
-  content: { paddingHorizontal: 20, gap: 30 },
-  header: { gap: 8, alignItems: "center" },
-  eyebrow: { fontFamily: "Inter_700Bold", fontSize: 12, letterSpacing: 2, textAlign: "center" },
-  greeting: { fontFamily: "Inter_700Bold", fontSize: 30, lineHeight: 36, letterSpacing: -0.5, textAlign: "center" },
-  cardsStack: { gap: 14 },
+  screen:           { flex: 1 },
+  content:          { paddingHorizontal: 20, gap: 30 },
+  header:           { gap: 8, alignItems: "center" },
+  eyebrow:          { fontFamily: "Inter_700Bold", fontSize: 12, letterSpacing: 2, textAlign: "center" },
+  greeting:         { fontFamily: "Inter_700Bold", fontSize: 30, lineHeight: 36, letterSpacing: -0.5, textAlign: "center" },
+  editRow:          { alignItems: "flex-end", marginBottom: -16 },
+  editBtn:          { flexDirection: "row", alignItems: "center", gap: 6, paddingHorizontal: 14, paddingVertical: 7, borderRadius: 20, borderWidth: 1 },
+  editBtnText:      { fontFamily: "Inter_500Medium", fontSize: 12 },
+  cardsStack:       { gap: 14 },
+  editSection:      { gap: 14 },
+  editHeader:       { gap: 4 },
+  editTitle:        { fontFamily: "Inter_700Bold", fontSize: 20, letterSpacing: -0.2 },
+  editHint:         { fontFamily: "Inter_400Regular", fontSize: 13, lineHeight: 19 },
+  editList:         { borderRadius: 20, borderWidth: 1, overflow: "hidden" },
+  editItem:         { flexDirection: "row", alignItems: "center", minHeight: 56 },
+  colorStripe:      { width: 4, alignSelf: "stretch" },
+  editItemTitle:    { flex: 1, fontFamily: "Inter_600SemiBold", fontSize: 14 },
+  arrowBtn:         { width: 34, height: 34, alignItems: "center", justifyContent: "center" },
+  saveBtn:          { paddingVertical: 15, borderRadius: 16, alignItems: "center" },
+  saveBtnText:      { fontFamily: "Inter_700Bold", fontSize: 15, color: "#fff" },
+  secondaryRow:     { flexDirection: "row", gap: 10 },
+  secondaryBtn:     { flex: 1, paddingVertical: 13, borderRadius: 16, alignItems: "center", borderWidth: 1 },
+  secondaryBtnText: { fontFamily: "Inter_600SemiBold", fontSize: 14 },
 });

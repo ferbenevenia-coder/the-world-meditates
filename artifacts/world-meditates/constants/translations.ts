@@ -113,6 +113,10 @@ export type TranslationKey =
   | "vis_ri3_t" | "vis_ri3_d" | "vis_ri4_t" | "vis_ri4_d"
   | "vis_ri5_t" | "vis_ri5_d"
 
+  // ── Edit Home ─────────────────────────────────────────────
+  | "edit_home_btn" | "edit_home_hint"
+  | "edit_home_save" | "edit_home_cancel" | "edit_home_reset"
+
   // ── New feature cards ─────────────────────────────────────
   | "card_freq_title"    | "card_freq_sub"
   | "card_wmatch_title"  | "card_wmatch_sub"
@@ -312,6 +316,13 @@ export const translations: Record<Lang, Translations> = {
     vis_ri4_d:    "Exploring Bluetooth mesh so help messages can travel phone to phone even without internet.",
     vis_ri5_t:    "Social Program",
     vis_ri5_d:    "Partnerships with NGOs, shelters, hospitals, and schools so wellbeing can become real support.",
+
+    // Edit Home
+    edit_home_btn:    "Edit Home",
+    edit_home_hint:   "Tap the arrows to reorder your Home cards.",
+    edit_home_save:   "Save order",
+    edit_home_cancel: "Cancel",
+    edit_home_reset:  "Restore default order",
 
     // New feature cards
     card_freq_title:    "Healing Frequencies",
@@ -515,6 +526,13 @@ export const translations: Record<Lang, Translations> = {
     vis_ri4_d:    "Explorar tecnología Bluetooth mesh para que los mensajes de ayuda viajen de teléfono a teléfono sin internet.",
     vis_ri5_t:    "Programa social",
     vis_ri5_d:    "Alianzas con ONGs, refugios, hospitales y escuelas para que el bienestar personal se convierta en ayuda concreta.",
+
+    // Edit Home
+    edit_home_btn:    "Editar inicio",
+    edit_home_hint:   "Tocá las flechas para reordenar las tarjetas de tu inicio.",
+    edit_home_save:   "Guardar orden",
+    edit_home_cancel: "Cancelar",
+    edit_home_reset:  "Restaurar orden original",
 
     // New feature cards
     card_freq_title:    "Frecuencias sanadoras",
