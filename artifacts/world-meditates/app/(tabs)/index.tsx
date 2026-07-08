@@ -6,12 +6,9 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { CinematicCard } from "@/components/CinematicCard";
 import { EmotionCluster } from "@/components/EmotionCluster";
-import { MeditationCard } from "@/components/MeditationCard";
-import { SectionHeader } from "@/components/SectionHeader";
 import { useColors } from "@/hooks/useColors";
 import { useLanguage } from "@/context/LanguageContext";
 import { useCardOrder, DEFAULT_ORDER } from "@/hooks/useCardOrder";
-import { dailyRecommendation } from "@/constants/mockData";
 import type { TranslationKey } from "@/constants/translations";
 
 type HomeCardDef = {
@@ -25,15 +22,17 @@ type HomeCardDef = {
 };
 
 const CARD_DEFS: HomeCardDef[] = [
-  { id: "angels",  titleKey: "card_angels_title",  subtitleKey: "card_angels_sub",  icon: "heart",      gradient: ["#FF4FA3", "#D4287E"], textDark: false, route: "/angels-in-action" },
-  { id: "sos",     titleKey: "card_sos_title",     subtitleKey: "card_sos_sub",     icon: "feather",    gradient: ["#FF4E1F", "#C8290A"], textDark: false, route: "/sos-calm" },
-  { id: "world",   titleKey: "card_world_title",   subtitleKey: "card_world_sub",   icon: "globe",      gradient: ["#FFD21F", "#F0C000"], textDark: true,  route: "/(tabs)/world" },
-  { id: "connect", titleKey: "card_connect_title", subtitleKey: "card_connect_sub", icon: "users",      gradient: ["#21D6C5", "#0DBDAE"], textDark: true,  route: "/(tabs)/community" },
-  { id: "freq",    titleKey: "card_freq_title",    subtitleKey: "card_freq_sub",    icon: "headphones", gradient: ["#7C3AED", "#1D4ED8"], textDark: false, route: "/healing-frequencies" },
-  { id: "wmatch",  titleKey: "card_wmatch_title",  subtitleKey: "card_wmatch_sub",  icon: "zap",        gradient: ["#EC4899", "#A855F7"], textDark: false, route: "/wellness-match" },
-  { id: "offline", titleKey: "card_offline_title", subtitleKey: "card_offline_sub", icon: "shield",     gradient: ["#F59E0B", "#B45309"], textDark: false, route: "/offline-calm-kit" },
-  { id: "trauma",  titleKey: "card_trauma_title",  subtitleKey: "card_trauma_sub",  icon: "sun",        gradient: ["#60A5FA", "#818CF8"], textDark: false, route: "/post-trauma-support" },
-  { id: "events",  titleKey: "card_events_title",  subtitleKey: "card_events_sub",  icon: "calendar",   gradient: ["#34D399", "#0891B2"], textDark: false, route: "/upcoming-events" },
+  // Each card has its own distinct color identity — no duplicated tones
+  { id: "angels",  titleKey: "card_angels_title",  subtitleKey: "card_angels_sub",  icon: "heart",      gradient: ["#FF0080", "#C2006A"], textDark: false, route: "/angels-in-action" },   // hot pink → magenta
+  { id: "sos",     titleKey: "card_sos_title",     subtitleKey: "card_sos_sub",     icon: "feather",    gradient: ["#FF3D00", "#7F1D1D"], textDark: false, route: "/sos-calm" },            // red-orange → deep red
+  { id: "world",   titleKey: "card_world_title",   subtitleKey: "card_world_sub",   icon: "globe",      gradient: ["#FFD21F", "#F59E0B"], textDark: true,  route: "/(tabs)/world" },        // bright yellow → golden sun
+  { id: "connect", titleKey: "card_connect_title", subtitleKey: "card_connect_sub", icon: "users",      gradient: ["#22D3EE", "#0369A1"], textDark: false, route: "/(tabs)/community" },    // bright cyan → deep ocean
+  { id: "freq",    titleKey: "card_freq_title",    subtitleKey: "card_freq_sub",    icon: "headphones", gradient: ["#3B82F6", "#1E1B4B"], textDark: false, route: "/healing-frequencies" }, // electric blue → deep indigo
+  { id: "wmatch",  titleKey: "card_wmatch_title",  subtitleKey: "card_wmatch_sub",  icon: "zap",        gradient: ["#A855F7", "#6D28D9"], textDark: false, route: "/wellness-match" },       // violet → electric lavender
+  { id: "offline", titleKey: "card_offline_title", subtitleKey: "card_offline_sub", icon: "shield",     gradient: ["#F97316", "#7C2D12"], textDark: false, route: "/offline-calm-kit" },    // burnt orange → deep copper
+  { id: "trauma",  titleKey: "card_trauma_title",  subtitleKey: "card_trauma_sub",  icon: "sun",        gradient: ["#38BDF8", "#818CF8"], textDark: false, route: "/post-trauma-support" }, // sky blue → lavender
+  { id: "events",  titleKey: "card_events_title",  subtitleKey: "card_events_sub",  icon: "calendar",   gradient: ["#22C55E", "#15803D"], textDark: false, route: "/upcoming-events" },     // emerald → deep green
+  { id: "sacred",  titleKey: "card_sacred_title",  subtitleKey: "card_sacred_sub",  icon: "book-open",  gradient: ["#6D28D9", "#D97706"], textDark: false, route: "/sacred-knowledge" },   // deep purple → sacred gold
 ];
 
 const BY_ID: Record<string, HomeCardDef> = Object.fromEntries(CARD_DEFS.map((c) => [c.id, c]));
@@ -170,11 +169,6 @@ export default function HomeScreen() {
               ))}
             </View>
 
-            {/* Daily recommendation */}
-            <View>
-              <SectionHeader title={t("home_today_rec")} subtitle={t("home_today_rec_sub")} />
-              <MeditationCard meditation={dailyRecommendation} />
-            </View>
           </>
         )}
       </ScrollView>

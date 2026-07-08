@@ -122,7 +122,8 @@ export type TranslationKey =
   | "card_wmatch_title"  | "card_wmatch_sub"
   | "card_offline_title" | "card_offline_sub"
   | "card_trauma_title"  | "card_trauma_sub"
-  | "card_events_title"  | "card_events_sub";
+  | "card_events_title"  | "card_events_sub"
+  | "card_sacred_title"  | "card_sacred_sub";
 
 type Translations = Record<TranslationKey, string>;
 
@@ -337,6 +338,8 @@ export const translations: Record<Lang, Translations> = {
     card_trauma_sub:    "Support practices for moving through loss, catastrophe, or traumatic events.",
     card_events_title:  "Upcoming Events",
     card_events_sub:    "Find your tribe, meditations, concerts, and wellness gatherings near you.",
+    card_sacred_title:  "Sacred Knowledge",
+    card_sacred_sub:    "Pearls for the soul.",
   },
 
   "es-ar": {
@@ -549,5 +552,7 @@ export const translations: Record<Lang, Translations> = {
     card_trauma_sub:    "Prácticas de contención para atravesar una pérdida, una catástrofe o un evento traumático.",
     card_events_title:  "Próximos eventos",
     card_events_sub:    "Encontrá tu tribu, meditaciones, conciertos y encuentros wellness cerca tuyo.",
+    card_sacred_title:  "Conocimiento sagrado",
+    card_sacred_sub:    "Perlas para el alma.",
   },
 };

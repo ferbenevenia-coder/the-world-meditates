@@ -1,0 +1,228 @@
+Update the Home screen cards.
+
+Do not change the overall app design, navigation, typography, avatar section, cover screen, language system, or card layout.
+
+Only do these 3 things:
+
+1. Make every Home card color clearly different from the others.
+2. Remove the “Recomendación de hoy / Today’s Recommendation” section from the Home screen.
+3. Add a new Home card called “Conocimiento sagrado” with subtitle “Perlas para el alma”.
+
+---
+
+REMOVE RECOMMENDATION SECTION
+
+Remove this section from the Home screen:
+
+Spanish:
+- “Recomendación de hoy”
+- “Elegida para este momento.”
+- the recommendation card “Settling the Storm”
+
+English:
+- “Today’s Recommendation”
+- “Chosen for this moment.”
+- the recommendation card “Settling the Storm”
+
+Do not delete meditation recommendation functionality from the whole project if it exists elsewhere.
+Only remove it from the Home screen.
+
+The Home should end with the feature cards, not with the recommendation section.
+
+---
+
+ADD NEW CARD
+
+Add a new large Home card with the same size, rounded corners, arrow button, typography style, spacing, and visual family as the other big Home cards.
+
+Spanish:
+
+Title:
+Conocimiento sagrado
+
+Subtitle:
+Perlas para el alma
+
+English:
+
+Title:
+Sacred Knowledge
+
+Subtitle:
+Pearls for the soul
+
+This card should link to a mock internal screen called:
+
+Spanish:
+Conocimiento sagrado
+
+English:
+Sacred Knowledge
+
+Inside that mock screen, show spiritual wisdom content such as:
+- short wisdom quotes
+- reflections
+- breathing insights
+- meditation teachings
+- daily inspiration
+- “Pearls for the soul” style content
+
+Use mock content only.
+
+Do not build backend, database, authentication, or real content system.
+
+---
+
+MAKE CARD COLORS VERY DIFFERENT
+
+The current Home cards have too many repeated or similar colors.
+
+Make each card visually distinct from the others.
+
+Each card should have a unique color identity.
+
+Do not use the same aqua/turquoise tone for multiple cards.
+Do not use the same pink/purple tone for multiple cards.
+Do not make cards look like duplicates.
+
+Use strong, clearly different gradients.
+
+Assign each card its own color world:
+
+1. Ángeles en Acción
+Color direction:
+Hot pink → magenta
+Purpose:
+Compassion, service, love in action
+
+2. SOS Calma
+Color direction:
+Red-orange → deep warm red
+Purpose:
+Immediate support, grounding, urgency without panic
+
+3. Respirá con el mundo
+Color direction:
+Bright yellow → golden sun
+Purpose:
+Global meditation, shared light, collective breathing
+
+4. Conectá con gente que vibre como vos
+Color direction:
+Aqua → turquoise → teal
+Purpose:
+Community, connection, social wellness
+
+5. Wellness Match
+Color direction:
+Violet → purple → electric lavender
+Purpose:
+Conscious match, attraction, spiritual compatibility
+
+6. Kit de calma offline
+Color direction:
+Burnt orange → amber → deep copper
+Purpose:
+Offline support, safety, emergency calm
+
+7. Frecuencias sanadoras
+Color direction:
+Electric blue → deep indigo
+Purpose:
+Sound, vibration, frequency, technology
+
+8. Ayuda post-trauma
+Color direction:
+Soft sky blue → lavender blue
+Purpose:
+Tender support, healing, emotional containment
+
+9. Próximos eventos
+Color direction:
+Emerald green → fresh lime / aqua green
+Purpose:
+Events, tribe, gatherings, aliveness
+
+10. Conocimiento sagrado
+Color direction:
+Deep royal purple → sacred gold
+Purpose:
+Wisdom, soul, spiritual knowledge, inspiration
+
+---
+
+TEXT CONTRAST
+
+Make sure text is readable on every card.
+
+Use:
+- white text on darker cards
+- black or very dark text only on bright yellow / light cards when needed
+
+Do not let the text disappear into the background.
+
+---
+
+CARD STYLE
+
+Keep the current large card format.
+
+Each card should still have:
+- large rounded rectangle
+- bold title
+- short subtitle
+- top-left icon badge
+- top-right arrow button
+- current spacing
+- current modern style
+
+But make the colors more intentionally different.
+
+The Home should feel like a strong colorful system where every feature has its own identity.
+
+---
+
+HOME ORDER
+
+Keep the current editable Home order system.
+
+Do not remove “Editar inicio / Edit Home”.
+
+The new “Conocimiento sagrado / Sacred Knowledge” card should be included in the editable Home cards list, so it can be moved like the others.
+
+Reorderable cards should now include:
+
+- Ángeles en Acción / Angels in Action
+- SOS Calma / SOS Calm
+- Respirá con el mundo / Breathe with the World
+- Conectá con gente que vibre como vos / Connect with people who vibrate like you
+- Wellness Match
+- Kit de calma offline / Offline Calm Kit
+- Frecuencias sanadoras / Healing Frequencies
+- Ayuda post-trauma / Post-Trauma Support
+- Próximos eventos / Upcoming Events
+- Conocimiento sagrado / Sacred Knowledge
+
+---
+
+IMPORTANT
+
+Do not redesign the whole app.
+
+Do not change the emotional avatar section.
+
+Do not change the cover screen.
+
+Do not change bottom navigation.
+
+Do not change the edit home feature.
+
+Do not build real backend, payments, ticketing, audio, matching, or content database.
+
+Use mock screens and mock data only.
+
+Only:
+- make the card colors more different
+- remove the recommendation section from Home
+- add the new Conocimiento sagrado / Sacred Knowledge card
+- include the new card in the editable Home order system

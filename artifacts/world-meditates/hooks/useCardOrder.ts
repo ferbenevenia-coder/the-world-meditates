@@ -2,10 +2,10 @@ import { useEffect, useState } from "react";
 
 export const DEFAULT_ORDER = [
   "angels", "sos", "world", "connect",
-  "freq", "wmatch", "offline", "trauma", "events",
+  "freq", "wmatch", "offline", "trauma", "events", "sacred",
 ];
 
-const STORAGE_KEY = "twm_card_order_v1";
+const STORAGE_KEY = "twm_card_order_v2";
 
 function loadOrder(): string[] {
   try {
