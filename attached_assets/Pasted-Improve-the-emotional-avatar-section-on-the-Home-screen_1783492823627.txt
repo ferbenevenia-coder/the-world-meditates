@@ -1,0 +1,271 @@
+Improve the emotional avatar section on the Home screen.
+
+Do not change the rest of the app design, navigation, cards, colors, cover screen, or language system.
+
+Only update the emotional avatar cluster / emotional check-in area.
+
+---
+
+MAIN PROBLEM
+
+The emotion avatars look too small on the phone.
+
+They need to be bigger, more readable, more expressive, and easier to understand.
+
+The emotional characters are very important because this app starts with how the user feels.
+
+Make this section feel more alive, playful, emotional, and interactive.
+
+---
+
+MAKE EMOTIONS BIGGER
+
+Increase the size of the emotion avatars and their labels.
+
+Requirements:
+- Make each emotional avatar larger on mobile.
+- Make the character face/body inside each bubble larger.
+- Make the label under each emotion easier to read.
+- Avoid cutting off labels with ellipsis when possible.
+- Increase spacing so the section does not feel cramped.
+- If needed, use horizontal scrolling rows instead of squeezing everything too small.
+- The user should immediately recognize each emotion on a phone screen.
+
+Do not make the avatars tiny icons.
+
+They should feel like emotional characters with personality.
+
+---
+
+INTERACTION: AVATAR COMES OUT OF THE BUBBLE
+
+Add a playful interaction when the user moves their finger over an emotion, swipes across the emotion row, or touches/presses lightly.
+
+The effect should feel like the character wants to come out of its bubble.
+
+Interaction behavior:
+- When the user touches, hovers, drags over, or focuses on an emotion avatar, that avatar should enlarge.
+- The avatar should scale up smoothly.
+- The character should slightly pop outside the circular bubble.
+- Add a soft glow around the selected emotion.
+- Add a subtle bounce animation.
+- Add a little shadow or light aura.
+- The selected avatar should feel alive and closer to the user.
+- Other avatars can slightly dim or stay normal.
+
+This should work on mobile touch, not only desktop hover.
+
+Use touch / press / drag / focus behavior.
+
+The user should be able to slide their finger across the emotional avatars and see each one gently grow as the finger passes over it.
+
+Do not require a hard tap to see the effect.
+
+The effect should be:
+- smooth
+- fun
+- emotional
+- not chaotic
+- premium
+- playful
+- cartoon-like
+- alive
+
+---
+
+SELECTED EMOTION STATE
+
+When an emotion is selected or active:
+- make it larger
+- show a stronger glow
+- make the label bolder
+- optionally show a tiny supportive phrase
+- keep the character slightly outside the bubble
+
+Example:
+If the user slides over “Ansioso/a”, the anxious character grows, shakes slightly, and looks like it is popping out of the circle.
+
+If the user slides over “Triste”, the sad character grows gently and droops softly.
+
+If the user slides over “Enojado/a”, the angry character grows with a little fiery bounce.
+
+Use emotional-specific micro-animations when possible.
+
+---
+
+ADD TWO NEW EMOTIONS
+
+Add these two new emotional avatars to the emotional check-in system:
+
+1. Boredom / Aburrimiento
+2. Anguish / Angustia
+
+They must appear with the other emotional avatars.
+
+They must support both English and Español Argentino.
+
+---
+
+NEW EMOTION: BOREDOM
+
+Spanish label:
+Aburrido/a
+
+English label:
+Bored
+
+Spanish supportive phrase:
+Necesitás algo que despierte tu energía.
+
+English supportive phrase:
+You need something to gently wake your energy.
+
+Visual character direction:
+Create a bored emotional character.
+
+It should look:
+- tired of everything
+- flat expression
+- half-open eyes
+- maybe leaning on one hand
+- slow blinking
+- low energy
+- a little funny
+- not sad, but uninterested
+- like “nothing excites me right now”
+
+Color direction:
+Use muted lime, dull yellow-green, or dusty beige-green, but make it still fit the colorful app style.
+
+Animation:
+- slow blink
+- tiny sigh
+- head slightly dropping
+- little bored bounce or stretch
+
+---
+
+NEW EMOTION: ANGUISH
+
+Spanish label:
+Angustia
+
+English label:
+Anguish
+
+Spanish supportive phrase:
+Respirá despacio. No tenés que resolver todo ahora.
+
+English supportive phrase:
+Breathe slowly. You do not have to solve everything right now.
+
+Visual character direction:
+Create an anguish emotional character.
+
+It should look:
+- emotionally tight
+- heart/chest tension
+- worried face
+- hands near chest
+- compressed body
+- trembling but soft
+- intense sadness mixed with anxiety
+- vulnerable and human
+
+Important:
+Anguish is not the same as sadness.
+Anguish should feel deeper, more intense, like emotional pressure in the chest.
+
+Color direction:
+Use deep purple, dark magenta, blue-violet, or wine tones with a soft warm glow.
+
+Animation:
+- slight trembling
+- pulsing chest glow
+- slow contraction and release
+- protective body language
+
+---
+
+CURRENT EMOTIONS TO KEEP
+
+Keep all existing emotions:
+
+Spanish:
+- Ansioso/a
+- Estresado/a
+- Triste
+- Enojado/a
+- Con miedo
+- Agotado/a
+- Solo/a
+- Confundido/a
+- Agradecido/a
+- Amor
+- Con esperanza
+- En paz
+- Alegre
+
+English:
+- Anxious
+- Stressed
+- Sad
+- Angry
+- Fearful
+- Exhausted
+- Lonely
+- Confused
+- Grateful
+- Love
+- Hopeful
+- Peaceful
+- Joy
+
+Add:
+- Aburrido/a / Bored
+- Angustia / Anguish
+
+Total emotions should now be 15.
+
+---
+
+LAYOUT SUGGESTION
+
+If 15 emotions do not fit well in the current grid, improve the layout.
+
+Preferred options:
+- horizontal scrollable emotion carousel
+- two-row carousel
+- larger cards with horizontal scroll
+- featured selected emotion in the center with smaller emotions around it
+
+Do not cram all 15 into tiny circles.
+
+The priority is readability and emotional expression.
+
+The emotion section should feel like a living emotional universe, not a small icon grid.
+
+---
+
+IMPORTANT
+
+Do not change:
+- Home feature cards
+- cover screen
+- bottom navigation
+- app colors globally
+- typography globally
+- language system
+- recommendation section
+- other screens
+
+Only improve:
+- emotional avatar size
+- emotional avatar interaction
+- emotional labels
+- add Boredom / Aburrimiento
+- add Anguish / Angustia
+
+Use mock behavior only.
+
+This is still a visual prototype.

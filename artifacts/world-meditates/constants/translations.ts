@@ -97,7 +97,7 @@ export type TranslationKey =
   | "emotion_angry"     | "emotion_fearful"   | "emotion_exhausted"
   | "emotion_lonely"    | "emotion_confused"  | "emotion_grateful"
   | "emotion_love"      | "emotion_hopeful"   | "emotion_peaceful"
-  | "emotion_joyful"
+  | "emotion_joyful"    | "emotion_bored"     | "emotion_anguish"
 
   // ── Vision section ────────────────────────────────────────
   | "vis_label" | "vis_title" | "vis_sub"
@@ -277,6 +277,8 @@ export const translations: Record<Lang, Translations> = {
     emotion_hopeful:   "Hopeful",
     emotion_peaceful:  "Peaceful",
     emotion_joyful:    "Joyful",
+    emotion_bored:     "Bored",
+    emotion_anguish:   "Anguish",
 
     // Vision
     vis_label:    "THE VISION",
@@ -487,6 +489,8 @@ export const translations: Record<Lang, Translations> = {
     emotion_hopeful:   "Con esperanza",
     emotion_peaceful:  "En paz",
     emotion_joyful:    "Alegre",
+    emotion_bored:     "Aburrido/a",
+    emotion_anguish:   "Angustia",
 
     // Vision
     vis_label:    "LA VISIÓN",

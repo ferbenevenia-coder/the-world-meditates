@@ -23,6 +23,8 @@ export const emotions: Emotion[] = [
   { id: "hopeful",   label: "Hopeful",   color: "#FFB703" },
   { id: "peaceful",  label: "Peaceful",  color: "#64D6A2" },
   { id: "joyful",    label: "Joyful",    color: "#FFE45E" },
+  { id: "bored",     label: "Bored",     color: "#B5CC49" },
+  { id: "anguish",   label: "Anguish",   color: "#8B2FC9" },
 ];
 
 export type Meditation = {
