@@ -111,7 +111,14 @@ export type TranslationKey =
   | "vis_ri_title" | "vis_ri_desc"
   | "vis_ri1_t" | "vis_ri1_d" | "vis_ri2_t" | "vis_ri2_d"
   | "vis_ri3_t" | "vis_ri3_d" | "vis_ri4_t" | "vis_ri4_d"
-  | "vis_ri5_t" | "vis_ri5_d";
+  | "vis_ri5_t" | "vis_ri5_d"
+
+  // ── New feature cards ─────────────────────────────────────
+  | "card_freq_title"    | "card_freq_sub"
+  | "card_wmatch_title"  | "card_wmatch_sub"
+  | "card_offline_title" | "card_offline_sub"
+  | "card_trauma_title"  | "card_trauma_sub"
+  | "card_events_title"  | "card_events_sub";
 
 type Translations = Record<TranslationKey, string>;
 
@@ -305,6 +312,18 @@ export const translations: Record<Lang, Translations> = {
     vis_ri4_d:    "Exploring Bluetooth mesh so help messages can travel phone to phone even without internet.",
     vis_ri5_t:    "Social Program",
     vis_ri5_d:    "Partnerships with NGOs, shelters, hospitals, and schools so wellbeing can become real support.",
+
+    // New feature cards
+    card_freq_title:    "Healing Frequencies",
+    card_freq_sub:      "Meditate with 432 Hz and 528 Hz sounds to support your practice and return to your center.",
+    card_wmatch_title:  "Wellness Match",
+    card_wmatch_sub:    "Find people who vibrate like you.",
+    card_offline_title: "Offline Calm Kit",
+    card_offline_sub:   "Anti-panic meditation and emotional first aid stored on your phone for moments without signal.",
+    card_trauma_title:  "Post-Trauma Support",
+    card_trauma_sub:    "Support practices for moving through loss, catastrophe, or traumatic events.",
+    card_events_title:  "Upcoming Events",
+    card_events_sub:    "Find your tribe, meditations, concerts, and wellness gatherings near you.",
   },
 
   "es-ar": {
@@ -496,5 +515,17 @@ export const translations: Record<Lang, Translations> = {
     vis_ri4_d:    "Explorar tecnología Bluetooth mesh para que los mensajes de ayuda viajen de teléfono a teléfono sin internet.",
     vis_ri5_t:    "Programa social",
     vis_ri5_d:    "Alianzas con ONGs, refugios, hospitales y escuelas para que el bienestar personal se convierta en ayuda concreta.",
+
+    // New feature cards
+    card_freq_title:    "Frecuencias sanadoras",
+    card_freq_sub:      "Meditá con sonidos 432 Hz y 528 Hz para acompañar tu práctica y volver a tu centro.",
+    card_wmatch_title:  "Wellness Match",
+    card_wmatch_sub:    "Encontrá personas que vibren como vos.",
+    card_offline_title: "Kit de calma offline",
+    card_offline_sub:   "Meditación anti-pánico y primeros auxilios emocionales guardados en tu teléfono para momentos sin señal.",
+    card_trauma_title:  "Ayuda post-trauma",
+    card_trauma_sub:    "Prácticas de contención para atravesar una pérdida, una catástrofe o un evento traumático.",
+    card_events_title:  "Próximos eventos",
+    card_events_sub:    "Encontrá tu tribu, meditaciones, conciertos y encuentros wellness cerca tuyo.",
   },
 };

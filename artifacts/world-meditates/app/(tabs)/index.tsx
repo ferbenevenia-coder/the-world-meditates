@@ -83,6 +83,59 @@ export default function HomeScreen() {
           />
         </View>
 
+        {/* ── Five new feature cards ── */}
+        <View style={styles.cardsStack}>
+          {/* 5. Healing Frequencies — violet / blue */}
+          <CinematicCard
+            title={t("card_freq_title")}
+            subtitle={t("card_freq_sub")}
+            icon="headphones"
+            gradient={["#7C3AED", "#1D4ED8"]}
+            textDark={false}
+            onPress={() => router.push("/healing-frequencies")}
+          />
+
+          {/* 6. Wellness Match — hot pink / violet */}
+          <CinematicCard
+            title={t("card_wmatch_title")}
+            subtitle={t("card_wmatch_sub")}
+            icon="zap"
+            gradient={["#EC4899", "#A855F7"]}
+            textDark={false}
+            onPress={() => router.push("/wellness-match")}
+          />
+
+          {/* 7. Offline Calm Kit — amber / deep navy */}
+          <CinematicCard
+            title={t("card_offline_title")}
+            subtitle={t("card_offline_sub")}
+            icon="shield"
+            gradient={["#F59E0B", "#B45309"]}
+            textDark={false}
+            onPress={() => router.push("/offline-calm-kit")}
+          />
+
+          {/* 8. Post-Trauma Support — sky blue / indigo */}
+          <CinematicCard
+            title={t("card_trauma_title")}
+            subtitle={t("card_trauma_sub")}
+            icon="sun"
+            gradient={["#60A5FA", "#818CF8"]}
+            textDark={false}
+            onPress={() => router.push("/post-trauma-support")}
+          />
+
+          {/* 9. Upcoming Events — emerald / teal */}
+          <CinematicCard
+            title={t("card_events_title")}
+            subtitle={t("card_events_sub")}
+            icon="calendar"
+            gradient={["#34D399", "#0891B2"]}
+            textDark={false}
+            onPress={() => router.push("/upcoming-events")}
+          />
+        </View>
+
         {/* Daily recommendation */}
         <View>
           <SectionHeader title={t("home_today_rec")} subtitle={t("home_today_rec_sub")} />

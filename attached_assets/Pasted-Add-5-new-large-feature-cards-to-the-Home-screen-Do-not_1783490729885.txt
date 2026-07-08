@@ -1,0 +1,386 @@
+Add 5 new large feature cards to the Home screen.
+
+Do not change the current design system, navigation, colors globally, typography, avatar style, or existing cards.
+
+Use the same card size, rounded corners, bold typography, spacing, arrow button, and general style as the current big Home cards:
+
+- Ángeles en Acción
+- SOS Calma
+- Respirá con el mundo
+- Conectá con gente que vibre como vos
+
+The new cards should feel like part of the same visual family, but each one should have its own color and a slightly more cartoon / illustrated / cool personality.
+
+The goal is for the app to feel:
+- cool
+- modern
+- alive
+- playful
+- committed
+- spiritual
+- wellness-oriented
+- socially meaningful
+- premium but not boring
+
+These cards should appear on the Home screen below the current main cards and before “Recomendación de hoy”.
+
+Do not create a long text-heavy section. These must be big, visual, clickable cards.
+
+---
+
+NEW HOME CARDS TO ADD
+
+Add these 5 new cards:
+
+---
+
+CARD 1
+
+Spanish title:
+Frecuencias sanadoras
+
+Spanish subtitle:
+Meditá con sonidos 432 Hz y 528 Hz para acompañar tu práctica y volver a tu centro.
+
+English title:
+Healing Frequencies
+
+English subtitle:
+Meditate with 432 Hz and 528 Hz sounds to support your practice and return to your center.
+
+Visual direction:
+Use a deep violet / electric blue / golden sound-wave style.
+
+Add a playful cartoon-style illustration or icon:
+- sound waves
+- headphones
+- little glowing frequency lines
+- a small happy sound character
+- or a musical vibration character
+
+This card should feel mystical, sonic, premium, and cool.
+
+When tapped, link to a mock internal screen called:
+Healing Frequencies / Frecuencias sanadoras
+
+That screen should show:
+- 432 Hz
+- 528 Hz
+- calming sound options
+- meditation player mockup
+- short explanation of each frequency
+
+Use mock data only.
+
+---
+
+CARD 2
+
+Spanish title:
+Wellness Match
+
+Spanish subtitle:
+Encontrá personas que vibren como vos.
+
+English title:
+Wellness Match
+
+English subtitle:
+Find people who vibrate like you.
+
+Visual direction:
+Use hot pink / coral / violet gradients.
+
+Add a cartoon-style illustration:
+- two glowing people
+- two hearts orbiting
+- two meditation cushions
+- or two playful characters connecting through light
+
+This card should feel social, fun, conscious, warm, and premium.
+
+When tapped, link to a mock internal screen called:
+Wellness Match
+
+That screen should show:
+- yoguis
+- meditadores
+- personas wellness
+- conexión consciente
+- tipos de conexión:
+  - compañero/a de meditación
+  - amigo/a de yoga
+  - conscious dating
+  - compañero/a de eventos
+  - conversación espiritual
+
+Use mock profile cards only.
+Do not build real matching, messaging, authentication, or database.
+
+---
+
+CARD 3
+
+Spanish title:
+Kit de calma offline
+
+Spanish subtitle:
+Meditación anti-pánico y primeros auxilios emocionales guardados en tu teléfono para momentos sin señal.
+
+English title:
+Offline Calm Kit
+
+English subtitle:
+Anti-panic meditation and emotional first aid stored on your phone for moments without signal.
+
+Important:
+This replaces the temporary idea/name “Faro de Esperanza” for now.
+
+The feature idea is:
+An offline kit with anti-panic meditation and emotional first aid saved on the phone, for moments of crisis, no phone signal, or no internet.
+
+Visual direction:
+Use warm golden yellow / orange / dark navy.
+
+Add a cartoon-style illustration:
+- a small glowing lighthouse
+- a phone with a light beam
+- a calm character holding a tiny lantern
+- or a rescue light icon
+
+This card should feel hopeful, safe, useful, human, and emotionally supportive.
+
+When tapped, link to a mock internal screen called:
+Offline Calm Kit / Kit de calma offline
+
+That screen should show:
+- anti-panic meditation
+- grounding practice
+- emergency breathing
+- saved offline content
+- “Works without internet” / “Funciona sin internet”
+- soft safety disclaimer
+
+Do not build real offline functionality yet.
+Use mock UI only.
+
+---
+
+CARD 4
+
+Spanish title:
+Ayuda post-trauma
+
+Spanish subtitle:
+Prácticas de contención para atravesar una pérdida, una catástrofe o un evento traumático.
+
+English title:
+Post-Trauma Support
+
+English subtitle:
+Support practices for moving through loss, catastrophe, or traumatic events.
+
+Visual direction:
+Use soft blue / lavender / warm gold.
+
+Add a cartoon-style illustration:
+- a gentle character wrapped in light
+- a broken heart being held softly
+- a small person breathing under a protective glow
+- or a sunrise after a storm
+
+This card should feel compassionate, tender, serious, and safe, but still visually modern and beautiful.
+
+When tapped, link to a mock internal screen called:
+Post-Trauma Support / Ayuda post-trauma
+
+That screen should show:
+- guided containment practices
+- breath after shock
+- grief support
+- grounding after trauma
+- soft human copy
+- disclaimer that it does not replace professional help
+
+Do not build medical or clinical functionality.
+Use mock content only.
+
+---
+
+CARD 5
+
+Spanish title:
+Próximos eventos
+
+Spanish subtitle:
+Encontrá tu tribu, meditaciones, conciertos y encuentros wellness cerca tuyo.
+
+English title:
+Upcoming Events
+
+English subtitle:
+Find your tribe, meditations, concerts, and wellness gatherings near you.
+
+Visual direction:
+Use aqua / green / yellow / festival colors.
+
+Add a cartoon-style illustration:
+- calendar with sparkles
+- group of little meditation characters
+- stage / music / chanting vibe
+- moon meditation icon
+- or people gathered in a circle
+
+This card should feel alive, community-driven, joyful, and global.
+
+When tapped, link to a mock internal screen called:
+Upcoming Events / Próximos eventos
+
+That screen should show sample event cards such as:
+
+Spanish examples:
+- Deva Premal en Miami · 8 de octubre
+- Meditación de luna llena
+- Kirtan & Breathwork Night
+- Yoga Sunset Community
+- Global Peace Meditation
+
+English examples:
+- Deva Premal in Miami · October 8
+- Full Moon Meditation
+- Kirtan & Breathwork Night
+- Yoga Sunset Community
+- Global Peace Meditation
+
+Each event card should include:
+- event name
+- city
+- date
+- short description
+- “Comprar ticket” / “Buy ticket” button
+- “Guardar” / “Save” button
+
+Do not build real payments or ticketing.
+Use mock event data only.
+
+---
+
+CARD DESIGN REQUIREMENTS
+
+Each new card must:
+- match the same large size as the current big Home cards
+- use rounded corners
+- use bold title typography
+- use short readable subtitle
+- include an arrow button in the top-right corner
+- include a larger cartoon-style icon or illustration
+- feel more illustrated and alive than a simple flat icon
+- have a distinct color identity
+- look cool and premium
+- not look childish or cheap
+
+Use playful cartoon elements but keep the app elegant.
+
+The illustrations should feel original and created for The World Meditates.
+
+Do not use generic emoji icons.
+
+Do not use tiny icons only.
+
+Make the visual symbol for each card bigger, more expressive, and more memorable.
+
+---
+
+SUGGESTED CARD COLORS
+
+Frecuencias sanadoras:
+violet / electric blue / gold
+
+Wellness Match:
+hot pink / coral / violet
+
+Kit de calma offline:
+gold / orange / deep navy
+
+Ayuda post-trauma:
+soft blue / lavender / warm light
+
+Próximos eventos:
+aqua / green / yellow
+
+Do not change the existing cards globally.
+Only apply these colors to the new cards.
+
+---
+
+HOME ORDER
+
+The Home screen order should be:
+
+1. Top emotional entry:
+   ¿Cómo te sentís en este momento?
+   with emotional characters
+
+2. Main action cards:
+   - Ángeles en Acción
+   - SOS Calma
+   - Respirá con el mundo
+   - Conectá con gente que vibre como vos
+
+3. New feature cards:
+   - Frecuencias sanadoras
+   - Wellness Match
+   - Kit de calma offline
+   - Ayuda post-trauma
+   - Próximos eventos
+
+4. Recomendación de hoy
+
+---
+
+LANGUAGE SUPPORT
+
+Support both English and Español Argentino.
+
+In Español Argentino, use voseo:
+- encontrá
+- meditá
+- conectá
+- guardá
+- comprá
+- sentís
+- volvés
+
+Do not use:
+- encuentra
+- medita
+- conecta
+- guarda
+- compra
+- sientes
+
+---
+
+IMPORTANT
+
+This is still a visual prototype.
+
+Do not build:
+- backend
+- authentication
+- database
+- real audio
+- real payments
+- real ticketing
+- real geolocation
+- real offline storage
+- real medical/clinical tools
+- real matching system
+
+Use mock data only.
+
+The goal is to add 5 strong, beautiful, cool, cartoon-inspired, meaningful Home cards that show the app has personality, wellness depth, community, social commitment, and future product potential.
+
+Do not remove existing features.
+Do not redesign the whole app.
+Only add these 5 cards and their mock destination screens.
