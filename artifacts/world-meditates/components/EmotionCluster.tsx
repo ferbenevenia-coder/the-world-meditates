@@ -12,28 +12,29 @@ import { useLanguage } from "@/context/LanguageContext";
 import { emotions } from "@/constants/mockData";
 import type { TranslationKey } from "@/constants/translations";
 
-const AVATAR_SIZE = 54;
+// Larger avatar — character fills 80% of the bubble
+const AVATAR_SIZE = 66;
 
-// Supportive phrase shown when an emotion is selected
+// Supportive phrase shown when an emotion is touched/selected
 const PHRASES: Record<string, { en: string; es: string }> = {
-  anxious:   { en: "It's okay. Your breath is here with you.",          es: "Está bien. Tu respiración está acá con vos." },
-  stressed:  { en: "Let's release the pressure together.",              es: "Soltemos la presión juntos." },
-  sad:       { en: "Hold space for what you feel. It's allowed.",       es: "Dale espacio a lo que sentís. Está permitido." },
-  angry:     { en: "Your fire is valid. Let's channel it with care.",   es: "Tu fuego es válido. Canalizalo con cuidado." },
-  fearful:   { en: "You are safe right now, in this moment.",           es: "Estás a salvo en este momento." },
-  exhausted: { en: "Rest is sacred. You have permission to stop.",      es: "El descanso es sagrado. Tenés permiso de parar." },
-  lonely:    { en: "You are seen. You are not alone.",                  es: "Sos visto/a. No estás solo/a." },
-  confused:  { en: "Clarity will come. Let's breathe first.",           es: "La claridad llega. Primero respirá." },
-  grateful:  { en: "Gratitude opens every door.",                       es: "La gratitud abre todas las puertas." },
-  love:      { en: "Love is your natural state.",                       es: "El amor es tu estado natural." },
-  hopeful:   { en: "Something beautiful is already on its way.",        es: "Algo hermoso ya está en camino." },
-  peaceful:  { en: "Peace is always available to you.",                 es: "La paz siempre está disponible para vos." },
-  joyful:    { en: "Your joy is a gift to the world.",                  es: "Tu alegría es un regalo al mundo." },
-  bored:     { en: "You need something to gently wake your energy.",    es: "Necesitás algo que despierte tu energía." },
+  anxious:   { en: "It's okay. Your breath is here with you.",            es: "Está bien. Tu respiración está acá con vos." },
+  stressed:  { en: "Let's release the pressure together.",                es: "Soltemos la presión juntos." },
+  sad:       { en: "Hold space for what you feel. It's allowed.",         es: "Dale espacio a lo que sentís. Está permitido." },
+  angry:     { en: "Your fire is valid. Let's channel it with care.",     es: "Tu fuego es válido. Canalizalo con cuidado." },
+  fearful:   { en: "You are safe right now, in this moment.",             es: "Estás a salvo en este momento." },
+  exhausted: { en: "Rest is sacred. You have permission to stop.",        es: "El descanso es sagrado. Tenés permiso de parar." },
+  lonely:    { en: "You are seen. You are not alone.",                    es: "Sos visto/a. No estás solo/a." },
+  confused:  { en: "Clarity will come. Let's breathe first.",             es: "La claridad llega. Primero respirá." },
+  grateful:  { en: "Gratitude opens every door.",                         es: "La gratitud abre todas las puertas." },
+  love:      { en: "Love is your natural state.",                         es: "El amor es tu estado natural." },
+  hopeful:   { en: "Something beautiful is already on its way.",          es: "Algo hermoso ya está en camino." },
+  peaceful:  { en: "Peace is always available to you.",                   es: "La paz siempre está disponible para vos." },
+  joyful:    { en: "Your joy is a gift to the world.",                    es: "Tu alegría es un regalo al mundo." },
+  bored:     { en: "You need something to gently wake your energy.",      es: "Necesitás algo que despierte tu energía." },
   anguish:   { en: "Breathe slowly. You don't have to solve it all now.", es: "Respirá despacio. No tenés que resolver todo ahora." },
 };
 
-// Build 2-per-column grid for horizontal scroll
+// Build 2-per-column grid for horizontal scroll (8 columns for 15 emotions)
 const COLUMNS: (typeof emotions[number])[][] = [];
 for (let i = 0; i < emotions.length; i += 2) {
   COLUMNS.push(emotions.slice(i, i + 2));
@@ -41,31 +42,32 @@ for (let i = 0; i < emotions.length; i += 2) {
 
 type AvatarItemProps = {
   emotionId: string;
-  selected: boolean;
-  onSelect: (id: string) => void;
+  active: boolean;
+  onPressIn: () => void;
+  onHoverIn: () => void;
+  onHoverOut: () => void;
 };
 
-function AvatarItem({ emotionId, selected, onSelect }: AvatarItemProps) {
+function AvatarItem({ emotionId, active, onPressIn, onHoverIn, onHoverOut }: AvatarItemProps) {
   const { t } = useLanguage();
   const labelKey = `emotion_${emotionId}` as TranslationKey;
 
   return (
     <Pressable
-      onPress={() => onSelect(selected ? "" : emotionId)}
-      style={({ pressed }) => [
+      onPressIn={onPressIn}
+      // onHoverIn/onHoverOut fire as a finger slides across on web touch
+      onHoverIn={onHoverIn}
+      onHoverOut={onHoverOut}
+      style={[
         styles.item,
-        { opacity: pressed ? 0.85 : 1 },
-        // Lift selected avatar above its neighbours
-        selected && { zIndex: 10 },
+        // Lift selected avatar above neighbours so pop-out doesn't clip
+        active && { zIndex: 10 },
       ]}
-      hitSlop={4}
+      hitSlop={6}
     >
-      <EmotionAvatar emotionId={emotionId} size={AVATAR_SIZE} selected={selected} />
+      <EmotionAvatar emotionId={emotionId} size={AVATAR_SIZE} selected={active} />
       <Text
-        style={[
-          styles.label,
-          selected && styles.labelSelected,
-        ]}
+        style={[styles.label, active && styles.labelActive]}
         numberOfLines={2}
       >
         {t(labelKey)}
@@ -76,16 +78,27 @@ function AvatarItem({ emotionId, selected, onSelect }: AvatarItemProps) {
 
 export function EmotionCluster() {
   const { lang } = useLanguage();
+
+  // Persistent tap selection (stays after finger lifts)
   const [selectedId, setSelectedId] = useState<string>("");
+  // Transient hover/swipe selection (while finger is over the element)
+  const [hoveredId, setHoveredId] = useState<string>("");
 
-  const handleSelect = (id: string) => setSelectedId(id);
+  const handlePressIn = (id: string) => {
+    setSelectedId(prev => (prev === id ? "" : id));
+  };
 
-  const phrase = selectedId ? PHRASES[selectedId] : null;
-  const es = lang === "es-ar";
+  const isActive = (id: string) => id === selectedId || id === hoveredId;
+
+  // Phrase: prefer hovered (instant swipe feedback) over selected
+  const activeId = hoveredId || selectedId;
+  const phrase   = activeId ? PHRASES[activeId] : null;
+  const es       = lang === "es-ar";
 
   return (
     <View style={styles.wrapper}>
-      {/* Horizontal scrolling 2-row grid */}
+      {/* Horizontal scrolling 2-row grid
+          Extra paddingVertical lets pop-out avatars overflow cleanly */}
       <ScrollView
         horizontal
         showsHorizontalScrollIndicator={false}
@@ -98,15 +111,17 @@ export function EmotionCluster() {
               <AvatarItem
                 key={e.id}
                 emotionId={e.id}
-                selected={selectedId === e.id}
-                onSelect={handleSelect}
+                active={isActive(e.id)}
+                onPressIn={() => handlePressIn(e.id)}
+                onHoverIn={() => setHoveredId(e.id)}
+                onHoverOut={() => setHoveredId(id => id === e.id ? "" : id)}
               />
             ))}
           </View>
         ))}
       </ScrollView>
 
-      {/* Supportive phrase — appears when an emotion is tapped */}
+      {/* Supportive phrase — appears on touch / slide */}
       <View style={styles.phraseArea}>
         {phrase ? (
           <Text style={styles.phrase}>
@@ -114,7 +129,7 @@ export function EmotionCluster() {
           </Text>
         ) : (
           <Text style={styles.phraseHint}>
-            {es ? "Tocá cómo te sentís" : "Tap how you feel"}
+            {es ? "Tocá cómo te sentís hoy" : "Touch how you feel today"}
           </Text>
         )}
       </View>
@@ -124,56 +139,56 @@ export function EmotionCluster() {
 
 const styles = StyleSheet.create({
   wrapper: {
-    gap: 14,
+    gap: 10,
   },
   scrollContent: {
     paddingHorizontal: 20,
-    gap: 10,
-    // Extra vertical padding so the pop-out avatars don't clip
-    paddingVertical: 20,
+    gap: 12,
+    // Generous vertical padding so pop-out avatars don't clip
+    paddingVertical: 24,
   },
   column: {
     flexDirection: "column",
-    gap: 10,
+    gap: 14,
     alignItems: "center",
   },
   item: {
     alignItems: "center",
-    gap: 5,
-    width: 80,
+    gap: 6,
+    width: 90,
   },
   label: {
     fontFamily: "Inter_500Medium",
     fontSize: 10.5,
     textAlign: "center",
-    color: "rgba(247,241,227,0.65)",
+    color: "rgba(247,241,227,0.62)",
     letterSpacing: 0.1,
-    lineHeight: 13,
+    lineHeight: 14,
   },
-  labelSelected: {
+  labelActive: {
     color: "rgba(247,241,227,1)",
     fontFamily: "Inter_700Bold",
-    fontSize: 11,
+    fontSize: 11.5,
   },
   phraseArea: {
-    minHeight: 36,
+    minHeight: 40,
     alignItems: "center",
     justifyContent: "center",
-    paddingHorizontal: 24,
+    paddingHorizontal: 28,
   },
   phrase: {
     fontFamily: "Inter_400Regular",
     fontSize: 13.5,
     lineHeight: 20,
     textAlign: "center",
-    color: "rgba(247,241,227,0.82)",
+    color: "rgba(247,241,227,0.85)",
     fontStyle: "italic",
   },
   phraseHint: {
     fontFamily: "Inter_400Regular",
-    fontSize: 12,
+    fontSize: 11.5,
     textAlign: "center",
-    color: "rgba(247,241,227,0.35)",
-    letterSpacing: 0.3,
+    color: "rgba(247,241,227,0.32)",
+    letterSpacing: 0.35,
   },
 });

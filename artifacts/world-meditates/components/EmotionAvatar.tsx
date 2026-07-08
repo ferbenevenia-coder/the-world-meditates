@@ -348,150 +348,205 @@ type Props = {
 export function EmotionAvatar({ emotionId, size = 56, selected = false }: Props) {
   const cfg = CONFIGS[emotionId] ?? FALLBACK;
 
-  const tx      = useSharedValue(0);
-  const ty      = useSharedValue(0);
-  const sc      = useSharedValue(1);
-  const sy      = useSharedValue(1);
-  const aOp     = useSharedValue(0.45);
-  const aSc     = useSharedValue(1);
+  const tx  = useSharedValue(0);
+  const ty  = useSharedValue(0);
+  const sc  = useSharedValue(1);
+  const sy  = useSharedValue(1);
+  const aOp = useSharedValue(0.42);
+  const aSc = useSharedValue(1);
 
-  // Selection state — pops the avatar out of its bubble
-  const selSc   = useSharedValue(1);
-  const selGlow = useSharedValue(0);
+  // Separate scales: bubble container vs character pop-out
+  const selBubble = useSharedValue(1);
+  const selSc     = useSharedValue(1);
+  const selGlow   = useSharedValue(0);
 
   useEffect(() => {
-    selSc.value   = withSpring(selected ? 1.40 : 1, { damping: 13, stiffness: 190 });
-    selGlow.value = withTiming(selected ? 1 : 0, { duration: 180 });
+    // Bubble scales up moderately; character pops out much more
+    selBubble.value = withSpring(selected ? 1.10 : 1, { damping: 14, stiffness: 180 });
+    selSc.value     = withSpring(selected ? 1.42 : 1, { damping: 11, stiffness: 200 });
+    selGlow.value   = withTiming(selected ? 1 : 0, { duration: 160 });
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selected]);
 
   useEffect(() => {
     tx.value = 0; ty.value = 0; sc.value = 1; sy.value = 1;
-    aOp.value = 0.45; aSc.value = 1;
+    aOp.value = 0.42; aSc.value = 1;
 
     const ease    = Easing.inOut(Easing.sin);
     const easeOut = Easing.out(Easing.cubic);
 
-    aOp.value = withRepeat(withTiming(0.72, { duration: 2600, easing: ease }), -1, true);
-    aSc.value = withRepeat(withTiming(1.10, { duration: 2600, easing: ease }), -1, true);
+    // Aura breathes more visibly
+    aOp.value = withRepeat(withTiming(0.78, { duration: 2400, easing: ease }), -1, true);
+    aSc.value = withRepeat(withTiming(1.14, { duration: 2400, easing: ease }), -1, true);
 
     const anim = cfg.anim;
 
     if (anim === "shake") {
+      // Anxious — bigger nervous dart side-to-side
       tx.value = withRepeat(
         withSequence(
-          withTiming(-2.5, { duration: 120 }),
-          withTiming(2.5,  { duration: 120 }),
-          withTiming(-1.8, { duration: 100 }),
-          withTiming(1.8,  { duration: 100 }),
-          withTiming(0,    { duration: 220 }),
+          withTiming(-4.5, { duration: 90 }),
+          withTiming(4.5,  { duration: 90 }),
+          withTiming(-3,   { duration: 75 }),
+          withTiming(3,    { duration: 75 }),
+          withTiming(-1.5, { duration: 60 }),
+          withTiming(1.5,  { duration: 60 }),
+          withTiming(0,    { duration: 200 }),
         ), -1, false,
       );
     } else if (anim === "tremor") {
+      // Fearful — intense rapid tremble then pause
       tx.value = withRepeat(
         withSequence(
-          withTiming(-3.5, { duration: 75 }),
-          withTiming(3.5,  { duration: 75 }),
-          withTiming(-2.2, { duration: 65 }),
-          withTiming(2.2,  { duration: 65 }),
-          withTiming(0,    { duration: 260 }),
+          withTiming(-5,   { duration: 60 }),
+          withTiming(5,    { duration: 60 }),
+          withTiming(-3.5, { duration: 55 }),
+          withTiming(3.5,  { duration: 55 }),
+          withTiming(-2,   { duration: 50 }),
+          withTiming(2,    { duration: 50 }),
+          withTiming(0,    { duration: 280 }),
+        ), -1, false,
+      );
+      ty.value = withRepeat(
+        withSequence(
+          withTiming(-2,  { duration: 120 }),
+          withTiming(2,   { duration: 120 }),
+          withTiming(0,   { duration: 400 }),
         ), -1, false,
       );
     } else if (anim === "droop") {
-      ty.value = withRepeat(withTiming(4.5, { duration: 3000, easing: ease }), -1, true);
+      // Sad — heavy droop down, slow lift
+      ty.value = withRepeat(withTiming(9, { duration: 2600, easing: ease }), -1, true);
     } else if (anim === "tension") {
+      // Angry — sharp fiery bursts
       sc.value = withRepeat(
         withSequence(
-          withTiming(1.07, { duration: 150, easing: Easing.out(Easing.exp) }),
-          withTiming(1.0,  { duration: 480, easing: ease }),
-          withTiming(1.05, { duration: 130, easing: Easing.out(Easing.exp) }),
-          withTiming(1.0,  { duration: 720, easing: ease }),
+          withTiming(1.14, { duration: 110, easing: Easing.out(Easing.exp) }),
+          withTiming(1.0,  { duration: 350, easing: ease }),
+          withTiming(1.10, { duration: 90,  easing: Easing.out(Easing.exp) }),
+          withTiming(1.0,  { duration: 600, easing: ease }),
+        ), -1, false,
+      );
+      ty.value = withRepeat(
+        withSequence(
+          withTiming(-4, { duration: 90 }),
+          withTiming(0,  { duration: 200 }),
+          withTiming(-3, { duration: 70 }),
+          withTiming(0,  { duration: 800 }),
         ), -1, false,
       );
     } else if (anim === "compress") {
-      sy.value = withRepeat(withTiming(0.88, { duration: 1900, easing: ease }), -1, true);
-      sc.value = withRepeat(withTiming(1.07, { duration: 1900, easing: ease }), -1, true);
+      // Stressed — visible squish and expand
+      sy.value = withRepeat(withTiming(0.82, { duration: 1600, easing: ease }), -1, true);
+      sc.value = withRepeat(withTiming(1.12, { duration: 1600, easing: ease }), -1, true);
     } else if (anim === "sway") {
-      tx.value = withRepeat(withTiming(4.5, { duration: 3300, easing: ease }), -1, true);
+      // Exhausted — heavy sag side to side
+      tx.value = withRepeat(withTiming(7, { duration: 3000, easing: ease }), -1, true);
+      ty.value = withRepeat(withTiming(4, { duration: 3000, easing: ease }), -1, true);
     } else if (anim === "pulse") {
-      sc.value = withRepeat(withTiming(1.07, { duration: 2500, easing: ease }), -1, true);
+      // Lonely / Grateful / Peaceful — gentle glow pulse
+      sc.value = withRepeat(withTiming(1.12, { duration: 2200, easing: ease }), -1, true);
     } else if (anim === "float") {
-      ty.value = withRepeat(withTiming(-6, { duration: 2300, easing: ease }), -1, true);
+      // Hopeful — upward light rise
+      ty.value = withRepeat(withTiming(-11, { duration: 2100, easing: ease }), -1, true);
     } else if (anim === "bounce") {
+      // Joyful — high happy bounces
       ty.value = withRepeat(
         withSequence(
-          withTiming(-8, { duration: 440, easing: easeOut }),
-          withTiming(0,  { duration: 360, easing: Easing.in(Easing.cubic) }),
-          withTiming(-4, { duration: 270, easing: easeOut }),
-          withTiming(0,  { duration: 230, easing: Easing.in(Easing.cubic) }),
+          withTiming(-13, { duration: 380, easing: easeOut }),
+          withTiming(0,   { duration: 300, easing: Easing.in(Easing.cubic) }),
+          withTiming(-7,  { duration: 240, easing: easeOut }),
+          withTiming(0,   { duration: 200, easing: Easing.in(Easing.cubic) }),
+          withTiming(-3,  { duration: 160, easing: easeOut }),
+          withTiming(0,   { duration: 160, easing: Easing.in(Easing.cubic) }),
         ), -1, false,
       );
     } else if (anim === "heartbeat") {
+      // Love — pronounced heartbeat rhythm
       sc.value = withRepeat(
         withSequence(
-          withTiming(1.09, { duration: 110 }),
-          withTiming(1.02, { duration: 100 }),
-          withTiming(1.11, { duration: 120 }),
-          withTiming(1.0,  { duration: 660 }),
+          withTiming(1.14, { duration: 100 }),
+          withTiming(1.04, { duration: 90 }),
+          withTiming(1.18, { duration: 110 }),
+          withTiming(1.0,  { duration: 600 }),
         ), -1, false,
       );
     } else if (anim === "swirl") {
+      // Confused — wobbly tilting orbit
       tx.value = withRepeat(
-        withSequence(withTiming(3.5, { duration: 850, easing: ease }), withTiming(-3.5, { duration: 850, easing: ease })),
-        -1, false,
+        withSequence(
+          withTiming(5.5, { duration: 750, easing: ease }),
+          withTiming(-5.5, { duration: 750, easing: ease }),
+        ), -1, false,
       );
-      ty.value = withRepeat(
-        withSequence(withTiming(-2.5, { duration: 680, easing: ease }), withTiming(2.5, { duration: 680, easing: ease })),
-        -1, false,
-      );
-    } else if (anim === "bored") {
-      // Very slow drooping head + occasional sigh lift
       ty.value = withRepeat(
         withSequence(
-          withTiming(5, { duration: 4000, easing: ease }),
-          withTiming(0, { duration: 1500, easing: ease }),
-          withTiming(6, { duration: 4500, easing: ease }),
-          withTiming(0, { duration: 1200, easing: ease }),
+          withTiming(-3.5, { duration: 600, easing: ease }),
+          withTiming(3.5,  { duration: 600, easing: ease }),
+        ), -1, false,
+      );
+    } else if (anim === "bored") {
+      // Bored — very slow head droop + occasional lethargic lift (sigh)
+      ty.value = withRepeat(
+        withSequence(
+          withTiming(8,  { duration: 3800, easing: ease }),
+          withTiming(0,  { duration: 1200, easing: ease }),
+          withTiming(10, { duration: 4200, easing: ease }),
+          withTiming(1,  { duration: 1000, easing: ease }),
         ), -1, false,
       );
     } else if (anim === "clutch") {
-      // Slow inward compression — chest tightening
+      // Anguish — slow chest compression with slight tremor
       sc.value = withRepeat(
         withSequence(
-          withTiming(0.94, { duration: 1600, easing: ease }),
-          withTiming(1.0,  { duration: 2000, easing: ease }),
+          withTiming(0.91, { duration: 1400, easing: ease }),
+          withTiming(1.0,  { duration: 1800, easing: ease }),
         ), -1, false,
       );
       ty.value = withRepeat(
         withSequence(
-          withTiming(2, { duration: 1600, easing: ease }),
-          withTiming(0, { duration: 2000, easing: ease }),
+          withTiming(3.5, { duration: 1400, easing: ease }),
+          withTiming(0,   { duration: 1800, easing: ease }),
+        ), -1, false,
+      );
+      tx.value = withRepeat(
+        withSequence(
+          withTiming(-1.5, { duration: 200 }),
+          withTiming(1.5,  { duration: 200 }),
+          withTiming(0,    { duration: 2800 }),
         ), -1, false,
       );
     }
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [emotionId]);
 
+  // Character: big upward pop out of bubble on select
   const motionStyle = useAnimatedStyle(() => ({
     transform: [
       { translateX: tx.value },
-      // Pop upward when selected so character emerges from bubble
-      { translateY: ty.value - (selSc.value - 1) * 14 },
+      { translateY: ty.value - (selSc.value - 1) * 24 },
       { scale: sc.value * selSc.value },
       { scaleY: sy.value },
     ],
   }));
 
+  // Aura glows much stronger when selected
   const auraStyle = useAnimatedStyle(() => ({
-    opacity: Math.min(aOp.value + selGlow.value * 0.45, 0.95),
-    transform: [{ scale: aSc.value * (1 + selGlow.value * 0.28) }],
+    opacity: Math.min(aOp.value + selGlow.value * 0.50, 0.97),
+    transform: [{ scale: aSc.value * (1 + selGlow.value * 0.34) }],
   }));
 
-  const pad   = Math.round(size * 0.24);
+  // Whole bubble container scales up slightly — separate from character
+  const bubbleStyle = useAnimatedStyle(() => ({
+    transform: [{ scale: selBubble.value }],
+  }));
+
+  // Tight padding — character fills ~80% of bubble diameter
+  const pad   = Math.round(size * 0.12);
   const outer = size + pad * 2;
 
   return (
-    <View style={[styles.outer, { width: outer, height: outer }]}>
+    <Animated.View style={[styles.outer, { width: outer, height: outer }, bubbleStyle]}>
       <Animated.View
         style={[
           StyleSheet.absoluteFill,
@@ -504,7 +559,7 @@ export function EmotionAvatar({ emotionId, size = 56, selected = false }: Props)
           {cfg.draw(cfg.vividColor, "#FFFFFF", "#0A0A0A")}
         </Svg>
       </Animated.View>
-    </View>
+    </Animated.View>
   );
 }
 

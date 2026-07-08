@@ -1,0 +1,172 @@
+Make the emotional characters inside the emotion bubbles much bigger and more alive.
+
+Do not change the rest of the app design, cards, navigation, colors, cover screen, or language system.
+
+Only improve the emotional avatar section at the top of the Home screen.
+
+---
+
+MAIN ISSUE
+
+The emotion bubbles are large, but the actual character faces inside each bubble are still too small.
+
+The characters need to feel much more expressive, bigger, animated, and alive.
+
+They should look like they want to come out of the circle that contains them.
+
+---
+
+MAKE THE CHARACTERS BIGGER
+
+Increase the size of the character illustration inside each circular emotion bubble.
+
+Requirements:
+- Keep the circular color bubble.
+- Make the character face/body inside the bubble 35% to 60% larger.
+- The character should visually dominate the bubble.
+- The character should not feel like a tiny icon.
+- The character should feel like a living emotional being.
+- It is okay if parts of the character slightly overlap or extend outside the inner circle.
+- It is okay if the character feels like it is pushing out of the bubble.
+- Do not crop the face in an ugly way.
+- Keep the emotion labels readable below.
+
+The emotional characters should feel more like animated mascots and less like small icons.
+
+---
+
+POP-OUT ANIMATION
+
+Improve the movement of each character.
+
+The character should move much more noticeably inside its bubble.
+
+The animation should make it feel like the character wants to escape or come out of the circle.
+
+When the user touches, swipes over, hovers over, or focuses on an emotion:
+
+- the entire bubble should scale up slightly
+- the character inside should scale up more than the bubble
+- the character should pop forward
+- the character should slightly break the visual boundary of the circle
+- add a soft glow around the active emotion
+- add a small bounce or elastic movement
+- make the active character feel closer to the user
+
+Suggested behavior:
+- bubble scale: 1.08 to 1.12
+- character scale: 1.25 to 1.45
+- character translation upward: 6px to 14px
+- stronger glow on active state
+- smooth spring animation
+
+The selected / active avatar should feel like:
+“Hey, this is me, I’m coming out.”
+
+---
+
+EMOTION-SPECIFIC ANIMATION
+
+Each emotion should have a bigger, more expressive movement:
+
+Anxious / Ansioso/a:
+The character should shake, vibrate, and dart slightly from side to side. Bigger nervous motion lines.
+
+Stressed / Estresado/a:
+The character should compress and expand like pressure is building and releasing.
+
+Sad / Triste:
+The character should droop downward slowly, then lift slightly, like heavy sadness.
+
+Angry / Enojado/a:
+The character should bounce sharply with fiery intensity and strong eyebrows.
+
+Fearful / Con miedo:
+The character should tremble and pull inward, then peek out.
+
+Exhausted / Agotado/a:
+The character should sag, blink slowly, and move heavily.
+
+Lonely / Solo/a:
+The character should gently float alone with a soft slow movement.
+
+Confused / Confundido/a:
+The character should wobble, tilt, and swirl slightly.
+
+Grateful / Agradecido/a:
+The character should glow and expand from the heart.
+
+Love / Amor:
+The character should gently pulse with little hearts.
+
+Hopeful / Con esperanza:
+The character should lift upward with a small light rise.
+
+Peaceful / En paz:
+The character should breathe slowly and calmly with a smooth aura.
+
+Joy / Alegre:
+The character should bounce happily, sparkle, and feel playful.
+
+Bored / Aburrido/a:
+The character should blink slowly, sigh, and lean lazily.
+
+Anguish / Angustia:
+The character should contract and release with a soft trembling chest glow.
+
+---
+
+TOUCH / SWIPE INTERACTION
+
+This must work on mobile.
+
+The user should be able to slide their finger across the emotion bubbles and each one should grow as the finger passes over it.
+
+Do not require a hard tap only.
+
+Use touch, press, drag-over, focus, or active state behavior.
+
+When the finger moves away, the avatar should smoothly return to normal size.
+
+---
+
+LAYOUT
+
+Because the characters will be bigger, adjust spacing if needed.
+
+Requirements:
+- Do not make the section feel cramped.
+- Increase vertical spacing between rows if needed.
+- Increase horizontal spacing if needed.
+- Avoid cutting labels.
+- Avoid label ellipsis when possible.
+- Keep the carousel / grid clean and premium.
+- The section must still work beautifully on mobile.
+
+If needed, make the emotion area slightly taller so the characters have room to pop out.
+
+---
+
+IMPORTANT
+
+Do not redesign the characters from scratch.
+
+Use the current characters, but make them bigger, more expressive, and more animated.
+
+Do not change:
+- Home cards
+- cover screen
+- bottom navigation
+- app color system
+- typography globally
+- language system
+- recommendation section
+- other screens
+
+Only improve:
+- character size inside each bubble
+- pop-out animation
+- touch/swipe interaction
+- spacing around emotion avatars
+
+The final result should feel like a living emotional universe where each character has personality and wants to come out of its bubble.
