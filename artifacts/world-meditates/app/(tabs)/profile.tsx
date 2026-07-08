@@ -28,7 +28,7 @@ export default function ProfileScreen() {
     { labelKey: "prof_notifications", icon: "bell"    as const },
     { labelKey: "prof_privacy",       icon: "shield"  as const },
     { labelKey: "prof_support",       icon: "life-buoy" as const },
-  ];
+  ] as const;
 
   return (
     <View style={[styles.screen, { backgroundColor: colors.background }]}>
@@ -70,7 +70,7 @@ export default function ProfileScreen() {
             {menuItems.map((item) => (
               <Pressable
                 key={item.labelKey}
-                onPress={item.onPress}
+                onPress={"onPress" in item ? item.onPress : undefined}
                 style={({ pressed }) => [
                   styles.menuRow,
                   { borderColor: colors.glassBorder, opacity: pressed ? 0.7 : 1 },

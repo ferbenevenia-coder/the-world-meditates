@@ -123,7 +123,9 @@ export type TranslationKey =
   | "card_offline_title" | "card_offline_sub"
   | "card_trauma_title"  | "card_trauma_sub"
   | "card_events_title"  | "card_events_sub"
-  | "card_sacred_title"  | "card_sacred_sub";
+  | "card_sacred_title"  | "card_sacred_sub"
+  | "card_challenge_title" | "card_challenge_sub"
+  | "card_blessings_title" | "card_blessings_sub";
 
 type Translations = Record<TranslationKey, string>;
 
@@ -340,6 +342,10 @@ export const translations: Record<Lang, Translations> = {
     card_events_sub:    "Find your tribe, meditations, concerts, and wellness gatherings near you.",
     card_sacred_title:  "Sacred Knowledge",
     card_sacred_sub:    "Pearls for the soul.",
+    card_challenge_title: "3-Day Challenge",
+    card_challenge_sub:   "Can you do it? :)",
+    card_blessings_title: "Blessings",
+    card_blessings_sub:   "Ask the community for blessings.",
   },
 
   "es-ar": {
@@ -554,5 +560,9 @@ export const translations: Record<Lang, Translations> = {
     card_events_sub:    "Encontrá tu tribu, meditaciones, conciertos y encuentros wellness cerca tuyo.",
     card_sacred_title:  "Conocimiento sagrado",
     card_sacred_sub:    "Perlas para el alma.",
+    card_challenge_title: "Challenge 3 días",
+    card_challenge_sub:   "¿Podrás? :)",
+    card_blessings_title: "Blessings",
+    card_blessings_sub:   "Pedí bendiciones a la comunidad.",
   },
 };

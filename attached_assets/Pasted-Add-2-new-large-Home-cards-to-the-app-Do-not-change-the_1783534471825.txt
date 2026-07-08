@@ -1,0 +1,277 @@
+Add 2 new large Home cards to the app.
+
+Do not change the current app design, navigation, typography, avatar section, cover screen, language system, editable Home feature, or existing cards.
+
+Only add these 2 new cards and their mock destination screens.
+
+The new cards must use the same large Home card style:
+- same size
+- same rounded corners
+- same arrow button
+- same icon badge
+- same typography
+- same spacing
+- colorful gradient background
+- included in “Editar inicio / Edit Home” so I can move them around
+
+---
+
+CARD 1 — CHALLENGE 3 DÍAS
+
+Spanish card:
+
+Title:
+Challenge 3 días
+
+Subtitle:
+¿Podrás? :)
+
+English card:
+
+Title:
+3-Day Challenge
+
+Subtitle:
+Can you do it? :)
+
+Visual direction:
+Make this card feel playful, motivating, fun, and spiritual.
+
+Use a strong fresh gradient:
+lime green → yellow → warm orange
+
+Icon / illustration idea:
+- small trophy
+- smiling challenge face
+- calendar with 3 days
+- meditation character with a playful expression
+- or a lightning/sparkle symbol
+
+This card should feel like:
+“Te desafío amorosamente a hacerlo.”
+
+When the user clicks this card, open a mock internal screen called:
+
+Spanish:
+Challenge 3 días
+
+English:
+3-Day Challenge
+
+Inside that screen, show:
+
+Spanish:
+Title:
+Challenge 3 días
+
+Subtitle:
+Tres días para observarte, respirar y volver a vos.
+
+Sections:
+- Día 1: Respirar
+- Día 2: Observar
+- Día 3: Integrar
+
+At the end, add a reflection area with these questions:
+
+“Contanos tu experiencia.”
+“¿Qué te pasó con este challenge?”
+“¿De qué te diste cuenta?”
+
+Add a mock text input area where the user can write their experience.
+
+Add a button:
+Compartir experiencia
+
+English:
+Title:
+3-Day Challenge
+
+Subtitle:
+Three days to observe yourself, breathe, and return to yourself.
+
+Sections:
+- Day 1: Breathe
+- Day 2: Observe
+- Day 3: Integrate
+
+At the end, add a reflection area with these questions:
+
+“Tell us about your experience.”
+“What happened to you during this challenge?”
+“What did you realize?”
+
+Add a mock text input area where the user can write their experience.
+
+Add a button:
+Share experience
+
+Do not build real posting, database, authentication, or community functionality.
+Use mock UI only.
+
+---
+
+CARD 2 — BLESSINGS
+
+Spanish card:
+
+Title:
+Blessings
+
+Subtitle:
+Pedí bendiciones a la comunidad.
+
+English card:
+
+Title:
+Blessings
+
+Subtitle:
+Ask the community for blessings.
+
+Visual direction:
+Make this card feel warm, spiritual, loving, soft, and community-driven.
+
+Use a gradient:
+deep purple → soft pink → golden light
+
+Icon / illustration idea:
+- two hands offering light
+- glowing heart
+- lotus with sparkles
+- community circle
+- blessing light particles
+
+This card should feel sacred, tender, and hopeful.
+
+When the user clicks this card, open a mock internal screen called:
+
+Blessings
+
+Inside that screen, create a community blessing request space.
+
+Spanish screen:
+
+Title:
+Blessings
+
+Subtitle:
+Un espacio para pedir bendiciones, amor y buena energía a la comunidad.
+
+Add a section:
+Pedí una bendición
+
+Fields:
+- ¿Por qué querés pedir bendiciones?
+- Escribí tu pedido acá...
+
+Button:
+Pedir bendiciones
+
+Below, show mock blessing request cards from users.
+
+Each request card should include:
+- user name
+- short blessing request
+- time posted
+- two emoji response buttons
+
+Use exactly these two emoji response buttons:
+
+🙏 Enviando bendiciones
+✨ Enviando buena energía
+
+When clicked, the emoji count should visually increase in the prototype if possible.
+
+English screen:
+
+Title:
+Blessings
+
+Subtitle:
+A space to ask the community for blessings, love, and good energy.
+
+Add a section:
+Ask for a blessing
+
+Fields:
+- What would you like to ask blessings for?
+- Write your request here...
+
+Button:
+Ask for blessings
+
+Below, show mock blessing request cards from users.
+
+Each request card should include:
+- user name
+- short blessing request
+- time posted
+- two emoji response buttons
+
+Use exactly these two emoji response buttons:
+
+🙏 Sending blessings
+✨ Sending good energy
+
+When clicked, the emoji count should visually increase in the prototype if possible.
+
+Do not build real backend, real posting, real database, real authentication, notifications, or messaging.
+Use mock data only.
+
+---
+
+ADD BOTH CARDS TO EDIT HOME
+
+Both new cards must be included in the editable Home card list:
+
+- Challenge 3 días / 3-Day Challenge
+- Blessings
+
+The user should be able to move them up or down with “Editar inicio / Edit Home”.
+
+---
+
+HOME CARD LIST NOW INCLUDES
+
+The editable Home cards should include:
+
+- Ángeles en Acción / Angels in Action
+- SOS Calma / SOS Calm
+- Respirá con el mundo / Breathe with the World
+- Conectá con gente que vibre como vos / Connect with people who vibrate like you
+- Wellness Match
+- Kit de calma offline / Offline Calm Kit
+- Frecuencias sanadoras / Healing Frequencies
+- Ayuda post-trauma / Post-Trauma Support
+- Próximos eventos / Upcoming Events
+- Conocimiento sagrado / Sacred Knowledge
+- Challenge 3 días / 3-Day Challenge
+- Blessings
+
+---
+
+IMPORTANT
+
+Do not redesign the app.
+
+Do not change existing colors globally.
+
+Do not remove existing cards.
+
+Do not remove the edit Home feature.
+
+Do not remove the emotional avatar section.
+
+Do not change the cover screen.
+
+Do not build backend, authentication, database, real community posts, payments, notifications, or real messaging.
+
+This is still a visual prototype.
+
+Use mock data only.
+
+Only add:
+1. Challenge 3 días card + mock challenge/reflection screen
+2. Blessings card + mock community blessing request screen
+3. Include both cards in Edit Home

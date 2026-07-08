@@ -33,6 +33,8 @@ const CARD_DEFS: HomeCardDef[] = [
   { id: "trauma",  titleKey: "card_trauma_title",  subtitleKey: "card_trauma_sub",  icon: "sun",        gradient: ["#38BDF8", "#818CF8"], textDark: false, route: "/post-trauma-support" }, // sky blue → lavender
   { id: "events",  titleKey: "card_events_title",  subtitleKey: "card_events_sub",  icon: "calendar",   gradient: ["#22C55E", "#15803D"], textDark: false, route: "/upcoming-events" },     // emerald → deep green
   { id: "sacred",  titleKey: "card_sacred_title",  subtitleKey: "card_sacred_sub",  icon: "book-open",  gradient: ["#6D28D9", "#D97706"], textDark: false, route: "/sacred-knowledge" },   // deep purple → sacred gold
+  { id: "challenge", titleKey: "card_challenge_title", subtitleKey: "card_challenge_sub", icon: "award", gradient: ["#84CC16", "#F97316"], textDark: true,  route: "/challenge-3-days" }, // lime → yellow → warm orange
+  { id: "blessings", titleKey: "card_blessings_title", subtitleKey: "card_blessings_sub", icon: "sunrise", gradient: ["#7C3AED", "#F59E0B"], textDark: false, route: "/blessings" },       // deep purple → pink → golden light
 ];
 
 const BY_ID: Record<string, HomeCardDef> = Object.fromEntries(CARD_DEFS.map((c) => [c.id, c]));
