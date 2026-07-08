@@ -1,0 +1,171 @@
+Add an “Edit Home Screen” feature so I can reorder the Home cards however I want.
+
+Do not change the current visual design, colors, typography, card style, avatars, navigation, or existing screens.
+
+Keep the app looking exactly the same.
+
+Only add the ability to customize the order of the Home screen cards.
+
+---
+
+FEATURE GOAL
+
+I want to be able to move the Home cards up and down manually, like editing the Home screen layout.
+
+The user should be able to choose the order of the cards inside the Home screen.
+
+For example, I may want:
+
+1. Ángeles en Acción
+2. SOS Calma
+3. Respirá con el mundo
+4. Conectá con gente que vibre como vos
+5. Frecuencias sanadoras
+6. Wellness Match
+7. Kit de calma offline
+8. Ayuda post-trauma
+9. Próximos eventos
+
+But later I may want to move “Próximos eventos” higher, or move “Wellness Match” above “SOS Calma”.
+
+---
+
+ADD EDIT BUTTON
+
+Add a small button on the Home screen called:
+
+Spanish:
+Editar inicio
+
+English:
+Edit Home
+
+Place it near the top of the Home card section, before the first card.
+
+The button should be subtle but visible.
+
+Do not make it ugly or technical.
+
+Use the current app style.
+
+---
+
+EDIT MODE
+
+When the user taps “Editar inicio” / “Edit Home”, enter an edit mode.
+
+In edit mode:
+
+- Show all Home cards in a reorderable list.
+- Each card should keep its title and color.
+- Add a small drag handle icon to each card.
+- Allow the user to drag cards up and down.
+- Add a “Guardar orden” / “Save order” button.
+- Add a “Cancelar” / “Cancel” button.
+- Add a “Restaurar orden original” / “Restore default order” option.
+
+Spanish labels:
+Editar inicio
+Guardar orden
+Cancelar
+Restaurar orden original
+
+English labels:
+Edit Home
+Save order
+Cancel
+Restore default order
+
+---
+
+CARD REORDERING
+
+The cards that should be reorderable are:
+
+- Ángeles en Acción / Angels in Action
+- SOS Calma / SOS Calm
+- Respirá con el mundo / Breathe with the World
+- Conectá con gente que vibre como vos / Connect with people who vibrate like you
+- Frecuencias sanadoras / Healing Frequencies
+- Wellness Match
+- Kit de calma offline / Offline Calm Kit
+- Ayuda post-trauma / Post-Trauma Support
+- Próximos eventos / Upcoming Events
+
+Do not include the top emotional avatar section in the reorderable list.
+
+Do not include the bottom navigation.
+
+Do not include the cover screen.
+
+Only reorder the Home feature cards.
+
+---
+
+SAVE BEHAVIOR
+
+For this prototype, save the custom order locally only.
+
+Use simple local state or local storage.
+
+Do not build backend, authentication, database, accounts, or cloud sync.
+
+The goal is only to simulate that the user can personalize the Home screen order.
+
+If local storage is available, persist the order after refresh.
+
+If local storage is too much for the current prototype, use mock state only.
+
+---
+
+VISUAL REQUIREMENTS
+
+Edit mode should still feel premium and clean.
+
+Do not make it look like an admin dashboard.
+
+It should feel like a mobile app customization feature.
+
+Use:
+- dark background
+- current card style
+- current rounded corners
+- current typography
+- small drag handles
+- smooth movement animation
+- clear save/cancel buttons
+- subtle haptic-style tap animation if possible
+
+The cards should feel movable.
+
+Add microcopy:
+
+Spanish:
+“Mantené presionada una tarjeta y movela para ordenar tu inicio.”
+
+English:
+“Press and hold a card, then move it to customize your Home.”
+
+---
+
+IMPORTANT
+
+Do not redesign the Home screen.
+
+Do not change the current colors.
+
+Do not change the existing cards.
+
+Do not remove any cards.
+
+Do not change the emotional avatars.
+
+Do not change the language system.
+
+Only add the ability to edit and reorder the Home cards.
+
+This is still a visual prototype.
+
+Do not build backend or user accounts.
+
+Use mock/local behavior only.
