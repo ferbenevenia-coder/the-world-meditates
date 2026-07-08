@@ -97,7 +97,21 @@ export type TranslationKey =
   | "emotion_angry"     | "emotion_fearful"   | "emotion_exhausted"
   | "emotion_lonely"    | "emotion_confused"  | "emotion_grateful"
   | "emotion_love"      | "emotion_hopeful"   | "emotion_peaceful"
-  | "emotion_joyful";
+  | "emotion_joyful"
+
+  // ── Vision section ────────────────────────────────────────
+  | "vis_label" | "vis_title" | "vis_sub"
+  | "vis_cp_title" | "vis_cp_desc"
+  | "vis_cp1_t" | "vis_cp1_d" | "vis_cp2_t" | "vis_cp2_d"
+  | "vis_cp3_t" | "vis_cp3_d" | "vis_cp4_t" | "vis_cp4_d"
+  | "vis_mv_title" | "vis_mv_desc"
+  | "vis_mv1_t" | "vis_mv1_d" | "vis_mv2_t" | "vis_mv2_d"
+  | "vis_mv3_t" | "vis_mv3_d" | "vis_mv4_t" | "vis_mv4_d"
+  | "vis_mv5_t" | "vis_mv5_d"
+  | "vis_ri_title" | "vis_ri_desc"
+  | "vis_ri1_t" | "vis_ri1_d" | "vis_ri2_t" | "vis_ri2_d"
+  | "vis_ri3_t" | "vis_ri3_d" | "vis_ri4_t" | "vis_ri4_d"
+  | "vis_ri5_t" | "vis_ri5_d";
 
 type Translations = Record<TranslationKey, string>;
 
@@ -252,6 +266,45 @@ export const translations: Record<Lang, Translations> = {
     emotion_hopeful:   "Hopeful",
     emotion_peaceful:  "Peaceful",
     emotion_joyful:    "Joyful",
+
+    // Vision
+    vis_label:    "THE VISION",
+    vis_title:    "What makes this app unique",
+    vis_sub:      "The World Meditates is not just a meditation app. It is a tool for wellbeing, global connection, and real human support.",
+    vis_cp_title: "Core Product",
+    vis_cp_desc:  "The foundation of the experience: meditate based on how you feel, calm yourself, evolve, and return to yourself.",
+    vis_cp1_t:    "13 emotions",
+    vis_cp1_d:    "A library organized by emotional states so each person finds the right meditation based on how they feel.",
+    vis_cp2_t:    "Healing frequencies",
+    vis_cp2_d:    "A player with 432 Hz and 528 Hz frequencies to support meditation with a deeper sound experience.",
+    vis_cp3_t:    "Soulful streak",
+    vis_cp3_d:    "Spiritual progress with streaks, meditation minutes, and a yogi avatar that evolves with practice.",
+    vis_cp4_t:    "Daily check-in",
+    vis_cp4_d:    "A simple moment to ask: \"How did you arrive today?\" and receive the right practice.",
+    vis_mv_title: "From App to Movement",
+    vis_mv_desc:  "The natural evolution: moving from individual practice to a global community breathing together.",
+    vis_mv1_t:    "21-day global challenge",
+    vis_mv1_d:    "A shared experience to build habit, community, and collective transformation.",
+    vis_mv2_t:    "Pulse Sync",
+    vis_mv2_d:    "Synchronized breathing and heart coherence to feel thousands or millions meditating at the same time.",
+    vis_mv3_t:    "Wellness Match",
+    vis_mv3_d:    "Conscious connection with yogis, meditators, and people vibrating on a similar path.",
+    vis_mv4_t:    "Artists and meditations",
+    vis_mv4_d:    "Meditations guided by artists, leaders, and inspiring voices to reach more people.",
+    vis_mv5_t:    "Living wisdom",
+    vis_mv5_d:    "A wisdom library, reflections, internal podcast, and spiritual content to support the journey.",
+    vis_ri_title: "Real Impact",
+    vis_ri_desc:  "Technology for the hardest moments — even when the internet goes down.",
+    vis_ri1_t:    "Beacon of Hope",
+    vis_ri1_d:    "An offline kit with anti-panic meditation and emotional first aid stored on the phone for crisis moments.",
+    vis_ri2_t:    "Post-trauma",
+    vis_ri2_d:    "Support practices for people who have gone through a catastrophe, a loss, or a traumatic event.",
+    vis_ri3_t:    "Human SOS",
+    vis_ri3_d:    "A tool to make someone in need visible, with location, type of support required, and nearby community.",
+    vis_ri4_t:    "Offline Mesh Network",
+    vis_ri4_d:    "Exploring Bluetooth mesh so help messages can travel phone to phone even without internet.",
+    vis_ri5_t:    "Social Program",
+    vis_ri5_d:    "Partnerships with NGOs, shelters, hospitals, and schools so wellbeing can become real support.",
   },
 
   "es-ar": {
@@ -404,5 +457,44 @@ export const translations: Record<Lang, Translations> = {
     emotion_hopeful:   "Con esperanza",
     emotion_peaceful:  "En paz",
     emotion_joyful:    "Alegre",
+
+    // Vision
+    vis_label:    "LA VISIÓN",
+    vis_title:    "Qué hace única a esta app",
+    vis_sub:      "The World Meditates no es solo una app de meditación. Es una herramienta de bienestar, conexión global y ayuda humana real.",
+    vis_cp_title: "Producto esencial",
+    vis_cp_desc:  "La base de la experiencia: meditar según cómo te sentís, calmarte, evolucionar y volver a vos.",
+    vis_cp1_t:    "13 emociones",
+    vis_cp1_d:    "Una biblioteca organizada por estados emocionales para que cada persona encuentre la meditación correcta según cómo se siente.",
+    vis_cp2_t:    "Frecuencias sanadoras",
+    vis_cp2_d:    "Reproductor con frecuencias 432 Hz y 528 Hz para acompañar la meditación con una experiencia sonora más profunda.",
+    vis_cp3_t:    "Racha con alma",
+    vis_cp3_d:    "Progreso espiritual con racha, minutos meditados y un avatar de yogui que evoluciona con la práctica.",
+    vis_cp4_t:    "Check-in diario",
+    vis_cp4_d:    "Un momento simple para preguntarte: \"¿Cómo llegaste hoy?\" y recibir una práctica adecuada.",
+    vis_mv_title: "De app a movimiento",
+    vis_mv_desc:  "La evolución natural: pasar de una práctica individual a una comunidad global respirando junta.",
+    vis_mv1_t:    "Challenge global de 21 días",
+    vis_mv1_d:    "Una experiencia compartida para crear hábito, comunidad y transformación colectiva.",
+    vis_mv2_t:    "Pulse Sync",
+    vis_mv2_d:    "Respiración sincronizada y coherencia cardíaca para sentir que miles o millones están meditando al mismo tiempo.",
+    vis_mv3_t:    "Wellness Match",
+    vis_mv3_d:    "Conexión consciente con yoguis, meditadores y personas que vibran en un camino similar.",
+    vis_mv4_t:    "Artistas y meditaciones",
+    vis_mv4_d:    "Meditaciones guiadas por artistas, referentes y voces inspiradoras para llegar a más personas.",
+    vis_mv5_t:    "Sabiduría viva",
+    vis_mv5_d:    "Biblioteca de sabiduría, reflexiones, podcast interno y contenido espiritual para acompañar el camino.",
+    vis_ri_title: "Impacto real",
+    vis_ri_desc:  "Tecnología para los momentos más difíciles — incluso cuando se cae internet.",
+    vis_ri1_t:    "Faro de Esperanza",
+    vis_ri1_d:    "Un kit offline con meditación anti-pánico y primeros auxilios emocionales guardados en el teléfono, para momentos de crisis o falta de señal.",
+    vis_ri2_t:    "Post-trauma",
+    vis_ri2_d:    "Prácticas de contención para quienes atravesaron una catástrofe, una pérdida o un evento traumático.",
+    vis_ri3_t:    "SOS Humano",
+    vis_ri3_d:    "Una herramienta para visibilizar a alguien que necesita ayuda, con ubicación, tipo de apoyo y comunidad cercana.",
+    vis_ri4_t:    "Red Mesh Offline",
+    vis_ri4_d:    "Explorar tecnología Bluetooth mesh para que los mensajes de ayuda viajen de teléfono a teléfono sin internet.",
+    vis_ri5_t:    "Programa social",
+    vis_ri5_d:    "Alianzas con ONGs, refugios, hospitales y escuelas para que el bienestar personal se convierta en ayuda concreta.",
   },
 };

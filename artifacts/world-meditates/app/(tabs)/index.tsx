@@ -7,6 +7,7 @@ import { CinematicCard } from "@/components/CinematicCard";
 import { EmotionCluster } from "@/components/EmotionCluster";
 import { MeditationCard } from "@/components/MeditationCard";
 import { SectionHeader } from "@/components/SectionHeader";
+import { VisionSection } from "@/components/VisionSection";
 import { useColors } from "@/hooks/useColors";
 import { useLanguage } from "@/context/LanguageContext";
 import { dailyRecommendation } from "@/constants/mockData";
@@ -81,6 +82,9 @@ export default function HomeScreen() {
             testID="card-connect-vibrate"
           />
         </View>
+
+        {/* Vision section */}
+        <VisionSection />
 
         {/* Daily recommendation */}
         <View>

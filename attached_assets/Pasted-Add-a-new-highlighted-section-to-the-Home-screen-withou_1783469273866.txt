@@ -1,0 +1,354 @@
+Add a new highlighted section to the Home screen without changing the current design.
+
+Do not change the current visual style, colors, typography, navigation, avatars, card style, cover screen, or existing layout.
+
+Keep the app design exactly as it is.
+
+Only add a new premium section on the Home screen that makes the product vision, scale, and real humanitarian impact much more visible.
+
+This section should appear after the main Home cards:
+- Angels in Action / Ángeles en Acción
+- SOS Calm / SOS Calma
+- Breathe with the World / Respirá con el mundo
+- Connect with people who vibrate like you / Conectá con gente que vibre como vos
+
+And before the meditation recommendation section.
+
+---
+
+SECTION NAME
+
+In Spanish mode:
+
+Section label:
+LA VISIÓN
+
+Main title:
+Qué hace única a esta app
+
+Subtitle:
+The World Meditates no es solo una app de meditación. Es una herramienta de bienestar, conexión global y ayuda humana real.
+
+In English mode:
+
+Section label:
+THE VISION
+
+Main title:
+What makes this app unique
+
+Subtitle:
+The World Meditates is not just a meditation app. It is a tool for wellbeing, global connection, and real human support.
+
+---
+
+CREATE 3 FEATURE GROUPS
+
+Create 3 highlighted groups inside this section:
+
+1. Producto esencial / Core Product
+2. De app a movimiento / From App to Movement
+3. Impacto real / Real Impact
+
+Each group should have a title, short description, and several cards.
+
+Use the current card design style, but make these cards feel important, premium, and easy to understand.
+
+---
+
+GROUP 1 — PRODUCTO ESENCIAL
+
+Spanish title:
+Producto esencial
+
+Spanish description:
+La base de la experiencia: meditar según cómo te sentís, calmarte, evolucionar y volver a vos.
+
+English title:
+Core Product
+
+English description:
+The foundation of the experience: meditate based on how you feel, calm yourself, evolve, and return to yourself.
+
+Cards:
+
+Card 1:
+Spanish title:
+13 emociones
+
+Spanish text:
+Una biblioteca organizada por estados emocionales para que la persona encuentre la meditación correcta según cómo se siente.
+
+English title:
+13 emotions
+
+English text:
+A library organized by emotional states so each person can find the right meditation based on how they feel.
+
+Card 2:
+Spanish title:
+Frecuencias sanadoras
+
+Spanish text:
+Reproductor con frecuencias 432 Hz y 528 Hz para acompañar la meditación con una experiencia sonora más profunda.
+
+English title:
+Healing frequencies
+
+English text:
+A player with 432 Hz and 528 Hz frequencies to support meditation with a deeper sound experience.
+
+Card 3:
+Spanish title:
+Racha con alma
+
+Spanish text:
+Progreso espiritual con racha, minutos meditados y un avatar de yogui que evoluciona con la práctica.
+
+English title:
+Soulful streak
+
+English text:
+Spiritual progress with streaks, meditation minutes, and a yogi avatar that evolves with practice.
+
+Card 4:
+Spanish title:
+Check-in diario
+
+Spanish text:
+Un momento simple para preguntarte: “¿Cómo llegaste hoy?” y recibir una práctica adecuada.
+
+English title:
+Daily check-in
+
+English text:
+A simple moment to ask yourself: “How did you arrive today?” and receive the right practice.
+
+---
+
+GROUP 2 — DE APP A MOVIMIENTO
+
+Spanish title:
+De app a movimiento
+
+Spanish description:
+La evolución natural: pasar de una práctica individual a una comunidad global respirando junta.
+
+English title:
+From App to Movement
+
+English description:
+The natural evolution: moving from individual practice to a global community breathing together.
+
+Cards:
+
+Card 1:
+Spanish title:
+Challenge global de 21 días
+
+Spanish text:
+Una experiencia compartida para crear hábito, comunidad y transformación colectiva.
+
+English title:
+21-day global challenge
+
+English text:
+A shared experience to build habit, community, and collective transformation.
+
+Card 2:
+Spanish title:
+Pulse Sync
+
+Spanish text:
+Respiración sincronizada y coherencia cardíaca para sentir que miles o millones están meditando al mismo tiempo.
+
+English title:
+Pulse Sync
+
+English text:
+Synchronized breathing and heart coherence to feel thousands or millions meditating at the same time.
+
+Card 3:
+Spanish title:
+Wellness Match
+
+Spanish text:
+Conexión consciente con yoguis, meditadores y personas que vibran en un camino similar.
+
+English title:
+Wellness Match
+
+English text:
+Conscious connection with yogis, meditators, and people vibrating on a similar path.
+
+Card 4:
+Spanish title:
+Artistas y meditaciones
+
+Spanish text:
+Meditaciones guiadas por artistas, referentes y voces inspiradoras para llegar a más personas.
+
+English title:
+Artists and meditations
+
+English text:
+Meditations guided by artists, leaders, and inspiring voices to reach more people.
+
+Card 5:
+Spanish title:
+Sabiduría viva
+
+Spanish text:
+Biblioteca de sabiduría, reflexiones, podcast interno y contenido espiritual para acompañar el camino.
+
+English title:
+Living wisdom
+
+English text:
+A wisdom library, reflections, internal podcast, and spiritual content to support the journey.
+
+---
+
+GROUP 3 — IMPACTO REAL
+
+Spanish title:
+Impacto real
+
+Spanish description:
+Tecnología para los momentos más difíciles — incluso cuando se cae internet.
+
+English title:
+Real Impact
+
+English description:
+Technology for the hardest moments — even when the internet goes down.
+
+Cards:
+
+Card 1:
+Spanish title:
+Faro de Esperanza
+
+Spanish text:
+Un kit offline con meditación anti-pánico y primeros auxilios emocionales guardados en el teléfono, para momentos de crisis o falta de señal.
+
+English title:
+Beacon of Hope
+
+English text:
+An offline kit with anti-panic meditation and emotional first aid stored on the phone for crisis moments or no-signal situations.
+
+Card 2:
+Spanish title:
+Post-trauma
+
+Spanish text:
+Prácticas de contención para quienes atravesaron una catástrofe, una pérdida o un evento traumático.
+
+English title:
+Post-trauma
+
+English text:
+Support practices for people who have gone through a catastrophe, a loss, or a traumatic event.
+
+Card 3:
+Spanish title:
+SOS Humano
+
+Spanish text:
+Una herramienta para visibilizar a alguien que necesita ayuda, con ubicación, tipo de apoyo requerido y comunidad cercana.
+
+English title:
+Human SOS
+
+English text:
+A tool to make someone in need visible, with location, type of support required, and nearby community help.
+
+Card 4:
+Spanish title:
+Red Mesh Offline
+
+Spanish text:
+Explorar tecnología Bluetooth mesh para que los mensajes de ayuda puedan viajar de teléfono a teléfono aunque no haya internet.
+
+English title:
+Offline Mesh Network
+
+English text:
+Exploring Bluetooth mesh technology so help messages can travel phone to phone even without internet.
+
+Card 5:
+Spanish title:
+Programa social
+
+Spanish text:
+Alianzas con ONGs, refugios, hospitales y escuelas para que el bienestar personal también pueda convertirse en ayuda concreta.
+
+English title:
+Social Program
+
+English text:
+Partnerships with NGOs, shelters, hospitals, and schools so personal wellbeing can also become real support.
+
+---
+
+VISUAL DIRECTION
+
+Do not redesign the app.
+
+Use the existing design system.
+
+The new section should feel like a premium product/vision area inside the current Home screen.
+
+Use:
+- current dark background
+- current card style
+- current rounded corners
+- current typography
+- current spacing style
+- subtle accent lines or top borders
+- small icons if already available
+- clear grouping
+- strong hierarchy
+
+Make the 3 groups visually distinct but still part of the current design.
+
+Suggested accent colors:
+- Producto esencial: gold / yellow
+- De app a movimiento: aqua / cyan
+- Impacto real: coral / orange
+
+Do not create a new color palette.
+Do not change the current colors globally.
+Only use small accents if needed.
+
+---
+
+HOME HIERARCHY
+
+The Home screen should now feel like this:
+
+1. Emotional entry / How are you feeling right now?
+2. Main action cards:
+   - Angels in Action
+   - SOS Calm
+   - Breathe with the World
+   - Connect with people who vibrate like you
+3. New section:
+   - The Vision / La Visión
+   - Core Product / Producto esencial
+   - From App to Movement / De app a movimiento
+   - Real Impact / Impacto real
+4. Recommendation / meditation section
+
+---
+
+IMPORTANT
+
+This is still only a visual prototype.
+
+Do not build backend, authentication, database, payments, real emergency services, real geolocation, real camera upload, real mesh network, real NGO integrations, real matching system, or real audio.
+
+Use mock data only.
+
+The goal is to make the product vision and real impact highly visible on Home without changing the current design.
