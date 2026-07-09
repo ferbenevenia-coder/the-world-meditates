@@ -1,0 +1,437 @@
+Improve the SOS Calma / SOS Calm feature inside the app.
+
+Do not change the overall app design, Home cards, navigation, cover screen, language system, colors globally, or typography globally.
+
+Only improve the internal screen and experience that opens when the user taps the “SOS Calma / SOS Calm” card.
+
+This is still a visual prototype. Use mock audio, mock voice guidance, mock buttons, and mock interaction only.
+
+Do not build real audio, backend, authentication, database, emergency dispatch, medical tools, real contacts, or real geolocation.
+
+---
+
+FEATURE CONCEPT
+
+SOS Calma is an immediate emotional support experience.
+
+It is for moments when the user feels overwhelmed, anxious, afraid, panicked, emotionally overloaded, sad, confused, or disconnected from the body.
+
+This feature should feel like:
+
+Spanish:
+Un refugio inmediato para volver al cuerpo cuando la mente se desborda.
+
+English:
+An immediate refuge to return to the body when the mind overflows.
+
+The experience should not feel clinical, scary, or like an emergency app.
+
+It should feel warm, human, spiritual, grounded, simple, and safe.
+
+---
+
+HOME CARD COPY
+
+Update the SOS Calma Home card subtitle.
+
+Spanish:
+
+Title:
+SOS Calma
+
+Subtitle:
+Cuando la mente está muy ruidosa, empezá acá.
+
+English:
+
+Title:
+SOS Calm
+
+Subtitle:
+When the mind feels too loud, start here.
+
+Keep the current card design.
+
+---
+
+INTERNAL SCREEN TITLE
+
+Spanish:
+
+Small label:
+SOS CALMA
+
+Main title:
+Volvé al cuerpo
+
+Subtitle:
+Un refugio inmediato para cuando la mente se desborda.
+
+English:
+
+Small label:
+SOS CALM
+
+Main title:
+Return to the body
+
+Subtitle:
+An immediate refuge for when the mind overflows.
+
+---
+
+MAIN SOS FLOW
+
+Create a 3-part calming protocol inside SOS Calma.
+
+The flow should be:
+
+1. Volver a los sentidos / Return to the senses
+2. Respiración Ujjayi 4-4-6-2 / Ujjayi Breath 4-4-6-2
+3. Meditación SOS / SOS Meditation
+
+These should appear as 3 large clear options or steps.
+
+The recommended order should be:
+First senses, then breath, then meditation.
+
+---
+
+STEP 1 — RETURN TO THE SENSES
+
+Spanish title:
+Volver a los sentidos
+
+Spanish subtitle:
+Antes de respirar profundo, volvemos al presente.
+
+Spanish description:
+Durante 60 segundos, conectá con lo que está pasando ahora. No tenés que resolver nada. Solo volver a sentir.
+
+English title:
+Return to the senses
+
+English subtitle:
+Before breathing deeply, return to the present.
+
+English description:
+For 60 seconds, connect with what is happening now. You do not have to solve anything. Just return to feeling.
+
+Create a simple guided sensory grounding screen.
+
+Spanish prompts:
+- Escuchá: ¿Qué sonidos están presentes ahora?
+- Sentí: ¿Qué parte del cuerpo toca el piso, la silla o la cama?
+- Saboreá: ¿Hay saliva? ¿Qué gusto tiene tu boca?
+- Olfateá: ¿Qué aroma hay en este momento?
+- Mirá: Si tenés los ojos abiertos, nombrá suavemente algo que ves.
+
+English prompts:
+- Listen: What sounds are present right now?
+- Feel: What part of your body touches the floor, chair, or bed?
+- Taste: Is there saliva? What taste is in your mouth?
+- Smell: What scent is present right now?
+- Look: If your eyes are open, gently name something you see.
+
+Add a 60-second mock timer.
+
+Button Spanish:
+Empezar 60 segundos
+
+Button English:
+Start 60 seconds
+
+---
+
+STEP 2 — UJJAYI BREATH 4-4-6-2
+
+Spanish title:
+Respiración Ujjayi 4-4-6-2
+
+Spanish subtitle:
+Inhalá por 4, retené por 4, exhalá por 6, retené por 2.
+
+English title:
+Ujjayi Breath 4-4-6-2
+
+English subtitle:
+Inhale for 4, hold for 4, exhale for 6, hold for 2.
+
+This breathing practice should include both a visual guide and an audio/eyes-closed option.
+
+---
+
+BREATHING VISUAL
+
+Create a breathing visual with:
+
+- a circle that expands and contracts
+- a vertical or horizontal progress bar that moves with the breath
+- clear phase labels
+- countdown numbers
+- soft calming animation
+
+Breath cycle:
+
+1. Inhale for 4 seconds
+2. Hold for 4 seconds
+3. Exhale for 6 seconds
+4. Hold for 2 seconds
+
+Then repeat.
+
+Spanish phase labels:
+- Inhalá
+- Retené
+- Exhalá
+- Retené
+
+English phase labels:
+- Inhale
+- Hold
+- Exhale
+- Hold
+
+Animation behavior:
+
+During inhale:
+- circle expands
+- bar rises or fills upward
+- label says “Inhalá” / “Inhale”
+
+During hold for 4:
+- circle stays expanded
+- bar stays still
+- label says “Retené” / “Hold”
+
+During exhale:
+- circle contracts
+- bar lowers or empties
+- label says “Exhalá” / “Exhale”
+- visual should feel like the body is releasing and softening
+
+During hold for 2:
+- circle stays small
+- bar stays still
+- label says “Retené” / “Hold”
+
+Then it repeats.
+
+Add text:
+
+Spanish:
+Ujjayi suave: llevá la atención a la garganta y dejá que la respiración suene como una ola interna.
+
+English:
+Soft Ujjayi: bring attention to the throat and let the breath sound like an inner ocean wave.
+
+---
+
+AUDIO / EYES CLOSED OPTION
+
+Add two mode buttons:
+
+Spanish:
+Ver guía visual
+Cerrar los ojos y escuchar
+
+English:
+Watch visual guide
+Close your eyes and listen
+
+For the audio mode, create a mock guided voice UI.
+
+Show this sample voice guidance text:
+
+Spanish:
+“Inhalá por cuatro… retené… exhalá lento por seis… descansá… volvemos a inhalar.”
+
+English:
+“Inhale for four… hold… exhale slowly for six… rest… inhale again.”
+
+Add a mock audio play button.
+
+Do not build real audio yet.
+
+Use a placeholder:
+Audio guía próximamente / Guided audio coming soon
+
+---
+
+SOFT MODE OPTION
+
+Add a gentle option for people who feel uncomfortable holding the breath.
+
+Spanish:
+Modo suave
+
+Text:
+Si retener te incomoda, hacé solo inhalo 4 y exhalo 6. Sin pausas.
+
+English:
+Soft mode
+
+Text:
+If holding the breath feels uncomfortable, simply inhale for 4 and exhale for 6. No pauses.
+
+This should be visible but not scary.
+
+---
+
+STEP 3 — SOS MEDITATION
+
+Spanish title:
+Meditación SOS
+
+Spanish subtitle:
+Una práctica corta para terminar de bajar la intensidad.
+
+Spanish description:
+Cuando ya conectaste con tus sentidos y regulaste la respiración, esta meditación breve te ayuda a volver a tu centro.
+
+English title:
+SOS Meditation
+
+English subtitle:
+A short practice to finish lowering the intensity.
+
+English description:
+After connecting with your senses and regulating your breath, this short meditation helps you return to your center.
+
+Create a mock meditation card:
+
+Spanish:
+Title:
+Volver a mí
+
+Subtitle:
+Meditación SOS de 3 minutos
+
+Button:
+Escuchar meditación
+
+English:
+Title:
+Return to myself
+
+Subtitle:
+3-minute SOS meditation
+
+Button:
+Listen to meditation
+
+Use mock audio only.
+
+---
+
+OPTIONAL START QUESTION
+
+At the beginning of the SOS Calma screen, add a small question:
+
+Spanish:
+¿Cómo estás ahora?
+
+Options:
+- Ansioso/a
+- Con miedo
+- Sobrepasado/a
+- Triste
+- En pánico
+- No sé
+
+English:
+How are you right now?
+
+Options:
+- Anxious
+- Afraid
+- Overwhelmed
+- Sad
+- Panicked
+- I don’t know
+
+After the user selects one, show:
+
+Spanish:
+Empecemos por volver a los sentidos.
+
+English:
+Let’s begin by returning to the senses.
+
+This is mock behavior only.
+
+---
+
+SUPPORTIVE COPY
+
+Use warm supportive phrases throughout the SOS Calma experience.
+
+Spanish phrases:
+- Estoy acá con vos.
+- Un respiro a la vez.
+- No tenés que resolver todo ahora.
+- Volvé al cuerpo. Volvé al presente.
+- Tu sistema puede bajar. Vamos despacio.
+
+English phrases:
+- I am here with you.
+- One breath at a time.
+- You do not have to solve everything now.
+- Return to the body. Return to the present.
+- Your system can settle. Let’s go slowly.
+
+---
+
+SAFETY MESSAGE
+
+Add a short safety note at the bottom.
+
+Spanish:
+Si estás en peligro inmediato, contactá a los servicios de emergencia locales. Esta práctica no reemplaza ayuda médica o profesional.
+
+English:
+If you are in immediate danger, contact local emergency services. This practice does not replace medical or professional help.
+
+Keep it subtle, calm, and readable.
+
+---
+
+VISUAL STYLE
+
+Keep the current SOS visual style:
+- purple / warm orange atmosphere
+- large breathing circle
+- soft glow
+- calm motion
+- rounded cards
+- premium mobile feel
+
+But improve the hierarchy so the user understands the flow clearly.
+
+The screen should feel like a guided refuge, not just a static breathing circle.
+
+---
+
+IMPORTANT
+
+Do not change:
+- Home screen structure
+- existing Home cards
+- card colors
+- emotional avatar section
+- cover screen
+- bottom navigation
+- language system
+- edit Home feature
+
+Only improve:
+- SOS Calma internal screen
+- SOS Calma copy
+- 3-step protocol
+- sensory grounding
+- Ujjayi breathing 4-4-6-2 visual
+- audio/eyes closed mock mode
+- SOS meditation mock card
+- safety message
+
+Use mock functionality only.
