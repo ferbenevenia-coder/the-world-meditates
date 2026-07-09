@@ -117,21 +117,22 @@ export const consciousMatches: ConsciousMatch[] = [
 export type HelpCategory = {
   id: string;
   label: string;
+  labelEs: string;
   icon: string;
 };
 
 export const helpCategories: HelpCategory[] = [
-  { id: "food",      label: "Food",              icon: "coffee" },
-  { id: "water",     label: "Water",             icon: "droplet" },
-  { id: "shelter",   label: "Shelter",           icon: "home" },
-  { id: "medical",   label: "Medical Help",      icon: "heart" },
-  { id: "emotional", label: "Emotional Support", icon: "smile" },
-  { id: "elderly",   label: "Elderly Person",    icon: "user" },
-  { id: "family",    label: "Child or Family",   icon: "users" },
-  { id: "homeless",  label: "Homeless Person",   icon: "umbrella" },
-  { id: "lost",      label: "Lost Person",       icon: "map-pin" },
-  { id: "animal",    label: "Animal in Need",    icon: "github" },
-  { id: "other",     label: "Other Urgent Help", icon: "alert-circle" },
+  { id: "cold",      label: "Cold / clothing",   labelEs: "Frío / abrigo",       icon: "wind" },
+  { id: "food",      label: "Food",              labelEs: "Comida",              icon: "coffee" },
+  { id: "water",     label: "Water",             labelEs: "Agua",                icon: "droplet" },
+  { id: "shelter",   label: "Shelter",           labelEs: "Refugio",             icon: "home" },
+  { id: "medical",   label: "Health",            labelEs: "Salud",               icon: "heart" },
+  { id: "emotional", label: "Emotional support", labelEs: "Apoyo emocional",     icon: "smile" },
+  { id: "elderly",   label: "Elderly person",    labelEs: "Persona mayor",       icon: "user" },
+  { id: "family",    label: "Child or family",   labelEs: "Niño o familia",      icon: "users" },
+  { id: "lost",      label: "Lost person",       labelEs: "Persona perdida",     icon: "map-pin" },
+  { id: "animal",    label: "Animal",            labelEs: "Animal",              icon: "feather" },
+  { id: "other",     label: "Other",             labelEs: "Otro",                icon: "alert-circle" },
 ];
 
 export type HelpRequest = {
@@ -141,15 +142,55 @@ export type HelpRequest = {
   distance: string;
   timePosted: string;
   description: string;
+  descriptionEs: string;
 };
 
 export const helpRequests: HelpRequest[] = [
-  { id: "h1", categoryId: "food",      location: "5th Ave & Main St",             distance: "0.4 mi away", timePosted: "12 min ago", description: "An older man sitting near the station hasn't eaten since yesterday. Gentle demeanor, just needs a meal." },
-  { id: "h2", categoryId: "shelter",   location: "Riverside Park, North Entrance", distance: "1.1 mi away", timePosted: "34 min ago", description: "A family with two young children is sheltering under the bridge. Weather is turning cold tonight." },
-  { id: "h3", categoryId: "medical",   location: "Oak Street Bus Stop",            distance: "0.8 mi away", timePosted: "1 hr ago",   description: "Person appears disoriented and has a visible leg injury. Conscious and calm, but needs attention." },
-  { id: "h4", categoryId: "emotional", location: "Central Library Steps",          distance: "0.2 mi away", timePosted: "2 hr ago",   description: "A young person sitting alone, visibly distressed. Just needs someone kind to check in." },
-  { id: "h5", categoryId: "animal",    location: "Elm Street Alley",               distance: "1.6 mi away", timePosted: "3 hr ago",   description: "A small dog, thin and limping, has been seen in the same alley for two days." },
-  { id: "h6", categoryId: "lost",      location: "Market Square",                  distance: "0.6 mi away", timePosted: "45 min ago", description: "An elderly woman seems unsure of her surroundings and can't recall her way home." },
+  {
+    id: "h1",
+    categoryId: "cold",
+    location: "Near Collins Ave",
+    distance: "0.4 mi",
+    timePosted: "12 min ago",
+    description: "A person is sleeping on the sidewalk and appears very cold. Needs clothing or assistance.",
+    descriptionEs: "Una persona está durmiendo en la vereda y parece tener mucho frío. Necesita abrigo o asistencia.",
+  },
+  {
+    id: "h2",
+    categoryId: "food",
+    location: "Near the station",
+    distance: "0.6 mi",
+    timePosted: "28 min ago",
+    description: "An older person is sitting near the station and appears to need food and water.",
+    descriptionEs: "Una persona mayor está sentada cerca de la estación y parece necesitar comida y agua.",
+  },
+  {
+    id: "h3",
+    categoryId: "animal",
+    location: "Elm Street Alley",
+    distance: "1.6 mi",
+    timePosted: "3 hr ago",
+    description: "A small dog, thin and limping, has been seen in the same alley for a second day.",
+    descriptionEs: "Un perrito flaco y rengueando fue visto en el mismo callejón por segundo día.",
+  },
+  {
+    id: "h4",
+    categoryId: "emotional",
+    location: "Central Library Steps",
+    distance: "0.2 mi",
+    timePosted: "2 hr ago",
+    description: "A young person sitting alone, visibly distressed. Just needs someone kind to check in.",
+    descriptionEs: "Una persona joven sentada sola, visiblemente angustiada. Solo necesita que alguien amable se acerque.",
+  },
+  {
+    id: "h5",
+    categoryId: "lost",
+    location: "Market Square",
+    distance: "0.9 mi",
+    timePosted: "45 min ago",
+    description: "An elderly woman appears disoriented and can't find her way home.",
+    descriptionEs: "Una mujer mayor parece desorientada y no recuerda cómo llegar a su casa.",
+  },
 ];
 
 export const globalStats = {

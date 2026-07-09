@@ -80,6 +80,7 @@ export type TranslationKey =
   | "angels_safety"
   | "angels_nearby_title"
   | "angels_proto_note"
+  | "report_intro"
 
   // ── Report Help ───────────────────────────────────────────
   | "report_title"
@@ -148,7 +149,7 @@ export const translations: Record<Lang, Translations> = {
     home_headline:        "How are you feeling\nright now?",
     home_breathing_label: "people breathing with you right now",
     card_angels_title:    "Angels in Action",
-    card_angels_sub:      "Help someone in need be seen and supported.",
+    card_angels_sub:      "One small gesture can make a difference.",
     card_sos_title:       "SOS Calm",
     card_sos_sub:         "Immediate emotional support when you feel overwhelmed.",
     card_world_title:     "Breathe with the World",
@@ -241,16 +242,17 @@ export const translations: Record<Lang, Translations> = {
 
     // Angels in Action
     angels_title:       "Angels in Action",
-    angels_sub:         "When you cannot help directly, you can help someone be seen.",
-    angels_report_btn:  "Report someone who needs help",
-    angels_view_btn:    "View nearby help requests",
+    angels_sub:         "One small gesture can make a difference.",
+    angels_report_btn:  "Report a need",
+    angels_view_btn:    "View nearby requests",
     angels_viewing_btn: "Viewing nearby requests",
     angels_safety:      "Only help if it is safe. If there is immediate danger, contact local emergency services.",
     angels_nearby_title:"Nearby Help Requests",
     angels_proto_note:  "This is a visual prototype of the Angels in Action network — a humanitarian layer built on service and compassion.",
 
     // Report Help
-    report_title:            "Report someone who needs help",
+    report_title:            "Report a need",
+    report_intro:            "Briefly tell us what is happening. You do not have to solve everything: making it visible can already help.",
     report_photo:            "Tap to add a photo",
     report_photo_hint:       "Prototype placeholder — no upload",
     report_location_title:   "Detected location",
@@ -260,7 +262,7 @@ export const translations: Record<Lang, Translations> = {
     report_desc_label:       "Describe the situation",
     report_desc_placeholder: "Share what you observed, gently and respectfully...",
     report_safety:           "Only report if it is safe to do so. If there is immediate danger, contact local emergency services instead of using this app.",
-    report_publish:          "Publish Report",
+    report_publish:          "Post request",
     report_helper:           "Select a category and add a short description to publish.",
     report_success_title:    "Thank you for caring",
     report_success_sub:      "Your report would now be visible to nearby Angels. This is a prototype — nothing was actually sent.",
@@ -366,7 +368,7 @@ export const translations: Record<Lang, Translations> = {
     home_headline:        "¿Cómo te sentís\nen este momento?",
     home_breathing_label: "personas respirando con vos ahora",
     card_angels_title:    "Ángeles en Acción",
-    card_angels_sub:      "Ayudá a que alguien que necesita apoyo pueda ser visto.",
+    card_angels_sub:      "Un gesto tuyo puede hacer la diferencia.",
     card_sos_title:       "SOS Calma",
     card_sos_sub:         "Apoyo emocional inmediato cuando te sentís sobrepasado.",
     card_world_title:     "Respirá con el mundo",
@@ -459,16 +461,17 @@ export const translations: Record<Lang, Translations> = {
 
     // Angels in Action
     angels_title:       "Ángeles en Acción",
-    angels_sub:         "Cuando no podés ayudar directamente, podés ayudar a que alguien sea visto.",
-    angels_report_btn:  "Reportar a alguien que necesita ayuda",
-    angels_view_btn:    "Ver pedidos de ayuda cercanos",
+    angels_sub:         "Un gesto tuyo puede hacer la diferencia.",
+    angels_report_btn:  "Reportar una necesidad",
+    angels_view_btn:    "Ver pedidos cercanos",
     angels_viewing_btn: "Viendo pedidos cercanos",
     angels_safety:      "Ayudá solo si es seguro. Si hay peligro inmediato, contactá los servicios de emergencia locales.",
     angels_nearby_title:"Pedidos de ayuda cercanos",
     angels_proto_note:  "Este es un prototipo visual de la red Ángeles en Acción — una capa humanitaria construida sobre el servicio y la compasión.",
 
     // Report Help
-    report_title:            "Reportar a alguien que necesita ayuda",
+    report_title:            "Reportar una necesidad",
+    report_intro:            "Contá brevemente qué está pasando. No hace falta resolverlo todo: hacerlo visible ya puede ayudar.",
     report_photo:            "Tocá para agregar una foto",
     report_photo_hint:       "Prototipo — sin subida real",
     report_location_title:   "Ubicación detectada",
@@ -478,7 +481,7 @@ export const translations: Record<Lang, Translations> = {
     report_desc_label:       "Describí la situación",
     report_desc_placeholder: "Contá lo que observaste, con cuidado y respeto...",
     report_safety:           "Reportá solo si es seguro hacerlo. Si hay peligro inmediato, contactá los servicios de emergencia en lugar de usar esta app.",
-    report_publish:          "Publicar reporte",
+    report_publish:          "Publicar pedido",
     report_helper:           "Seleccioná una categoría y agregá una descripción breve para publicar.",
     report_success_title:    "Gracias por preocuparte",
     report_success_sub:      "Tu reporte ahora sería visible para los Ángeles cercanos. Este es un prototipo — no se envió nada.",

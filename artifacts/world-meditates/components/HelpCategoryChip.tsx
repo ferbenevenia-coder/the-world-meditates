@@ -3,6 +3,7 @@ import React from "react";
 import { Pressable, StyleSheet, Text } from "react-native";
 
 import { useColors } from "@/hooks/useColors";
+import { useLanguage } from "@/context/LanguageContext";
 import type { HelpCategory } from "@/constants/mockData";
 
 type HelpCategoryChipProps = {
@@ -13,6 +14,9 @@ type HelpCategoryChipProps = {
 
 export function HelpCategoryChip({ category, selected, onPress }: HelpCategoryChipProps) {
   const colors = useColors();
+  const { lang } = useLanguage();
+  const label = lang === "es-ar" ? category.labelEs : category.label;
+
   return (
     <Pressable
       onPress={onPress}
@@ -31,7 +35,7 @@ export function HelpCategoryChip({ category, selected, onPress }: HelpCategoryCh
         color={selected ? colors.primaryForeground : colors.gold}
       />
       <Text style={[styles.label, { color: selected ? colors.primaryForeground : colors.foreground }]}>
-        {category.label}
+        {label}
       </Text>
     </Pressable>
   );

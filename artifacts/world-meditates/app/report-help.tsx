@@ -52,6 +52,8 @@ export default function ReportHelpScreen() {
           <View style={styles.backButtonSpacer} />
         </View>
 
+        <Text style={[styles.introText, { color: colors.mutedForeground }]}>{t("report_intro")}</Text>
+
         <Pressable style={[styles.photoPlaceholder, { backgroundColor: colors.accent, borderColor: colors.glassBorder }]}>
           <Feather name="camera" size={26} color={colors.mutedForeground} />
           <Text style={[styles.photoLabel, { color: colors.mutedForeground }]}>{t("report_photo")}</Text>
@@ -147,6 +149,7 @@ const styles = StyleSheet.create({
   },
   safetyCard: { flexDirection: "row", alignItems: "center", gap: 10 },
   safetyText: { flex: 1, fontFamily: "Inter_400Regular", fontSize: 11.5, lineHeight: 16 },
+  introText:  { fontFamily: "Inter_400Regular", fontSize: 13.5, lineHeight: 21, paddingHorizontal: 4 },
   helperText: { fontFamily: "Inter_400Regular", fontSize: 11.5, textAlign: "center" },
   successBadge: { width: 68, height: 68, borderRadius: 34, alignItems: "center", justifyContent: "center" },
   successTitle: { fontFamily: "Inter_700Bold", fontSize: 20 },

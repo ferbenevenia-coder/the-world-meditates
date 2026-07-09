@@ -1,0 +1,302 @@
+Improve the Ángeles en Acción feature copy and flow.
+
+Do not change the app design, colors, typography, navigation, cards, or layout style.
+
+Only update the text, explanation, and internal screen content for Ángeles en Acción.
+
+---
+
+HOME CARD COPY
+
+Update the Ángeles en Acción Home card.
+
+Spanish:
+
+Title:
+Ángeles en Acción
+
+Subtitle:
+Un gesto tuyo puede hacer la diferencia.
+
+English:
+
+Title:
+Angels in Action
+
+Subtitle:
+One small gesture can make a difference.
+
+Keep the same card design.
+
+---
+
+INTERNAL SCREEN TOP COPY
+
+When the user opens Ángeles en Acción, the screen should clearly explain what this feature is.
+
+Spanish:
+
+Title:
+Ángeles en Acción
+
+Main subtitle:
+Un gesto tuyo puede hacer la diferencia.
+
+Short description:
+Si ves a alguien que necesita ayuda —una persona con frío, con hambre, perdida, en situación de calle, en crisis o un animal que necesita cuidado— podés reportar la situación de forma simple y segura para que la comunidad pueda responder.
+
+English:
+
+Title:
+Angels in Action
+
+Main subtitle:
+One small gesture can make a difference.
+
+Short description:
+If you see someone who needs help — someone who is cold, hungry, lost, homeless, in crisis, or an animal that needs care — you can safely and simply report the situation so the community can respond.
+
+---
+
+HOW IT WORKS SECTION
+
+Add a clear section called:
+
+Spanish:
+Cómo funciona
+
+English:
+How it works
+
+Use 4 simple steps.
+
+Spanish:
+
+Step 1:
+Ves una necesidad
+
+Text:
+Alguien tiene frío, hambre, está perdido, necesita apoyo emocional, refugio, asistencia o cuidado.
+
+Step 2:
+Reportás con cuidado
+
+Text:
+Sacás una foto del lugar o la situación, la app toma la ubicación, elegís el tipo de ayuda y agregás una nota breve.
+
+Step 3:
+La comunidad lo ve
+
+Text:
+El pedido aparece para personas cercanas, voluntarios, ONGs y miembros verificados que puedan asistir.
+
+Step 4:
+La ayuda se activa
+
+Text:
+Quien pueda ayudar puede responder, compartir el pedido o contactar a una organización local.
+
+English:
+
+Step 1:
+You see a need
+
+Text:
+Someone is cold, hungry, lost, needs emotional support, shelter, assistance, or care.
+
+Step 2:
+You report safely
+
+Text:
+Take a photo of the place or situation, the app captures the location, you choose the type of help, and add a short note.
+
+Step 3:
+The community sees it
+
+Text:
+The request appears for nearby people, volunteers, NGOs, and verified members who may be able to assist.
+
+Step 4:
+Help is activated
+
+Text:
+Someone who can help may respond, share the request, or contact a local organization.
+
+---
+
+PRIMARY ACTION BUTTONS
+
+Update the main buttons.
+
+Spanish:
+
+Primary button:
+Reportar una necesidad
+
+Secondary button:
+Ver pedidos cercanos
+
+English:
+
+Primary button:
+Report a need
+
+Secondary button:
+View nearby requests
+
+---
+
+REPORT FORM
+
+When tapping “Reportar una necesidad / Report a need”, open a mock report screen.
+
+Spanish title:
+Reportar una necesidad
+
+Spanish intro:
+Contá brevemente qué está pasando. No hace falta resolverlo todo: hacerlo visible ya puede ayudar.
+
+Fields:
+- Foto del lugar o situación
+- Ubicación automática
+- Tipo de ayuda
+- Nota breve
+
+Help categories:
+- Frío / abrigo
+- Comida
+- Agua
+- Refugio
+- Salud
+- Apoyo emocional
+- Persona mayor
+- Niño o familia
+- Persona perdida
+- Animal
+- Otro
+
+Button:
+Publicar pedido
+
+English title:
+Report a need
+
+English intro:
+Briefly tell us what is happening. You do not have to solve everything: making it visible can already help.
+
+Fields:
+- Photo of the place or situation
+- Automatic location
+- Type of help
+- Short note
+
+Help categories:
+- Cold / clothing
+- Food
+- Water
+- Shelter
+- Health
+- Emotional support
+- Elderly person
+- Child or family
+- Lost person
+- Animal
+- Other
+
+Button:
+Post request
+
+---
+
+SAFETY MESSAGE
+
+Keep a safety message, but make it human and short.
+
+Spanish:
+Ayudá solo si es seguro. Si hay peligro inmediato, contactá a los servicios de emergencia locales.
+
+English:
+Help only if it is safe. If there is immediate danger, contact local emergency services.
+
+---
+
+MOCK REQUEST CARDS
+
+Improve the sample nearby help request cards.
+
+Use examples like:
+
+Spanish example 1:
+Category:
+Frío / abrigo
+
+Text:
+Una persona está durmiendo en la vereda y parece tener mucho frío. Necesita abrigo o asistencia.
+
+Location:
+Cerca de Collins Ave · 0.4 mi
+
+Spanish example 2:
+Category:
+Comida
+
+Text:
+Una persona mayor está sentada cerca de la estación y parece necesitar comida y agua.
+
+Location:
+Cerca de la estación · 0.6 mi
+
+Spanish example 3:
+Category:
+Animal
+
+Text:
+Un perrito flaco y rengueando fue visto en el mismo callejón por segundo día.
+
+Location:
+Elm Street Alley · 1.6 mi
+
+Each request card should include:
+- photo placeholder
+- category
+- time posted
+- short description
+- location and distance
+- buttons:
+  - Puedo ayudar / I can help
+  - Compartir / Share
+  - Contactar organización / Contact organization
+
+---
+
+TONE
+
+The tone should feel:
+- simple
+- emotional
+- compassionate
+- safe
+- human
+- community-based
+
+The feature should communicate:
+
+Spanish:
+No tenés que ser un héroe. A veces, el primer acto de ayuda es hacer visible lo que está pasando.
+
+English:
+You do not have to be a hero. Sometimes, the first act of help is making what is happening visible.
+
+Add this line somewhere inside the Ángeles en Acción screen, preferably below the short description or before the How it works section.
+
+---
+
+IMPORTANT
+
+Do not build real camera, real geolocation, backend, database, emergency dispatch, NGO integrations, messaging, authentication, or real posting system.
+
+Use mock data only.
+
+This is still a visual prototype.
+
+Only improve the Ángeles en Acción copy, categories, explanation, and mock flow.
